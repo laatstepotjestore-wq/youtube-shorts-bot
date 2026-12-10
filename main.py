@@ -27,14 +27,19 @@ def save_state(state):
 
 
 def make_metadata(theme, repos, cfg):
+    """3-5 relevant hashtags: #shorts + 1 broad + 2-3 niche tags for the theme (more looks spammy)."""
     n = len(repos)
-    title = f"{n} GitHub Repos {theme['title'].title().replace('Ai ', 'AI ').replace('Llm', 'LLM').replace('Mcp', 'MCP')} #shorts"
-    lines = [f"{n} open source GitHub repos {theme['title']}:", ""]
-    for i, r in enumerate(repos, 1):
+    nice = theme['title'].title().replace('Ai ', 'AI ').replace('Llm', 'LLM').replace('Mcp', 'MCP')
+    niche = theme.get("hashtags", [])
+    hashtags = (cfg.get("base_hashtags", ["#shorts"]) + niche)[:5]
+    title = f"{n} Free GitHub Repos {nice} {niche[0] if niche else ''} #shorts".replace("  ", " ")
+    lines = [f"{n} free open source repos {theme['title']} (countdown, #1 = most starred):", ""]
+    for i, r in enumerate(reversed(repos), 1):
         lines.append(f"{i}. {r['name']} - {clean_description(r['description'], 25, r['name'])}")
         lines.append(f"   {r['url']}")
-    lines += ["", "New repo list every day. Follow so you don't miss one.", "", " ".join(cfg["hashtags"])]
-    tags = ["github", "open source", "github repos", "developer tools", "programming"] + \
+    lines += ["", "Which one would you try first? New list every day.", "", " ".join(hashtags)]
+    tags = ["github", "open source", "free tools", "developer tools", "programming", "coding"] + \
+        [h.lstrip("#") for h in niche] + \
         [w for w in theme["title"].replace("for ", "").replace("to ", "").split() if len(w) > 2]
     return title, "\n".join(lines), tags
 
@@ -71,9 +76,12 @@ def main():
                 print(e)
         if not repos:
             sys.exit("No fresh repos found for any theme.")
+    repos = sorted(repos, key=lambda r: r["stars"])  # countdown: most stars shown last as number one
     print("Repos:", ", ".join(r["full_name"] for r in repos))
+    seed = dt.date.today().toordinal()
+    cfg["seed"] = seed
 
-    segments = build_script(theme, repos, cfg, seed=dt.date.today().toordinal())
+    segments = build_script(theme, repos, cfg, seed=seed)
     for s in segments:
         print(f"  [{s['kind']}] {s['text']}")
 
@@ -87,7 +95,7 @@ def main():
 
     descriptions = [clean_description(r['description'], 26, r['name']) for r in repos]
     video = os.path.join(args.out, f"short-{dt.date.today().isoformat()}.mp4")
-    render(segments, repos, descriptions, theme["title"], wav, duration, video)
+    render(segments, repos, descriptions, theme["title"], wav, duration, video, seed=seed)
     print("Video:", video)
 
     title, desc, tags = make_metadata(theme, repos, cfg)
