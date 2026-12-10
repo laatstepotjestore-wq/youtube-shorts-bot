@@ -11,11 +11,11 @@ NUM_WORDS = ["one", "two", "three", "four", "five", "six", "seven"]
 # Countdown format: shown from number N down to number 1 (the most starred),
 # so viewers stay until the end. Hooks are short: the first 2 seconds decide the swipe.
 HOOKS = [
-    "{n} free GitHub repos {theme}. Number one is insane.",
-    "Save this: {n} free repos {theme}. Wait for number one.",
-    "Nobody talks about these {n} repos {theme}.",
-    "{n} open source repos {theme} you'll wish you knew sooner.",
-    "You're missing these {n} free repos {theme}.",
+    "{n} {title}. Number one is insane.",
+    "Save this: {n} {title}.",
+    "Nobody talks about these {n} {title}.",
+    "{n} {title} you'll wish you knew sooner.",
+    "Stop scrolling. {n} {title}, and number one is my favorite.",
 ]
 OUTROS = [
     "Which one are you trying first? Follow for tomorrow's list.",
@@ -56,7 +56,7 @@ def stars_phrase(stars):
 def template_script(theme, repos, seed):
     rnd = random.Random(seed)
     n = len(repos)
-    hook = rnd.choice(HOOKS).format(n=NUM_WORDS[n - 1], theme=theme["title"])
+    hook = rnd.choice(HOOKS).format(n=NUM_WORDS[n - 1], title=theme["title"])
     segs = [{"kind": "intro", "text": hook[0].upper() + hook[1:]}]
     for i, r in enumerate(repos):  # repos arrive sorted low -> high stars
         num = n - i
@@ -73,22 +73,27 @@ def llm_script(theme, repos, cfg):
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key or cfg.get("use_llm") == "off":
         return None
-    payload = [{"name": r["name"], "description": r["description"], "stars": r["stars"]} for r in repos]
+    payload = [{"name": r["name"], "description": r["description"], "stars": r["stars"],
+                "readme_excerpt": r.get("readme", "")[:1200]} for r in repos]
+    n = len(repos)
     prompt = (
-        f"Write narration for a 40-50 second YouTube Short titled '{len(repos)} GitHub repos {theme['title']}'.\n"
-        f"Repos (in order): {json.dumps(payload)}\n"
-        "Return ONLY JSON: {\"hook\": str, \"lines\": [str per repo], \"outro\": str}.\n"
-        "It is a countdown: the first repo is 'Number " + NUM_WORDS[len(repos) - 1].lower() + "', the last is 'Number one'.\n"
-        "Rules: hook max 10 words, curiosity-driven, no clickbait lies. Each line max 18 words, starts with "
-        "'Number three:', 'Number two:', 'Number one:' etc (counting down), then the repo name, then what it does "
-        "in plain words based ONLY on the description (never invent features or numbers). "
-        "Outro max 12 words asking a question for comments or to follow for tomorrow's list. "
-        "No emojis, no hashtags."
+        f"You write narration for a ~25 second YouTube Short titled '{n} {theme['title']}'.\n"
+        "Audience: normal people who like useful tech, NOT developers. Avoid jargon (no 'framework', 'CLI', "
+        "'self-hosted', 'repo' unless explained). Explain what each tool lets you DO in everyday words and why it "
+        "is cool (e.g. what paid app it can replace, IF the readme says so).\n"
+        f"Tools in order (a countdown, the first is 'Number {NUM_WORDS[n - 1].lower()}', the last is 'Number one'):\n"
+        f"{json.dumps(payload)}\n"
+        'Return ONLY JSON: {"hook": str, "lines": [str per tool], "outro": str, "card_texts": [str per tool]}.\n'
+        "Rules: hook max 10 words, makes people stop scrolling, honest (no fake claims). Each line max 18 words, "
+        "starts with 'Number three:', 'Number two:', 'Number one:' etc, then the name, then the benefit. "
+        "Use ONLY facts from the description/readme; never invent features, prices or numbers. "
+        "card_texts: the same benefit in max 14 words for on-screen text. "
+        "Outro max 12 words: a question that invites comments, or follow for tomorrow's list. No emojis, no hashtags."
     )
     try:
         r = requests.post("https://api.anthropic.com/v1/messages", timeout=60, headers={
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": cfg.get("llm_model", "claude-haiku-5-5"), "max_tokens": 700,
+            json={"model": cfg.get("llm_model", "claude-haiku-5-5"), "max_tokens": 900,
                   "messages": [{"role": "user", "content": prompt}]})
         r.raise_for_status()
         txt = r.json()["content"][0]["text"]
@@ -96,6 +101,10 @@ def llm_script(theme, repos, cfg):
         lines = data["lines"]
         if len(lines) != len(repos) or not data["hook"] or not data["outro"]:
             return None
+        cards = data.get("card_texts") or []
+        if len(cards) == len(repos):
+            for r, c in zip(repos, cards):
+                r["card_text"] = c.strip()
         segs = [{"kind": "intro", "text": data["hook"].strip()}]
         segs += [{"kind": "repo", "i": i, "text": l.strip()} for i, l in enumerate(lines)]
         segs.append({"kind": "outro", "text": data["outro"].strip()})

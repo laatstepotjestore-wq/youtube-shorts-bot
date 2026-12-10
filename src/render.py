@@ -141,21 +141,27 @@ def make_bg():
 
 
 def make_title(n, theme_title):
-    layer = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
+    layer = Image.new("RGBA", (W, 520), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    f1 = font("Inter-Black.otf", 124)
-    num, rest = f"{n}", " GitHub repos"
-    total = tw(num, f1) + tw(rest, f1)
-    x = (W - total) / 2
-    d.text((x, 20), num, font=f1, fill=ACCENT)
-    d.text((x + tw(num, f1), 20), rest, font=f1, fill=INK)
-    f2 = fit(theme_title, "CrimsonText-SemiBoldItalic.ttf", 108, 60, 900)
-    w2 = tw(theme_title, f2)
-    box = rounded((int(w2 + 70), 150), 18, ACCENT)
-    bx = int((W - box.width) / 2)
-    layer.alpha_composite(box, (bx, 200))
-    b = f2.getbbox(theme_title)
-    d.text((bx + 35 - b[0], 200 + (150 - (b[3] - b[1])) / 2 - b[1]), theme_title, font=f2, fill=WHITE)
+    f1 = font("Inter-Black.otf", 150)
+    num, rest = f"Top {n}", ""
+    x = (W - tw(num, f1)) / 2
+    d.text((x, 0), "Top ", font=f1, fill=INK)
+    d.text((x + tw("Top ", f1), 0), str(n), font=f1, fill=ACCENT)
+    f2 = font("CrimsonText-SemiBoldItalic.ttf", 92)
+    lines = wrap(theme_title, f2, 900, 2)
+    if len(lines) == 1:
+        f2 = fit(theme_title, "CrimsonText-SemiBoldItalic.ttf", 108, 70, 900)
+        lines = [theme_title]
+    y = 200
+    for ln in lines:
+        w2 = tw(ln, f2)
+        box = rounded((int(w2 + 60), 128), 18, ACCENT)
+        bx = int((W - box.width) / 2)
+        layer.alpha_composite(box, (bx, y))
+        b = f2.getbbox(ln)
+        d.text((bx + 30 - b[0], y + (128 - (b[3] - b[1])) / 2 - b[1]), ln, font=f2, fill=WHITE)
+        y += 142
     return layer
 
 
@@ -190,7 +196,7 @@ def make_label(i):
     f1 = font("Inter-SemiBold.otf", 46)
     f2 = font("CrimsonText-SemiBoldItalic.ttf", 64)
     word = NUM_WORDS[i]
-    a, bw = "Repo number ", tw(word, f2) + 36
+    a, bw = "Number ", tw(word, f2) + 36
     total = tw(a, f1) + bw
     layer = Image.new("RGBA", (W, 100), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -224,33 +230,68 @@ def avatar_img(repo, size):
     return out
 
 
+def cover(im, w, h):
+    """Scale + centre-crop an image to exactly w x h."""
+    im = im.convert("RGBA")
+    sc = max(w / im.width, h / im.height)
+    im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.LANCZOS)
+    x, y = (im.width - w) // 2, (im.height - h) // 2
+    return im.crop((x, y, x + w, y + h))
+
+
+def load_shot(repo, w, h):
+    """The project's own screenshot (from its README), so viewers see the real thing."""
+    p = repo.get("shot_path")
+    if not p or not os.path.exists(p):
+        return None
+    try:
+        im = Image.open(p)
+        im.seek(0)
+        if im.width < 300 or im.height < 150:
+            return None
+        shot = cover(im, w, h)
+        mask = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), 26, fill=255)
+        out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        out.paste(shot, (0, 0), mask)
+        ImageDraw.Draw(out).rounded_rectangle((0, 0, w - 1, h - 1), 26, outline=(225, 220, 212), width=3)
+        return out
+    except Exception:
+        return None
+
+
 def make_repo_card(repo, description):
-    cw, pad = 940, 56
+    cw, pad = 940, 40
     inner = cw - pad * 2
-    fname = fit(repo["name"], "Inter-ExtraBold.otf", 64, 40, inner - 150)
-    fdesc = font("Inter-Medium.otf", 42)
-    desc_lines = wrap(description, fdesc, inner, 4)
-    ch = pad + 128 + 40 + len(desc_lines) * 58 + 40 + 72 + pad
+    shot = load_shot(repo, inner, 420)
+    fname = fit(repo["name"], "Inter-ExtraBold.otf", 60, 38, inner - 130)
+    fdesc = font("Inter-Medium.otf", 40)
+    desc_lines = wrap(description, fdesc, inner, 3 if shot else 4)
+    top = pad + (420 + 30 if shot else 0)
+    ch = top + 104 + 26 + len(desc_lines) * 54 + 30 + 72 + pad
     card = rounded((cw, ch), 40, WHITE, outline=ACCENT, width=5)
     d = ImageDraw.Draw(card)
-    card.alpha_composite(avatar_img(repo, 128), (pad, pad))
-    nx = pad + 128 + 30
-    name_lines = wrap(repo["name"], fname, inner - 158, 1)
-    d.text((nx, pad + 10), name_lines[0], font=fname, fill=INK)
-    d.text((nx, pad + 86), repo["owner"], font=font("Inter-Medium.otf", 36), fill=MUTED)
-    y = pad + 128 + 40
+    if shot:
+        card.alpha_composite(shot, (pad, pad))
+    card.alpha_composite(avatar_img(repo, 104), (pad, top))
+    nx = pad + 104 + 26
+    d.text((nx, top + 4), wrap(repo["name"], fname, inner - 130, 1)[0], font=fname, fill=INK)
+    d.text((nx, top + 70), repo["owner"], font=font("Inter-Medium.otf", 32), fill=MUTED)
+    y = top + 104 + 26
     for ln in desc_lines:
         d.text((pad, y), ln, font=fdesc, fill=INK)
-        y += 58
-    y += 40
-    # chips
+        y += 54
+    y += 30
     fchip = font("Inter-Bold.otf", 36)
-    chips = [("star", fmt_stars(repo["stars"]))]
+    chips = [("star", fmt_stars(repo["stars"]) + " stars")]
     if repo.get("language"):
         chips.append(("dot", repo["language"]))
+    chips.append(("dot", "Free"))
     x = pad
     for kind, label in chips:
         w = tw(label, fchip) + 100
+        if x + w > cw - pad:
+            break
         card.alpha_composite(rounded((int(w), 72), 36, CHIP), (x, y))
         if kind == "star":
             star(d, x + 38, y + 36, 17, ACCENT)
@@ -258,7 +299,7 @@ def make_repo_card(repo, description):
             d.ellipse((x + 26, y + 24, x + 50, y + 48), fill=ACCENT)
         b = fchip.getbbox(label)
         d.text((x + 66 - b[0], y + (72 - (b[3] - b[1])) / 2 - b[1]), label, font=fchip, fill=ACCENT_DARK)
-        x += int(w) + 18
+        x += int(w) + 16
     return shadowed(card, 28, (0, 20), 45)
 
 
@@ -289,7 +330,7 @@ def make_recap(repos, ticked):
 
 def make_follow():
     f = font("Inter-ExtraBold.otf", 50)
-    text = "Follow for daily repo drops"
+    text = "Follow for tomorrow's list"
     w = tw(text, f) + 110
     btn = rounded((int(w), 116), 58, ACCENT)
     d = ImageDraw.Draw(btn)
@@ -380,7 +421,7 @@ def render(segments, repos, descriptions, theme_title, audio_path, duration, out
 
         if seg["kind"] == "intro":
             e = 0.85 + 0.15 * ease_out(lt / 0.3)
-            paste_center(fr, title, W / 2, 520, scale=e)
+            paste_center(fr, title, W / 2, 560, scale=e)
             for k, c in enumerate(num_cards):
                 p = ease_back((lt - 0.15 - 0.12 * k) / 0.35)
                 cx = W / 2 + (k - (n - 1) / 2) * 175
@@ -391,13 +432,14 @@ def render(segments, repos, descriptions, theme_title, audio_path, duration, out
                     paste_center(fr, layer, cx, cy + 20 * math.sin(t * 2 + k), scale=p)
         elif seg["kind"] == "repo":
             i = seg["i"]
-            p = ease_back(lt / 0.45)
-            paste_center(fr, tiles[i], W / 2, 420 + 8 * math.sin(t * 2.2), scale=0.55 + 0.45 * p)
-            e = ease_out((lt - 0.1) / 0.4)
-            paste_center(fr, labels[i], W / 2, 640, alpha=e)
-            e2 = ease_out((lt - 0.2) / 0.45)
+            p = ease_back(lt / 0.4)
+            paste_center(fr, tiles[i], W / 2, 300 + 6 * math.sin(t * 2.2), scale=(0.35 + 0.25 * p))
+            e = ease_out((lt - 0.05) / 0.3)
+            paste_center(fr, labels[i], W / 2, 440, alpha=e)
+            e2 = ease_out((lt - 0.1) / 0.4)
             card = cards[i]
-            paste_center(fr, card, W / 2, 730 + card.height / 2 - 60 + 90 * (1 - e2), alpha=e2)
+            zoom = 1 + 0.015 * min(lt, 6) / 6  # slow push-in keeps the frame alive
+            paste_center(fr, card, W / 2, 490 + card.height / 2 - 56 + 90 * (1 - e2), alpha=e2, scale=zoom)
         else:  # outro
             span = max(seg["end"] - seg["start"] - 0.8, 0.5)
             ticked = min(n, int(n * lt / span * 1.4) + 1)
