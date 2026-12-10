@@ -2,7 +2,7 @@ name: Daily YouTube Short
 
 on:
   schedule:
-    - cron: "17 15 * * *"   # elke dag 16:17 Amsterdam (wintertijd) = 10:17 New York
+    - cron: "13 22 * * *"   # elke dag 23:13 Amsterdam = 17:13 New York (avondpiek VS)
   workflow_dispatch:
     inputs:
       dry_run:
