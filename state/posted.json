@@ -1,1 +1,16 @@
-{"repos": [], "runs": []}
+{
+ "repos": [
+  "freqtrade/freqtrade",
+  "microsoft/qlib",
+  "HKUDS/Vibe-Trading",
+  "Fincept-Corporation/FinceptTerminal",
+  "stefan-jansen/machine-learning-for-trading"
+ ],
+ "runs": [
+  {
+   "date": "2026-12-10",
+   "theme": "for algorithmic trading",
+   "video_id": "sa4ZVUKedNo"
+  }
+ ]
+}
