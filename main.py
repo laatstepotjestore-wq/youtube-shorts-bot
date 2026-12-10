@@ -29,19 +29,18 @@ def save_state(state):
 def make_metadata(theme, repos, cfg):
     """3-5 relevant hashtags: #shorts + 1 broad + 2-3 niche tags for the theme (more looks spammy)."""
     n = len(repos)
-    nice = theme['title'].title().replace('Ai ', 'AI ').replace('Llm', 'LLM').replace('Mcp', 'MCP')
     niche = theme.get("hashtags", [])
     hashtags = (cfg.get("base_hashtags", ["#shorts"]) + niche)[:5]
-    title = f"{n} Free GitHub Repos {nice} {niche[0] if niche else ''} #shorts".replace("  ", " ")
-    lines = [f"{n} free open source repos {theme['title']} (countdown, #1 = most starred):", ""]
+    headline = theme.get("headline") or theme["title"].title()
+    title = f"{n} {headline} {niche[0] if niche else ''} #shorts".replace("  ", " ")
+    lines = [f"{n} {theme['title']} (countdown, #1 = most popular). All free and open source:", ""]
     for i, r in enumerate(reversed(repos), 1):
-        lines.append(f"{i}. {r['name']} - {clean_description(r['description'], 25, r['name'])}")
+        lines.append(f"{i}. {r['name']} - {r.get('card_text') or clean_description(r['description'], 25, r['name'])}")
         lines.append(f"   {r['url']}")
     lines += ["", "Which one would you try first? New list every day.", "", " ".join(hashtags)]
-    tags = ["github", "open source", "free tools", "developer tools", "programming", "coding"] + \
-        [h.lstrip("#") for h in niche] + \
-        [w for w in theme["title"].replace("for ", "").replace("to ", "").split() if len(w) > 2]
-    return title, "\n".join(lines), tags
+    tags = ["free tools", "open source", "free apps", "ai tools", "useful websites", "tech tips"] + \
+        [h.lstrip("#") for h in niche] + theme.get("tags", [])
+    return title, "\n".join(lines), tags[:15]
 
 
 def main():
@@ -93,7 +92,7 @@ def main():
     if duration > 58:
         print("Warning: longer than 58s; consider repos_per_video=4 or a higher speed.")
 
-    descriptions = [clean_description(r['description'], 26, r['name']) for r in repos]
+    descriptions = [r.get('card_text') or clean_description(r['description'], 26, r['name']) for r in repos]
     video = os.path.join(args.out, f"short-{dt.date.today().isoformat()}.mp4")
     render(segments, repos, descriptions, theme["title"], wav, duration, video, seed=seed)
     print("Video:", video)
