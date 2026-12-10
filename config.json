@@ -1,0 +1,25 @@
+{
+  "repos_per_video": 5,
+  "min_stars": 1000,
+  "max_age_days": 180,
+  "voice": "am_michael",
+  "speed": 1.12,
+  "privacy": "public",
+  "category_id": "28",
+  "contains_synthetic_media": false,
+  "use_llm": "auto",
+  "llm_model": "claude-haiku-5-5",
+  "hashtags": ["#shorts", "#github", "#opensource", "#coding"],
+  "themes": [
+    {"title": "for algorithmic trading", "query": "topic:algorithmic-trading"},
+    {"title": "to build AI agents", "query": "topic:ai-agents"},
+    {"title": "for crypto trading bots", "query": "topic:trading-bot"},
+    {"title": "for LLM developers", "query": "topic:llm"},
+    {"title": "for quant finance", "query": "topic:quantitative-finance"},
+    {"title": "for self-hosting", "query": "topic:self-hosted"},
+    {"title": "for backtesting strategies", "query": "topic:backtesting"},
+    {"title": "for Python automation", "query": "topic:automation language:python"},
+    {"title": "for stock market data", "query": "topic:stock-market"},
+    {"title": "for MCP servers", "query": "topic:mcp-server"}
+  ]
+}
