@@ -1,0 +1,7 @@
+[
+ {"full_name": "TauricResearch/TradingAgents", "owner": "TauricResearch", "name": "TradingAgents", "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework", "stars": 20000, "language": "Python", "url": "https://github.com/TauricResearch/TradingAgents"},
+ {"full_name": "OpenBB-finance/OpenBB", "owner": "OpenBB-finance", "name": "OpenBB", "description": "Investment research for everyone, everywhere. Open data platform for stocks, crypto, macro and news.", "stars": 40000, "language": "Python", "url": "https://github.com/OpenBB-finance/OpenBB"},
+ {"full_name": "goldmansachs/gs-quant", "owner": "goldmansachs", "name": "gs-quant", "description": "Python toolkit for quantitative finance", "stars": 8000, "language": "Python", "url": "https://github.com/goldmansachs/gs-quant"},
+ {"full_name": "microsoft/qlib", "owner": "microsoft", "name": "qlib", "description": "Qlib is an AI-oriented quantitative investment platform that aims to use AI tech to empower quantitative research, from exploring ideas to implementing productions.", "stars": 30000, "language": "Python", "url": "https://github.com/microsoft/qlib"},
+ {"full_name": "freqtrade/freqtrade", "owner": "freqtrade", "name": "freqtrade", "description": "Free, open source crypto trading bot", "stars": 40000, "language": "Python", "url": "https://github.com/freqtrade/freqtrade"}
+]
