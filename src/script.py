@@ -8,15 +8,19 @@ import requests
 
 NUM_WORDS = ["one", "two", "three", "four", "five", "six", "seven"]
 
+# Countdown format: shown from number N down to number 1 (the most starred),
+# so viewers stay until the end. Hooks are short: the first 2 seconds decide the swipe.
 HOOKS = [
-    "{n} free GitHub repos {theme} that most people have never heard of.",
-    "Stop scrolling. These {n} open source repos {theme} are seriously useful.",
-    "Bookmark this. {n} GitHub repos {theme} you should know about.",
-    "{n} GitHub repos {theme} that feel illegal to know about for free.",
+    "{n} free GitHub repos {theme}. Number one is insane.",
+    "Save this: {n} free repos {theme}. Wait for number one.",
+    "Nobody talks about these {n} repos {theme}.",
+    "{n} open source repos {theme} you'll wish you knew sooner.",
+    "You're missing these {n} free repos {theme}.",
 ]
 OUTROS = [
-    "Follow for a new list of repos every day. All links are in the description.",
-    "Follow for daily repo drops. Links are in the description.",
+    "Which one are you trying first? Follow for tomorrow's list.",
+    "Follow for a new list tomorrow. Links in the description.",
+    "Comment the one you'd use. New list every day.",
 ]
 
 
@@ -54,10 +58,11 @@ def template_script(theme, repos, seed):
     n = len(repos)
     hook = rnd.choice(HOOKS).format(n=NUM_WORDS[n - 1], theme=theme["title"])
     segs = [{"kind": "intro", "text": hook[0].upper() + hook[1:]}]
-    for i, r in enumerate(repos):
-        line = f"Number {NUM_WORDS[i]}: {spoken_name(r['name'])}. {clean_description(r['description'], name=r['name'])}"
-        if i in (0, n - 1):
-            line += f" It already has {stars_phrase(r['stars'])}."
+    for i, r in enumerate(repos):  # repos arrive sorted low -> high stars
+        num = n - i
+        line = f"Number {NUM_WORDS[num - 1]}: {spoken_name(r['name'])}. {clean_description(r['description'], max_words=16, name=r['name'])}"
+        if num == 1:
+            line += f" It has {stars_phrase(r['stars'])}."
         segs.append({"kind": "repo", "i": i, "text": line})
     segs.append({"kind": "outro", "text": rnd.choice(OUTROS)})
     return segs
@@ -73,9 +78,11 @@ def llm_script(theme, repos, cfg):
         f"Write narration for a 40-50 second YouTube Short titled '{len(repos)} GitHub repos {theme['title']}'.\n"
         f"Repos (in order): {json.dumps(payload)}\n"
         "Return ONLY JSON: {\"hook\": str, \"lines\": [str per repo], \"outro\": str}.\n"
-        "Rules: hook max 14 words, curiosity-driven, no clickbait lies. Each line max 22 words, starts with "
-        "'Number one:', 'Number two:' etc, then the repo name, then what it does in plain words based ONLY on "
-        "the description (never invent features or numbers). Outro max 14 words asking to follow for daily repos. "
+        "It is a countdown: the first repo is 'Number " + NUM_WORDS[len(repos) - 1].lower() + "', the last is 'Number one'.\n"
+        "Rules: hook max 10 words, curiosity-driven, no clickbait lies. Each line max 18 words, starts with "
+        "'Number three:', 'Number two:', 'Number one:' etc (counting down), then the repo name, then what it does "
+        "in plain words based ONLY on the description (never invent features or numbers). "
+        "Outro max 12 words asking a question for comments or to follow for tomorrow's list. "
         "No emojis, no hashtags."
     )
     try:

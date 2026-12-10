@@ -49,5 +49,9 @@ def synthesize(segments, cfg, model_dir, out_wav):
     audio = np.concatenate(chunks)
     peak = np.max(np.abs(audio)) or 1.0
     audio = audio / peak * 0.89
+    if cfg.get("music", True):
+        from music import make_beat, mix
+        beat = make_beat(len(audio) / SR, seed=cfg.get("seed", 0))
+        audio = mix(audio, beat, music_db=cfg.get("music_db", -20.0))
     sf.write(out_wav, audio, SR)
     return len(audio) / SR

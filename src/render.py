@@ -18,6 +18,24 @@ NUM_WORDS = ["One", "Two", "Three", "Four", "Five", "Six", "Seven"]
 FONT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts")
 CAPTION_Y = 1480
 
+# A different colour scheme per video, so the channel doesn't look like one copy-pasted template.
+PALETTES = [
+    dict(BG=(245, 241, 234), ACCENT=(217, 116, 74), ACCENT_DARK=(184, 92, 53), CHIP=(251, 236, 227)),   # terracotta
+    dict(BG=(236, 242, 248), ACCENT=(52, 110, 214), ACCENT_DARK=(33, 80, 170), CHIP=(225, 235, 250)),    # blue
+    dict(BG=(238, 246, 240), ACCENT=(34, 150, 96), ACCENT_DARK=(22, 112, 70), CHIP=(222, 243, 230)),     # green
+    dict(BG=(244, 239, 250), ACCENT=(124, 77, 214), ACCENT_DARK=(94, 52, 175), CHIP=(236, 228, 250)),    # purple
+    dict(BG=(250, 244, 230), ACCENT=(224, 150, 20), ACCENT_DARK=(176, 112, 8), CHIP=(252, 238, 205)),    # amber
+    dict(BG=(249, 237, 240), ACCENT=(214, 64, 100), ACCENT_DARK=(170, 40, 74), CHIP=(250, 225, 232)),    # pink
+]
+CHIP = (251, 236, 227)
+
+
+def use_palette(seed):
+    global BG, ACCENT, ACCENT_DARK, CHIP
+    p = PALETTES[seed % len(PALETTES)]
+    BG, ACCENT, ACCENT_DARK, CHIP = p["BG"], p["ACCENT"], p["ACCENT_DARK"], p["CHIP"]
+    caption_img.cache_clear()
+
 
 # ---------- helpers ----------
 @lru_cache(None)
@@ -233,7 +251,7 @@ def make_repo_card(repo, description):
     x = pad
     for kind, label in chips:
         w = tw(label, fchip) + 100
-        card.alpha_composite(rounded((int(w), 72), 36, (251, 236, 227)), (x, y))
+        card.alpha_composite(rounded((int(w), 72), 36, CHIP), (x, y))
         if kind == "star":
             star(d, x + 38, y + 36, 17, ACCENT)
         else:
@@ -318,13 +336,15 @@ def caption_img(words, active):
 
 
 # ---------- main render ----------
-def render(segments, repos, descriptions, theme_title, audio_path, duration, out_path):
+def render(segments, repos, descriptions, theme_title, audio_path, duration, out_path, seed=0):
+    """repos arrive sorted low -> high stars and are shown as a countdown N..1."""
+    use_palette(seed)
     n = len(repos)
     bg = make_bg()
     title = make_title(n, theme_title)
-    num_cards = [make_number_card(i) for i in range(n)]
-    tiles = [make_tile(i) for i in range(n)]
-    labels = [make_label(i) for i in range(n)]
+    num_cards = [make_number_card(n - 1 - i) for i in range(n)]
+    tiles = [make_tile(n - 1 - i) for i in range(n)]
+    labels = [make_label(n - 1 - i) for i in range(n)]
     cards = [make_repo_card(r, descriptions[i]) for i, r in enumerate(repos)]
     recaps = [make_recap(repos, k) for k in range(n + 1)]
     follow = make_follow()
@@ -359,10 +379,10 @@ def render(segments, repos, descriptions, theme_title, audio_path, duration, out
             d.rounded_rectangle((x0 + k * (pw + gap), 150, x0 + k * (pw + gap) + pw, 164), 7, fill=col)
 
         if seg["kind"] == "intro":
-            e = ease_out(lt / 0.5)
-            paste_center(fr, title, W / 2, 520 - 40 * (1 - e), alpha=e)
+            e = 0.85 + 0.15 * ease_out(lt / 0.3)
+            paste_center(fr, title, W / 2, 520, scale=e)
             for k, c in enumerate(num_cards):
-                p = ease_back((lt - 0.35 - 0.14 * k) / 0.45)
+                p = ease_back((lt - 0.15 - 0.12 * k) / 0.35)
                 cx = W / 2 + (k - (n - 1) / 2) * 175
                 ang = (k - (n - 1) / 2) * -5
                 cy = 1020 + abs(k - (n - 1) / 2) * 18
