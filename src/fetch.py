@@ -39,6 +39,9 @@ def pick_repos(theme, cfg, already_posted, workdir):
         desc = (it.get("description") or "").strip()
         if it["full_name"].lower() in already_posted or len(desc) < 20:
             continue
+        topics = [t.lower() for t in it.get("topics", [])]
+        if it["name"].lower().startswith("awesome") or "awesome-list" in topics or "awesome" in topics:
+            continue  # link lists are not tools people can use
         picked.append({
             "full_name": it["full_name"],
             "owner": it["owner"]["login"],
