@@ -7,7 +7,10 @@
   "stefan-jansen/machine-learning-for-trading",
   "Significant-Gravitas/AutoGPT",
   "n8n-io/n8n",
-  "awesome-selfhosted/awesome-selfhosted"
+  "awesome-selfhosted/awesome-selfhosted",
+  "ghostfolio/ghostfolio",
+  "firefly-iii/firefly-iii",
+  "actualbudget/actual"
  ],
  "runs": [
   {
@@ -19,6 +22,11 @@
    "date": "2026-12-10",
    "theme": "free apps that replace paid subscriptions",
    "video_id": "KhwmXC_pMJg"
+  },
+  {
+   "date": "2026-12-11",
+   "theme": "free tools for your money",
+   "video_id": "W4geJwBdGyo"
   }
  ]
 }
