@@ -10,7 +10,10 @@
   "awesome-selfhosted/awesome-selfhosted",
   "ghostfolio/ghostfolio",
   "firefly-iii/firefly-iii",
-  "actualbudget/actual"
+  "actualbudget/actual",
+  "ananthakumaran/paisa",
+  "Volmarg/personal-management-system",
+  "mayswind/ezbookkeeping"
  ],
  "runs": [
   {
@@ -27,6 +30,11 @@
    "date": "2026-12-11",
    "theme": "free tools for your money",
    "video_id": "W4geJwBdGyo"
+  },
+  {
+   "date": "2026-12-12",
+   "theme": "free tools for your money",
+   "video_id": "p6QZeQmb85A"
   }
  ]
 }
