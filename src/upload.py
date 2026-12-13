@@ -29,7 +29,7 @@ def upload(video_path, title, description, tags, cfg):
         },
         "status": {
             "privacyStatus": cfg.get("privacy", "public"),
-            "selfDeclaredMadeForKids": False,
+            "selfDeclaredMadeForKids": bool(cfg.get("made_for_kids", False)),
             "containsSyntheticMedia": bool(cfg.get("contains_synthetic_media", False)),
         },
     }
