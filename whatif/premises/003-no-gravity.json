@@ -1,0 +1,23 @@
+{
+ "id": "003-no-gravity",
+ "question": "What if gravity switched off for 5 seconds?",
+ "effect": "nogravity", "scene": "beach", "time": "day", "seed": 5,
+ "location": "EQUATOR BEACH · 3:15 PM", "stat": "GRAVITY: 9.8 m/s²",
+ "countdown_label": "GRAVITY OFF IN",
+ "lines": [
+  {"phase": "intro", "cam": "pov", "text": "What if *gravity* switched off for *five seconds*?"},
+  {"phase": "intro", "cam": "beachwide", "text": "You'd expect everyone to float into space. That's *not* what happens."},
+  {"phase": "countdown", "cam": "pov", "text": "At the equator, Earth's surface spins at about *465 metres per second*.",
+   "fact": {"text": "Earth's surface at the equator moves at about 465 m/s.", "source": "NASA Goddard"}},
+  {"phase": "event", "cam": "beachwide", "text": "Gravity is gone... and almost *nothing moves*."},
+  {"phase": "event", "cam": "crowd", "text": "Things just keep going in a *straight line*, while the ground curves away beneath them."},
+  {"phase": "event", "cam": "street", "text": "In five seconds, that lifts everything about *42 centimetres*.",
+   "fact": {"text": "Spin acceleration at the equator: 0.034 m/s². ½ × 0.034 × 5² ≈ 0.42 m.", "source": "NASA Goddard"}},
+  {"phase": "event", "cam": "crowd", "text": "Only people who were *mid-jump* keep flying upward."},
+  {"phase": "after", "cam": "beachwide", "text": "Then gravity returns, and everything drops back down. A bumpy landing, but survivable."},
+  {"phase": "after", "cam": "pov", "text": "So if gravity ever switches off... just *don't* be jumping."}
+ ],
+ "title": "What If Gravity Switched Off for 5 Seconds?",
+ "hashtags": ["#whatif", "#physics", "#science"],
+ "next": "What if all glass on Earth disappeared for 5 seconds?"
+}

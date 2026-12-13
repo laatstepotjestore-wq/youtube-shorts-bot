@@ -1,0 +1,79 @@
+{
+ "id": "001-rubber",
+ "question": "What if all rubber disappeared for 5 seconds?",
+ "effect": "rubber",
+ "scene": "city",
+ "time": "day",
+ "seed": 7,
+ "location": "DOWNTOWN · 5:42 PM",
+ "stat": "TRAFFIC: RUSH HOUR",
+ "countdown_label": "RUBBER DISAPPEARS IN",
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every piece of *rubber* on Earth vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Right now, about *1.5 billion* vehicles share the world's roads.",
+   "fact": {
+    "text": "About 1.47 billion vehicles are in use worldwide.",
+    "source": "Hedges & Co."
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every tire, every seal, every shoe sole is about to disappear."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Every car *drops* onto its bare metal rims."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Rubber tires grip dry asphalt with a friction coefficient of about *0.7*.",
+   "fact": {
+    "text": "Car tire on dry asphalt: friction coefficient ≈ 0.72.",
+    "source": "Engineering ToolBox"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Bare rims *skid* instead of grip, and *sparks* fly from every lane."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Shoe soles vanish too. Millions of people are suddenly walking in *socks*."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the rubber comes back. Traffic limps on, *scraped* but rolling."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "And the world's biggest tire maker? Not a car brand. It's *LEGO*, with around *306 million* tiny tires a year.",
+   "counter": {
+    "label": "TOY TIRES MADE PER YEAR",
+    "from": 0,
+    "to": 306000000,
+    "source": "Guinness World Records"
+   }
+  }
+ ],
+ "title": "What If All Rubber Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#whatif",
+  "#science",
+  "#simulation"
+ ],
+ "next": "What if Earth hit absolute zero for 5 seconds?"
+}

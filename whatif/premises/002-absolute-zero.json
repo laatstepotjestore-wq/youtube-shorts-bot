@@ -1,0 +1,25 @@
+{
+ "id": "002-absolute-zero",
+ "question": "What if Earth hit absolute zero for 5 seconds?",
+ "effect": "freeze", "scene": "city", "time": "day", "seed": 11,
+ "location": "CITY CENTER · 12:10 PM", "stat": "TEMPERATURE: 18 °C",
+ "countdown_label": "ABSOLUTE ZERO IN",
+ "lines": [
+  {"phase": "intro", "cam": "pov", "text": "What if the entire Earth dropped to *absolute zero* for *five seconds*?"},
+  {"phase": "intro", "cam": "aerial", "text": "That's *minus 273.15* degrees Celsius. The coldest temperature physics allows.",
+   "fact": {"text": "Absolute zero: 0 kelvin = −273.15 °C.", "source": "NIST"}},
+  {"phase": "countdown", "cam": "pov", "text": "Every atom on the planet is about to stop moving."},
+  {"phase": "event", "cam": "street", "text": "Instantly, *everything stops*. Cars, people, even the wind."},
+  {"phase": "event", "cam": "aerial", "text": "The air itself *freezes*. Nitrogen turns solid below *minus 210* degrees.",
+   "fact": {"text": "Nitrogen, 78% of our air, freezes at −210 °C.", "source": "PubChem"}},
+  {"phase": "event", "cam": "crowd", "text": "Our whole atmosphere, about *5 quadrillion tonnes*, falls to the ground as *snow*.",
+   "fact": {"text": "Mass of Earth's atmosphere: about 5.15 × 10¹⁸ kg.", "source": "Trenberth & Smith, 2005"}},
+  {"phase": "event", "cam": "pov", "text": "Every living thing freezes solid."},
+  {"phase": "after", "cam": "aerial", "text": "Five seconds later, the heat comes back. But almost nothing would survive."},
+  {"phase": "after", "cam": "pov", "text": "Except *tardigrades*. These tiny animals have been revived after cooling to *0.01 degrees* above absolute zero.",
+   "fact": {"text": "Tardigrades revived after cooling below 10 millikelvin.", "source": "Lee et al., 2021"}}
+ ],
+ "title": "What If Earth Hit Absolute Zero for 5 Seconds?",
+ "hashtags": ["#whatif", "#science", "#physics"],
+ "next": "What if gravity switched off for 5 seconds?"
+}
