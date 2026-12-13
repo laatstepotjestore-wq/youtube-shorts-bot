@@ -1,0 +1,131 @@
+{
+ "id": "003-lies-coins",
+ "title": "Every Lie Turns Into A Coin",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "mayor": {
+   "skin": "#c68a5f",
+   "shirt": "#2c3e50",
+   "pattern": "jacket",
+   "accent": "#ecf0f1",
+   "pants": "#2c3e50",
+   "hair": "short",
+   "hairColor": "#1a1a1a"
+  },
+  "omar": {
+   "skin": "#5e3a25",
+   "shirt": "#f1c40f",
+   "pattern": "stripes",
+   "accent": "#2d3a55",
+   "pants": "#2d3a55",
+   "hair": "curly",
+   "hairColor": "#1a1a1a"
+  }
+ },
+ "beats": [
+  [
+   "In this world, every time you tell a lie, a gold coin falls out of your pocket.",
+   "street day crowd me:hold:surprised:coin wide"
+  ],
+  [
+   "Little lies make little coins. Big lies make big ones.",
+   "street day me:hold:smug:coin close"
+  ],
+  [
+   "That's why the mayor is the richest man in town.",
+   "square day crowd mayor:wave:smug medium"
+  ],
+  [
+   "And why nobody ever believes him.",
+   "square day mayor:talk:smug crowd low"
+  ],
+  [
+   "Theo says he's never lied once. His pockets are full of gold.",
+   "street day theo:hold:smug:coin medium"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "If you tell the truth about a lie, every coin it made disappears.",
+   "room night me:hold:worried:coin close"
+  ],
+  [
+   "Nobody does it. Ever. Because who wants to be poor?",
+   "street day crowd me:shrug:neutral wide"
+  ],
+  [
+   "Then one day, Omar got blamed for breaking the bakery window.",
+   "street day omar:sad:sad crowd medium"
+  ],
+  [
+   "Everyone was sure it was him.",
+   "street day crowd omar:scared:scared close"
+  ],
+  [
+   "But I knew it wasn't. Because it was me.",
+   "street day me:sad:worried face"
+  ],
+  [
+   "I had already said it wasn't. And a shiny coin had rolled out of my sleeve.",
+   "room day me:hold:sad:coin close"
+  ],
+  [
+   "I could keep the coin. Or I could tell the truth.",
+   "room night me:think:worried:coin face"
+  ],
+  [
+   "So I walked into the square, in front of everyone.",
+   "square day crowd me:walk:worried wide"
+  ],
+  [
+   "And I said, it was me. I broke the window.",
+   "square day crowd me:talk:sad close"
+  ],
+  [
+   "My coin vanished. Just like that.",
+   "square day me:hold:surprised medium"
+  ],
+  [
+   "Then something weird happened. The mayor started laughing, and then he started crying.",
+   "square day mayor:sad:sad crowd medium"
+  ],
+  [
+   "And he told the truth too. About everything.",
+   "square day mayor:talk:worried face"
+  ],
+  [
+   "A whole mountain of gold disappeared that day.",
+   "castle day crowd mayor:shrug:surprised wide"
+  ],
+  [
+   "The town was a lot poorer. But for the first time, everyone believed each other.",
+   "square sunset crowd-cheer me:cheer:happy omar:cheer:happy wide"
+  ],
+  [
+   "And Theo? His pockets are still full. Weird, right?",
+   "street day theo:hold:smug:coin face"
+  ]
+ ]
+}

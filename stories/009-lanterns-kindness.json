@@ -1,0 +1,127 @@
+{
+ "id": "009-lanterns-kindness",
+ "title": "Lanterns Follow Kind People",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "lily": {
+   "skin": "#f6d8b8",
+   "shirt": "#9b59b6",
+   "pattern": "star",
+   "accent": "#ffd54a",
+   "pants": "#3a3a3a",
+   "hair": "long",
+   "hairColor": "#b5652a"
+  },
+  "gran": {
+   "skin": "#e0ac85",
+   "shirt": "#4f8a3c",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#5b4636",
+   "hair": "bun",
+   "hairColor": "#e6e6e6"
+  }
+ },
+ "beats": [
+  [
+   "In this world, a little lantern floats behind every kind person.",
+   "street night crowd me:look:surprised wide"
+  ],
+  [
+   "Help someone, and your lantern gets brighter.",
+   "street night lily:hold:happy:lantern close"
+  ],
+  [
+   "Lily's lantern is so bright, you can read by it at night.",
+   "room night lily:hold:smile:lantern medium"
+  ],
+  [
+   "Grandma has three. Nobody knows how.",
+   "park night gran:hold:smug:lantern medium"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "If you do something kind just so people see your lantern, it goes out.",
+   "street night theo:hold:smug:lantern close"
+  ],
+  [
+   "Theo found that out the hard way.",
+   "street night theo:sad:sad medium"
+  ],
+  [
+   "He helped an old man cross the street. Then he looked around to see who was watching.",
+   "street day theo:look:smug medium"
+  ],
+  [
+   "Poof. Darkness.",
+   "street night theo:scared:scared face"
+  ],
+  [
+   "Now Theo is the only kid in school without a lantern.",
+   "school day theo:sad:sad crowd wide"
+  ],
+  [
+   "Everyone stays away from him. They think he must be mean.",
+   "school day crowd theo:sad:worried medium"
+  ],
+  [
+   "But I've seen him. He feeds the stray cats every morning. Where nobody can see.",
+   "street day theo:hold:smile:bread close"
+  ],
+  [
+   "So I asked him, why don't you tell people?",
+   "street day me:talk:worried theo:idle:sad medium"
+  ],
+  [
+   "He said, if I tell them, it's for the lantern again.",
+   "street day theo:talk:sad face"
+  ],
+  [
+   "That night, there was a huge storm. Every lantern in town went out at once.",
+   "street night crowd me:scared:scared wide"
+  ],
+  [
+   "Except one. Tiny. Flickering. Right behind Theo.",
+   "street night theo:look:surprised:lantern low"
+  ],
+  [
+   "It was the first one he'd ever earned without trying.",
+   "street night theo:hold:happy:lantern close"
+  ],
+  [
+   "The whole town followed his little light home that night.",
+   "street night crowd theo:walk:smile wide"
+  ],
+  [
+   "He never told anyone why it came back.",
+   "street day theo:idle:smile face"
+  ],
+  [
+   "So I'm telling you. Just don't tell him I told you.",
+   "street day me:point:wink face"
+  ]
+ ]
+}

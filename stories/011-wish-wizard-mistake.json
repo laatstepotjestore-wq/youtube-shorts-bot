@@ -1,0 +1,128 @@
+{
+ "id": "011-wish-wizard-mistake",
+ "title": "The Wizard Who Grants Only Wrong Wishes",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "wiz": {
+   "skin": "#f3c9a5",
+   "shirt": "#4b3b8f",
+   "pattern": "star",
+   "accent": "#ffd54a",
+   "pants": "#2d2d4a",
+   "hair": "long",
+   "hairColor": "#e6e6e6",
+   "hat": "wizard"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "lily": {
+   "skin": "#f6d8b8",
+   "shirt": "#9b59b6",
+   "pattern": "star",
+   "accent": "#ffd54a",
+   "pants": "#3a3a3a",
+   "hair": "long",
+   "hairColor": "#b5652a"
+  }
+ },
+ "beats": [
+  [
+   "In this world, there's a wizard who grants any wish. But he always gets it a little bit wrong.",
+   "park day wiz:wave:smug me:idle:surprised wide"
+  ],
+  [
+   "Theo wished to be taller. Now he's taller, but only on Tuesdays.",
+   "street day theo:jump:surprised medium"
+  ],
+  [
+   "Lily wished for a pet dragon. She got a dragon. It's the size of a hamster.",
+   "room day lily:hold:laugh:star close"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "Every kid gets one wish. Just one. So you better say it perfectly.",
+   "park day wiz:point:smug close"
+  ],
+  [
+   "I spent a whole year writing mine.",
+   "room night me:think:neutral:book medium"
+  ],
+  [
+   "Seven pages. No loopholes. Every word checked twice.",
+   "room night me:hold:smug:letter close"
+  ],
+  [
+   "I walked up to the wizard, and I started reading.",
+   "park day me:talk:neutral:letter wiz:idle:neutral medium"
+  ],
+  [
+   "He fell asleep on page two.",
+   "park day wiz:sleep:sleepy face"
+  ],
+  [
+   "When he woke up, he looked really tired. And really old.",
+   "park day wiz:sad:sad close"
+  ],
+  [
+   "I asked him, why do you always get the wishes wrong?",
+   "park day me:talk:worried medium"
+  ],
+  [
+   "He said, because nobody ever asks what I want.",
+   "park day wiz:talk:sad face"
+  ],
+  [
+   "I looked at my seven pages. Then I threw them away.",
+   "park day me:shrug:smile low"
+  ],
+  [
+   "I said, okay. My wish is for you to get one wish.",
+   "park day me:point:happy close"
+  ],
+  [
+   "For a second, nothing happened.",
+   "park day wiz:look:surprised medium"
+  ],
+  [
+   "Then he laughed so hard his hat fell off.",
+   "park day wiz:cheer:laugh wide"
+  ],
+  [
+   "He wished to finally get a wish right.",
+   "park sunset wiz:hold:happy:star close"
+  ],
+  [
+   "And from that day on, every wish he grants is perfect.",
+   "street day crowd-cheer theo:cheer:laugh lily:cheer:happy wide"
+  ],
+  [
+   "Well. Almost every wish. Theo is still tall only on Tuesdays.",
+   "street day theo:shrug:smug face"
+  ],
+  [
+   "He says he likes it that way.",
+   "street day me:wink:wink face"
+  ]
+ ]
+}

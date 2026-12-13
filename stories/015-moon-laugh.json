@@ -1,0 +1,125 @@
+{
+ "id": "015-moon-laugh",
+ "title": "The Moon Goes Dark When Nobody Laughs",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "mayor": {
+   "skin": "#c68a5f",
+   "shirt": "#2c3e50",
+   "pattern": "jacket",
+   "accent": "#ecf0f1",
+   "pants": "#2c3e50",
+   "hair": "short",
+   "hairColor": "#1a1a1a"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  }
+ },
+ "beats": [
+  [
+   "In this world, the moon only shines if someone in town laughed that day.",
+   "street night me:look:surprised wide"
+  ],
+  [
+   "One good laugh, and the whole sky lights up.",
+   "square night crowd-cheer mia:laugh:laugh medium"
+  ],
+  [
+   "So everyone tells jokes. All day. Even the mayor.",
+   "square day mayor:talk:smug crowd medium"
+  ],
+  [
+   "His jokes are terrible.",
+   "square day crowd me:shrug:neutral close"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "Fake laughs don't count. The moon can tell.",
+   "street night theo:laugh:smug close"
+  ],
+  [
+   "Last month, something strange happened. Nobody laughed. Not once. For a whole week.",
+   "street night crowd me:look:worried wide"
+  ],
+  [
+   "The nights were so dark you couldn't see your own hand.",
+   "street night me:scared:scared face"
+  ],
+  [
+   "Everyone was too worried to laugh. And the darker it got, the more worried they were.",
+   "square night crowd mayor:sad:sad medium"
+  ],
+  [
+   "The mayor tried his best joke. Nobody even smiled.",
+   "square night mayor:talk:worried close"
+  ],
+  [
+   "Mia tried tickling people. That just made them angry.",
+   "street night mia:shrug:sad medium"
+  ],
+  [
+   "Then I tripped. Right in the middle of the square. In front of everyone.",
+   "square night crowd me:scared:scared low"
+  ],
+  [
+   "My pants ripped. All the way down the back.",
+   "square night me:look:surprised face"
+  ],
+  [
+   "There was a long silence.",
+   "square night crowd me:look:worried wide"
+  ],
+  [
+   "Then Theo snorted.",
+   "square night theo:laugh:laugh close"
+  ],
+  [
+   "Then Mia giggled. Then the mayor laughed so hard he cried.",
+   "square night mia:laugh:laugh mayor:laugh:laugh medium"
+  ],
+  [
+   "And the moon came on like a giant light bulb.",
+   "square night crowd-cheer me:cheer:laugh wide"
+  ],
+  [
+   "It was the most embarrassing night of my life.",
+   "room night me:sad:worried face"
+  ],
+  [
+   "But it was also the brightest.",
+   "street night me:idle:smile close"
+  ],
+  [
+   "So if you're having a bad day, go laugh at something. The moon is counting on you.",
+   "street night me:point:wink face"
+  ]
+ ]
+}

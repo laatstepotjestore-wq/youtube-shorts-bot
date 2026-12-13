@@ -1,0 +1,115 @@
+{
+ "id": "008-letters-future",
+ "title": "Letters Arrive Before You Write Them",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  },
+  "omar": {
+   "skin": "#5e3a25",
+   "shirt": "#f1c40f",
+   "pattern": "stripes",
+   "accent": "#2d3a55",
+   "pants": "#2d3a55",
+   "hair": "curly",
+   "hairColor": "#1a1a1a"
+  }
+ },
+ "beats": [
+  [
+   "In this world, every letter arrives one week before you write it.",
+   "street day me:hold:surprised:letter wide"
+  ],
+  [
+   "So you always know what your friends will say before they say it.",
+   "street day me:hold:smug:letter close"
+  ],
+  [
+   "Mia got a thank you letter for a present she hadn't even bought yet.",
+   "room day mia:hold:laugh:letter medium"
+  ],
+  [
+   "Omar got an apology from his brother. Then he waited all week to see what his brother would do.",
+   "street day omar:hold:worried:letter medium"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "Once a letter arrives, you have to write it. Word for word. Or something bad happens.",
+   "room night me:scared:scared:letter close"
+  ],
+  [
+   "Nobody knows what. Nobody has ever been brave enough to find out.",
+   "street night crowd me:shrug:worried wide"
+  ],
+  [
+   "On Monday, I got a letter. In my own handwriting.",
+   "room day me:hold:surprised:letter low"
+  ],
+  [
+   "It said, I'm sorry I wasn't there, Mia. I should have come.",
+   "room day me:look:worried:letter face"
+  ],
+  [
+   "I didn't understand. Mia is my best friend. I'm always there.",
+   "room day me:shrug:worried medium"
+  ],
+  [
+   "Then on Saturday, I found out. Mia's big race was at the same time as my birthday party.",
+   "park day mia:run:happy medium"
+  ],
+  [
+   "If I go to the race, I miss my own party.",
+   "room day me:sad:sad close"
+  ],
+  [
+   "The letter said I wouldn't go. So I knew what I was going to do.",
+   "room day me:think:sad face"
+  ],
+  [
+   "But I decided to break the rule.",
+   "room day me:point:angry low"
+  ],
+  [
+   "I left my party. I ran all the way across town.",
+   "street day me:run:worried wide"
+  ],
+  [
+   "Mia saw me at the finish line. She ran faster than I've ever seen anyone run.",
+   "park day crowd-cheer mia:run:laugh wide"
+  ],
+  [
+   "She won.",
+   "park day mia:cheer:happy me:cheer:laugh medium"
+  ],
+  [
+   "And the bad thing that happens when you break the rule?",
+   "room night me:think:smug face"
+  ],
+  [
+   "The letter you never wrote gets lost. Forever.",
+   "room night me:hold:smile:letter close"
+  ],
+  [
+   "Honestly? That's not bad at all.",
+   "room night me:wink:wink face"
+  ]
+ ]
+}

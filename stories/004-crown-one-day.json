@@ -1,0 +1,126 @@
+{
+ "id": "004-crown-one-day",
+ "title": "Every Kid Is King For One Day",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "king": {
+   "skin": "#e0ac85",
+   "shirt": "#7b2cbf",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e6e6e6",
+   "hat": "crown"
+  }
+ },
+ "beats": [
+  [
+   "In this world, every kid gets to be king for exactly one day.",
+   "castle day crowd-cheer me:cheer:happy wide"
+  ],
+  [
+   "You get the crown, the throne, and the royal carpet.",
+   "castle day me:hold:happy:crown close"
+  ],
+  [
+   "And whatever you say becomes a law.",
+   "castle day king:point:smug medium"
+  ],
+  [
+   "Mia made a law that every Friday is pajama day. It's still a law.",
+   "school day mia:dance:laugh medium"
+  ],
+  [
+   "Theo made a law that homework is optional. Nobody follows that one.",
+   "school day theo:shrug:smug close"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "Your law lasts forever. You can never take it back.",
+   "castle night king:point:angry low"
+  ],
+  [
+   "So you have to choose very carefully.",
+   "castle night me:think:worried close"
+  ],
+  [
+   "Today, it was my turn.",
+   "castle day crowd me:wave:happy wide"
+  ],
+  [
+   "I sat on the throne. It was way less comfy than it looks.",
+   "castle day me:shrug:neutral:crown medium"
+  ],
+  [
+   "Everyone waited for my law.",
+   "castle day crowd me:look:worried orbit"
+  ],
+  [
+   "I could make candy free. I could make school shorter. I could make everyone call me Your Majesty.",
+   "castle day me:think:smug:crown face"
+  ],
+  [
+   "Then I saw the old king standing in the corner.",
+   "castle day king:sad:sad medium"
+  ],
+  [
+   "He had been king when he was ten too. He made a law that nobody can ever be sad on his birthday.",
+   "castle day king:talk:worried close"
+  ],
+  [
+   "Sounds nice, right? But it means he has never been allowed to cry on his birthday. Not once in sixty years.",
+   "castle night king:sad:sad face"
+  ],
+  [
+   "So I stood up, and I made my law.",
+   "castle day me:point:neutral:crown low"
+  ],
+  [
+   "From now on, every law gets one second chance.",
+   "castle day crowd me:talk:smile wide"
+  ],
+  [
+   "The whole room went quiet.",
+   "castle day crowd me:look:worried medium"
+  ],
+  [
+   "Then the old king smiled, and for the first time in sixty years, he cried on his birthday. Happy tears.",
+   "castle sunset king:sad:happy close"
+  ],
+  [
+   "Pajama Friday is still a law, though. Mia made sure of that.",
+   "school day mia:cheer:laugh me:laugh:laugh medium"
+  ]
+ ]
+}

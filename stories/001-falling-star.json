@@ -1,0 +1,33 @@
+{
+  "id": "001-falling-star",
+  "title": "Every Kid Catches One Falling Star",
+  "hashtags": ["#story", "#animation", "#shorts"],
+  "cast": {
+    "me": {"skin": "#f3c9a5", "shirt": "#1aa3b8", "pants": "#2d3a55", "hair": "short", "hairColor": "#5a3a1e"},
+    "mia": {"skin": "#c68a5f", "shirt": "#e84a8a", "pants": "#3a3a3a", "hair": "pony", "hairColor": "#2b1d14"},
+    "theo": {"skin": "#f6d8b8", "shirt": "#c0392b", "pattern": "jacket", "accent": "#f5f5f5", "pants": "#22304a", "hair": "short", "hairColor": "#e2c26a", "hat": "cap"},
+    "grandma": {"skin": "#e0ac85", "shirt": "#4f8a3c", "pattern": "buttons", "accent": "#f2c230", "pants": "#5b4636", "hair": "bun", "hairColor": "#e6e6e6"}
+  },
+  "beats": [
+    ["In this world, every kid catches one falling star on their tenth birthday.", "square night crowd me:hold:surprised:star wide"],
+    ["Hold it, make a wish, and it comes true.", "me:hold:happy:star close"],
+    ["Mia wished for a puppy that never gets old.", "park day mia:cheer:laugh medium"],
+    ["Theo wished to be the fastest kid in town. Now nobody can catch him.", "street day theo:run:smug medium"],
+    ["Grandma says she wished for a garden that grows candy.", "park sunset grandma:hold:smile:flower close"],
+    ["But there's one rule.", "room night me:think:worried face"],
+    ["You can never, ever tell anyone what you wished for.", "room night me:scared:scared close"],
+    ["If you do, the star goes out, and the wish flies back into the sky.", "square night crowd me:look:sad wide"],
+    ["Tonight, it was finally my turn.", "room night me:sleep:sleepy medium"],
+    ["At midnight, the star landed right in my hands. It was warm, like a cup of cocoa.", "square night me:hold:surprised:star low"],
+    ["I wanted to wish for something huge.", "square night me:think:smug:star face"],
+    ["A castle. A dragon. A lifetime of pizza.", "castle day me:dance:laugh orbit"],
+    ["Then I saw Theo, sitting alone by the fountain.", "square night theo:sad:sad medium"],
+    ["His star was gone. He had told someone his wish.", "square night theo:sad:worried close"],
+    ["Now he's just normal fast. And nobody wants to race him anymore.", "street day theo:sad:sad face"],
+    ["So I closed my eyes, and I made my wish.", "square night me:hold:smile:star face"],
+    ["The next morning, Theo was racing again. Laughing. Winning.", "street day crowd-cheer theo:run:laugh mia:cheer:happy wide"],
+    ["He asked me what I wished for.", "street day theo:talk:surprised me:idle:smile medium"],
+    ["I just smiled. Because I know the rule.", "street day me:idle:wink close"],
+    ["And now you know it too. So don't tell anyone, okay?", "street day me:point:smug face"]
+  ]
+}

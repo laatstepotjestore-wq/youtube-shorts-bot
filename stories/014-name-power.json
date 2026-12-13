@@ -1,0 +1,125 @@
+{
+ "id": "014-name-power",
+ "title": "Your Name Gives You One Superpower",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  },
+  "omar": {
+   "skin": "#5e3a25",
+   "shirt": "#f1c40f",
+   "pattern": "stripes",
+   "accent": "#2d3a55",
+   "pants": "#2d3a55",
+   "hair": "curly",
+   "hairColor": "#1a1a1a"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  }
+ },
+ "beats": [
+  [
+   "In this world, your name decides your superpower.",
+   "school day crowd me:look:surprised wide"
+  ],
+  [
+   "Mia means wished-for child. So everything she wishes for comes true, but only a little.",
+   "park day mia:hold:happy:star medium"
+  ],
+  [
+   "Omar means long life. He's never even caught a cold.",
+   "street day omar:cheer:smug medium"
+  ],
+  [
+   "Theo means gift. He's really, really good at wrapping presents. That's it.",
+   "room day theo:hold:smug:gift close"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "You get your power on your tenth birthday. And you can't change your name. Ever.",
+   "room night me:point:worried close"
+  ],
+  [
+   "My tenth birthday was yesterday.",
+   "room day me:cheer:happy medium"
+  ],
+  [
+   "Everyone waited to see what I could do.",
+   "school day crowd me:look:worried wide"
+  ],
+  [
+   "Nothing happened. No flying. No lasers. Nothing.",
+   "school day me:shrug:sad close"
+  ],
+  [
+   "Theo laughed so hard he fell off his chair.",
+   "school day theo:laugh:laugh medium"
+  ],
+  [
+   "That night, I looked up what my name means.",
+   "room night me:hold:worried:book face"
+  ],
+  [
+   "It means listener.",
+   "room night me:look:sad close"
+  ],
+  [
+   "Great. My power is listening. Super useful.",
+   "room night me:shrug:angry face"
+  ],
+  [
+   "The next day, Omar sat next to me at lunch. He didn't say anything. He just looked tired.",
+   "school day omar:sad:sad me:idle:neutral medium"
+  ],
+  [
+   "So I asked him what was wrong. And I listened.",
+   "school day me:nod:worried close"
+  ],
+  [
+   "He talked for twenty minutes. About his parents. About his brother. About everything.",
+   "school day omar:talk:sad face"
+  ],
+  [
+   "When he finished, he looked lighter. Like someone had taken a backpack off him.",
+   "school day omar:idle:smile medium"
+  ],
+  [
+   "The next day, three more kids sat next to me. Then ten. Then Theo.",
+   "school day crowd me:idle:smile theo:sad:sad wide"
+  ],
+  [
+   "Turns out, everyone has a superpower. But almost nobody has someone who listens.",
+   "school day me:talk:smile face"
+  ],
+  [
+   "So, what does your name mean? Tell me in the comments. I'm listening.",
+   "school day me:point:wink face"
+  ]
+ ]
+}

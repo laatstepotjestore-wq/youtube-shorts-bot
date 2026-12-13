@@ -1,0 +1,124 @@
+{
+ "id": "010-clock-extra-minutes",
+ "title": "The Clock Tower Gives You Five Extra Minutes",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  },
+  "omar": {
+   "skin": "#5e3a25",
+   "shirt": "#f1c40f",
+   "pattern": "stripes",
+   "accent": "#2d3a55",
+   "pants": "#2d3a55",
+   "hair": "curly",
+   "hairColor": "#1a1a1a"
+  },
+  "mayor": {
+   "skin": "#c68a5f",
+   "shirt": "#2c3e50",
+   "pattern": "jacket",
+   "accent": "#ecf0f1",
+   "pants": "#2c3e50",
+   "hair": "short",
+   "hairColor": "#1a1a1a"
+  }
+ },
+ "beats": [
+  [
+   "In this world, the clock tower gives everyone five extra minutes a day.",
+   "square day crowd me:look:surprised wide"
+  ],
+  [
+   "Time stops for everybody else, and you get to use them however you want.",
+   "square day me:cheer:happy low"
+  ],
+  [
+   "Omar uses his to finish his homework on the bus.",
+   "school day omar:think:neutral:book close"
+  ],
+  [
+   "Mia uses hers to sleep in. Every single morning.",
+   "room day mia:sleep:sleepy medium"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "You can never use your minutes for yourself on someone else's turn.",
+   "square night me:point:worried close"
+  ],
+  [
+   "And you can never, ever give them away.",
+   "square night mayor:point:angry medium"
+  ],
+  [
+   "At least, that's what the mayor says.",
+   "square day mayor:talk:smug face"
+  ],
+  [
+   "Last week, Mia's cat got stuck on the roof right before the storm.",
+   "street day mia:scared:scared medium"
+  ],
+  [
+   "She had already used her minutes. She couldn't climb up in time.",
+   "street day mia:sad:worried close"
+  ],
+  [
+   "So I did something nobody had ever tried. I held her hand, and I used mine.",
+   "street day me:hold:worried mia:idle:surprised medium"
+  ],
+  [
+   "The world froze. The rain stopped in the air. And Mia was frozen too.",
+   "street night crowd me:look:surprised wide"
+  ],
+  [
+   "Except, she wasn't. Her eyes were moving.",
+   "street night mia:look:surprised face"
+  ],
+  [
+   "We had five minutes, together.",
+   "street night me:cheer:happy mia:cheer:happy medium"
+  ],
+  [
+   "We climbed up, got the cat, and climbed down with ten seconds to spare.",
+   "street night me:hold:laugh mia:jump:laugh orbit"
+  ],
+  [
+   "When time started again, the whole square was staring at us.",
+   "square day crowd me:look:worried wide"
+  ],
+  [
+   "The mayor looked furious. Then he looked confused. Then he looked at the clock.",
+   "square day mayor:look:surprised close"
+  ],
+  [
+   "It didn't break. It just ticked a little louder.",
+   "square day me:idle:smile low"
+  ],
+  [
+   "Turns out the rule wasn't that you can't share them. It's that nobody ever had.",
+   "square day me:talk:smug face"
+  ],
+  [
+   "Now every kid in town gets five minutes. Plus five more, if they bring a friend.",
+   "square sunset crowd-cheer me:cheer:laugh mia:cheer:laugh wide"
+  ]
+ ]
+}

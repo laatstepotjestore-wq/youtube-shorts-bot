@@ -1,0 +1,113 @@
+{
+ "id": "012-umbrella-rain",
+ "title": "Your Umbrella Makes It Rain Somewhere Else",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "omar": {
+   "skin": "#5e3a25",
+   "shirt": "#f1c40f",
+   "pattern": "stripes",
+   "accent": "#2d3a55",
+   "pants": "#2d3a55",
+   "hair": "curly",
+   "hairColor": "#1a1a1a"
+  },
+  "gran": {
+   "skin": "#e0ac85",
+   "shirt": "#4f8a3c",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#5b4636",
+   "hair": "bun",
+   "hairColor": "#e6e6e6"
+  }
+ },
+ "beats": [
+  [
+   "In this world, when you open an umbrella, the rain doesn't stop. It just moves.",
+   "street day me:hold:surprised:umbrella wide"
+  ],
+  [
+   "It goes to whoever is standing closest without one.",
+   "street day omar:scared:scared medium"
+  ],
+  [
+   "So rich people carry giant umbrellas, and everyone else stays wet.",
+   "street day crowd me:shrug:neutral wide"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "You can never open an umbrella inside. Or the rain comes inside with you. Forever.",
+   "room night me:point:scared close"
+  ],
+  [
+   "Grandma's farm hadn't had rain in months.",
+   "park sunset gran:sad:sad medium"
+  ],
+  [
+   "Her flowers were dying. The whole field was brown.",
+   "park sunset gran:hold:sad:flower close"
+  ],
+  [
+   "And in town, everyone was walking around with umbrellas. Keeping the rain to themselves.",
+   "street day crowd me:look:worried wide"
+  ],
+  [
+   "So I had a crazy idea.",
+   "room day me:think:smug face"
+  ],
+  [
+   "I collected every umbrella in my house. Seven of them.",
+   "room day me:hold:happy:umbrella medium"
+  ],
+  [
+   "I took the bus all the way out to Grandma's field.",
+   "park day me:walk:neutral:umbrella wide"
+  ],
+  [
+   "And when the storm came to town, I opened all seven at once.",
+   "street night me:hold:worried:umbrella low"
+  ],
+  [
+   "The rain had to go somewhere. And the closest place without an umbrella was Grandma's field.",
+   "park night me:look:surprised close"
+  ],
+  [
+   "It poured for three days.",
+   "park night gran:cheer:laugh wide"
+  ],
+  [
+   "The flowers came back. Bigger than ever.",
+   "park day gran:hold:happy:flower medium"
+  ],
+  [
+   "Now everyone in town does it. Once a month, we open our umbrellas together.",
+   "street day crowd-cheer me:hold:happy:umbrella omar:cheer:happy wide"
+  ],
+  [
+   "And the rain goes wherever someone needs it most.",
+   "park day me:idle:smile face"
+  ],
+  [
+   "Except Omar. He still opened one inside once.",
+   "room day omar:hold:scared:umbrella close"
+  ],
+  [
+   "His bedroom has its own weather now.",
+   "room day omar:shrug:sad face"
+  ]
+ ]
+}

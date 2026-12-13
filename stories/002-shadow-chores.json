@@ -1,0 +1,126 @@
+{
+ "id": "002-shadow-chores",
+ "title": "Your Shadow Does Your Chores",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "shadow": {
+   "skin": "#151515",
+   "shirt": "#151515",
+   "pants": "#151515",
+   "hair": "short",
+   "hairColor": "#151515"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  },
+  "gran": {
+   "skin": "#e0ac85",
+   "shirt": "#4f8a3c",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#5b4636",
+   "hair": "bun",
+   "hairColor": "#e6e6e6"
+  }
+ },
+ "beats": [
+  [
+   "In this world, when you turn ten, your shadow peels off the ground and starts doing your chores.",
+   "street day crowd me:surprised:surprised shadow:wave:neutral wide"
+  ],
+  [
+   "It washes the dishes. It makes your bed. It even walks the dog.",
+   "room day shadow:hold:neutral:bread medium"
+  ],
+  [
+   "Mia's shadow folds her laundry while she reads comics.",
+   "room day mia:idle:happy:book close"
+  ],
+  [
+   "Grandma's shadow is so old, it mostly just naps on the porch.",
+   "park sunset gran:sleep:sleepy medium"
+  ],
+  [
+   "But there is one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "Your shadow copies everything you do when it isn't working.",
+   "room night shadow:shrug:neutral me:shrug:worried medium"
+  ],
+  [
+   "So if you're lazy, it learns to be lazy too.",
+   "room night me:sleep:sleepy close"
+  ],
+  [
+   "I didn't think that mattered.",
+   "room day me:shrug:smug face"
+  ],
+  [
+   "I played games all week. I skipped my homework. I never cleaned anything.",
+   "room day me:dance:laugh orbit"
+  ],
+  [
+   "And my shadow watched me. Every single day.",
+   "room night shadow:look:neutral low"
+  ],
+  [
+   "On Monday, my room was a mess.",
+   "room day me:scared:scared wide"
+  ],
+  [
+   "On Tuesday, the dog walked himself.",
+   "park day me:point:surprised medium"
+  ],
+  [
+   "On Wednesday, I found my shadow on the couch, eating my snacks.",
+   "room day shadow:hold:smug:cake close"
+  ],
+  [
+   "It wasn't doing my chores anymore. It was being me.",
+   "room day me:sad:sad face"
+  ],
+  [
+   "So I tried something new. I cleaned my room by myself.",
+   "room day me:hold:worried:book medium"
+  ],
+  [
+   "Then I helped Grandma carry her groceries.",
+   "street day me:hold:smile:bread gran:idle:happy medium"
+  ],
+  [
+   "Then I did my homework without anyone telling me to.",
+   "school day me:think:neutral:book close"
+  ],
+  [
+   "The next morning, my shadow was already up. It had made my bed. And it made my breakfast too.",
+   "room day shadow:wave:happy me:idle:surprised medium"
+  ],
+  [
+   "Turns out, shadows don't follow orders. They follow examples.",
+   "room day me:idle:smile face"
+  ],
+  [
+   "So be careful what you do when you think no one is watching.",
+   "street night me:point:smug shadow:point:neutral close"
+  ],
+  [
+   "Because someone always is.",
+   "street night shadow:look:neutral face"
+  ]
+ ]
+}

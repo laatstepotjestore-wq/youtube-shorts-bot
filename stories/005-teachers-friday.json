@@ -1,0 +1,124 @@
+{
+ "id": "005-teachers-friday",
+ "title": "On Fridays, Kids Teach The Teachers",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "teacher": {
+   "skin": "#8d5a3b",
+   "shirt": "#6c3483",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#2d2d2d",
+   "hair": "bald"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  }
+ },
+ "beats": [
+  [
+   "In this world, on Fridays, the kids teach and the teachers sit at the desks.",
+   "school day me:point:smug teacher:idle:surprised wide"
+  ],
+  [
+   "Mia taught them how to do the floss. They were terrible.",
+   "school day mia:dance:laugh medium"
+  ],
+  [
+   "Theo taught a whole class about why recess should be longer.",
+   "school day theo:talk:smug close"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "Whatever you teach them, you have to know perfectly. If you make one mistake, you switch places for a whole month.",
+   "school day teacher:point:smug me:scared:scared medium"
+  ],
+  [
+   "Nobody has made a mistake in years.",
+   "school day crowd me:shrug:neutral wide"
+  ],
+  [
+   "This Friday, it was my turn to teach Mister Grant.",
+   "school day me:wave:worried teacher:idle:neutral medium"
+  ],
+  [
+   "I chose the topic I know best in the whole world. Dinosaurs.",
+   "school day me:hold:happy:book close"
+  ],
+  [
+   "I talked about the T-rex. The raptors. The one with the long neck.",
+   "school day me:talk:happy orbit"
+  ],
+  [
+   "Then Mister Grant raised his hand.",
+   "school day teacher:point:neutral low"
+  ],
+  [
+   "He said, what was the long neck one called?",
+   "school day teacher:talk:smug face"
+  ],
+  [
+   "My brain went completely empty.",
+   "school day me:scared:scared face"
+  ],
+  [
+   "The whole class leaned forward.",
+   "school day crowd me:look:worried wide"
+  ],
+  [
+   "I said, I don't know.",
+   "school day me:sad:sad close"
+  ],
+  [
+   "Everyone gasped. A mistake. I'd have to be the teacher for a whole month.",
+   "school day crowd me:sad:worried medium"
+  ],
+  [
+   "But then Mister Grant smiled.",
+   "school day teacher:idle:smile close"
+  ],
+  [
+   "He said, that's the first true thing anyone has taught me in years.",
+   "school day teacher:talk:happy face"
+  ],
+  [
+   "Everyone else pretended to know everything. You just taught me that it's okay not to.",
+   "school day teacher:nod:smile medium"
+  ],
+  [
+   "So now there's a new rule. If you say I don't know, you get a gold star.",
+   "school day me:hold:laugh:star crowd-cheer wide"
+  ],
+  [
+   "By the way, it was called a Brachiosaurus. I checked.",
+   "school day me:wink:wink face"
+  ]
+ ]
+}

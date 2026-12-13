@@ -1,0 +1,127 @@
+{
+ "id": "013-gift-sad",
+ "title": "Gifts You Can Only Open When You're Sad",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "lily": {
+   "skin": "#f6d8b8",
+   "shirt": "#9b59b6",
+   "pattern": "star",
+   "accent": "#ffd54a",
+   "pants": "#3a3a3a",
+   "hair": "long",
+   "hairColor": "#b5652a"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "gran": {
+   "skin": "#e0ac85",
+   "shirt": "#4f8a3c",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#5b4636",
+   "hair": "bun",
+   "hairColor": "#e6e6e6"
+  }
+ },
+ "beats": [
+  [
+   "In this world, on your birthday, you get one gift that only opens when you're sad.",
+   "room day me:hold:surprised:gift wide"
+  ],
+  [
+   "Try to open it when you're happy, and it's glued shut.",
+   "room day me:hold:angry:gift close"
+  ],
+  [
+   "Lily opened hers when her goldfish died. Inside was a tiny drawing of her and the fish. Smiling.",
+   "room day lily:hold:sad:gift medium"
+  ],
+  [
+   "Theo has never opened his. He says he's never sad. Nobody believes him.",
+   "street day theo:hold:smug:gift medium"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "You can only open it once. Whatever's inside has to be enough.",
+   "room night me:hold:worried:gift close"
+  ],
+  [
+   "Grandma got hers seventy years ago. It was still wrapped.",
+   "room day gran:hold:smile:gift medium"
+  ],
+  [
+   "I asked her, haven't you ever been sad?",
+   "room day me:talk:surprised gran:idle:smile medium"
+  ],
+  [
+   "She said, of course. But I always found something else that helped.",
+   "room day gran:talk:smile face"
+  ],
+  [
+   "Then last winter, Grandma got really sick.",
+   "room night gran:sleep:sleepy medium"
+  ],
+  [
+   "I sat next to her bed every day. I was the saddest I've ever been.",
+   "room night me:sad:sad close"
+  ],
+  [
+   "So I opened my gift.",
+   "room night me:hold:sad:gift low"
+  ],
+  [
+   "Inside was a little note. In Grandma's handwriting.",
+   "room night me:hold:surprised:letter face"
+  ],
+  [
+   "It said, open mine.",
+   "room night me:look:surprised close"
+  ],
+  [
+   "Her seventy year old gift was sitting on the shelf.",
+   "room night me:point:worried medium"
+  ],
+  [
+   "It opened in my hands, like it had been waiting for me.",
+   "room night me:hold:sad:gift close"
+  ],
+  [
+   "Inside was a recipe. For the soup her grandma made her when she was sick.",
+   "room night me:hold:surprised:book face"
+  ],
+  [
+   "I made it that night. Badly. But she ate the whole bowl.",
+   "room day gran:idle:smile me:hold:happy:cake medium"
+  ],
+  [
+   "She got better a week later.",
+   "park day gran:wave:happy me:cheer:laugh wide"
+  ],
+  [
+   "And Theo? I saw him crying at a movie last week. His gift opened. It was a tissue.",
+   "street day theo:hold:sad:gift face"
+  ]
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "006-ocean-gives-back",
+ "title": "The Ocean Gives Back What You Lose",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "omar": {
+   "skin": "#5e3a25",
+   "shirt": "#f1c40f",
+   "pattern": "stripes",
+   "accent": "#2d3a55",
+   "pants": "#2d3a55",
+   "hair": "curly",
+   "hairColor": "#1a1a1a"
+  },
+  "gran": {
+   "skin": "#e0ac85",
+   "shirt": "#4f8a3c",
+   "pattern": "buttons",
+   "accent": "#f2c230",
+   "pants": "#5b4636",
+   "hair": "bun",
+   "hairColor": "#e6e6e6"
+  },
+  "lily": {
+   "skin": "#f6d8b8",
+   "shirt": "#9b59b6",
+   "pattern": "star",
+   "accent": "#ffd54a",
+   "pants": "#3a3a3a",
+   "hair": "long",
+   "hairColor": "#b5652a"
+  }
+ },
+ "beats": [
+  [
+   "In this world, the ocean gives back everything you lose. You just have to ask.",
+   "beach day me:wave:happy wide"
+  ],
+  [
+   "Omar lost his kite last summer. The next morning, it was lying on the sand. Dry.",
+   "beach day omar:cheer:laugh medium"
+  ],
+  [
+   "Lily dropped her phone off the pier. It washed up with a full battery.",
+   "beach day lily:hold:surprised:phone close"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "For everything it gives back, the ocean keeps one memory.",
+   "beach sunset me:look:worried medium"
+  ],
+  [
+   "Usually it's a tiny one. What you ate for lunch. The color of a sock.",
+   "beach day me:shrug:neutral close"
+  ],
+  [
+   "Grandma has asked the ocean for a lot of things over the years.",
+   "beach day gran:idle:smile medium"
+  ],
+  [
+   "Her glasses. Her keys. Her wedding ring, twice.",
+   "beach day gran:hold:happy:key close"
+  ],
+  [
+   "Then one day, she lost something different.",
+   "room night gran:sad:sad medium"
+  ],
+  [
+   "She forgot my name.",
+   "room night gran:look:worried face"
+  ],
+  [
+   "She still smiled at me. But she didn't know who I was.",
+   "room night gran:idle:smile me:sad:sad medium"
+  ],
+  [
+   "So I went down to the water at night, and I asked it to give her back.",
+   "beach night me:point:sad wide"
+  ],
+  [
+   "Nothing happened.",
+   "beach night me:look:sad close"
+  ],
+  [
+   "Then I had an idea.",
+   "beach night me:think:surprised face"
+  ],
+  [
+   "I took out the photo album. Every picture of me and Grandma. And I threw it into the waves.",
+   "beach night me:hold:worried:book low"
+  ],
+  [
+   "The ocean doesn't need my stuff. It needed memories to trade.",
+   "beach night me:idle:sad close"
+  ],
+  [
+   "The next morning, Grandma was standing in my kitchen.",
+   "room day gran:wave:happy medium"
+  ],
+  [
+   "She said my name. She made my favorite pancakes.",
+   "room day gran:hold:happy:cake me:cheer:laugh medium"
+  ],
+  [
+   "I can't remember the photos anymore. Not even one.",
+   "beach day me:shrug:smile face"
+  ],
+  [
+   "But that's okay. We're making new ones.",
+   "beach sunset me:cheer:happy gran:wave:happy wide"
+  ]
+ ]
+}

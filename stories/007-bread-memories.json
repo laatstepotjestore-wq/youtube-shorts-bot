@@ -1,0 +1,126 @@
+{
+ "id": "007-bread-memories",
+ "title": "Bread That Remembers Your Best Day",
+ "hashtags": [
+  "#story",
+  "#animation"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f3c9a5",
+   "shirt": "#1aa3b8",
+   "pants": "#2d3a55",
+   "hair": "short",
+   "hairColor": "#5a3a1e"
+  },
+  "baker": {
+   "skin": "#f3c9a5",
+   "shirt": "#f5f5f5",
+   "pattern": "buttons",
+   "accent": "#c0392b",
+   "pants": "#3a3a3a",
+   "hair": "short",
+   "hairColor": "#8b8b8b",
+   "hat": "chef"
+  },
+  "theo": {
+   "skin": "#f6d8b8",
+   "shirt": "#c0392b",
+   "pattern": "jacket",
+   "accent": "#f5f5f5",
+   "pants": "#22304a",
+   "hair": "short",
+   "hairColor": "#e2c26a",
+   "hat": "cap"
+  },
+  "mia": {
+   "skin": "#c68a5f",
+   "shirt": "#e84a8a",
+   "pants": "#3a3a3a",
+   "hair": "pony",
+   "hairColor": "#2b1d14"
+  }
+ },
+ "beats": [
+  [
+   "In this world, there's a bakery where the bread remembers things.",
+   "street day me:point:surprised baker:wave:happy wide"
+  ],
+  [
+   "When you eat a slice, you relive the best day of whoever baked it.",
+   "street day me:hold:happy:bread close"
+  ],
+  [
+   "Mia tried a croissant and spent five minutes winning a gold medal.",
+   "street day mia:cheer:laugh medium"
+  ],
+  [
+   "Theo tried a muffin and became a pirate. He still talks about it.",
+   "beach day theo:dance:smug medium"
+  ],
+  [
+   "But there's one rule.",
+   "room night me:think:worried face"
+  ],
+  [
+   "You can never eat the bread the baker makes for himself.",
+   "street night baker:point:angry close"
+  ],
+  [
+   "He keeps it on the top shelf. One small loaf. Every single day.",
+   "room night baker:hold:neutral:bread medium"
+  ],
+  [
+   "Of course, I had to know why.",
+   "street night me:think:smug face"
+  ],
+  [
+   "One night, I climbed up and I took one bite.",
+   "room night me:hold:surprised:bread low"
+  ],
+  [
+   "Suddenly I was standing in this exact bakery. But it was full of people.",
+   "room day crowd me:look:surprised wide"
+  ],
+  [
+   "There was music. A little girl was laughing. And the baker was young.",
+   "room day crowd-cheer baker:dance:laugh medium"
+  ],
+  [
+   "It was his daughter's birthday. The best day of his life.",
+   "room day baker:hold:happy:cake close"
+  ],
+  [
+   "Then I blinked, and I was back. Alone. In the dark.",
+   "room night me:scared:scared face"
+  ],
+  [
+   "The baker was standing right behind me.",
+   "room night baker:idle:sad medium"
+  ],
+  [
+   "I thought he was going to yell at me. But he just sat down.",
+   "room night baker:sad:sad close"
+  ],
+  [
+   "He said, she moved far away. I bake that bread so I don't forget her laugh.",
+   "room night baker:talk:sad face"
+  ],
+  [
+   "So the next morning, I wrote a letter. To her.",
+   "room day me:hold:worried:letter close"
+  ],
+  [
+   "A week later, the bakery door opened, and a grown woman walked in laughing.",
+   "street day crowd baker:surprised:surprised wide"
+  ],
+  [
+   "The baker doesn't keep bread on the top shelf anymore.",
+   "street day baker:cheer:laugh medium"
+  ],
+  [
+   "He doesn't need to remember his best day. He's having a new one.",
+   "street sunset baker:wave:happy me:wave:happy wide"
+  ]
+ ]
+}
