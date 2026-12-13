@@ -1,0 +1,11 @@
+{
+  "voice": "am_michael",
+  "speed": 1.05,
+  "fps": 24,
+  "music": true,
+  "music_db": -24,
+  "made_for_kids": false,
+  "category_id": "27",
+  "privacy": "public",
+  "base_hashtags": ["#whatif", "#science", "#shorts"]
+}
