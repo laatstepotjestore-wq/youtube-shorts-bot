@@ -12,10 +12,10 @@ const plan = JSON.parse(fs.readFileSync(planPath, 'utf8'));
 const fps = plan.fps || 24;
 const total = maxSecArg ? Math.min(plan.duration, Number(maxSecArg)) : plan.duration;
 
-const roots = { '/three/': path.join(here, 'node_modules/three/build/'), '/fonts/': path.join(here, 'fonts/'), '/': path.join(here, 'web/') };
+const roots = { '/three/': path.join(here, 'node_modules/three/build/'), '/fonts/': path.join(here, 'fonts/'), '/addons/': path.join(here, 'node_modules/three/examples/jsm/'), '/': path.join(here, 'web/') };
 const server = http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
-  const prefix = url.startsWith('/three/') ? '/three/' : url.startsWith('/fonts/') ? '/fonts/' : '/';
+  const prefix = url.startsWith('/three/') ? '/three/' : url.startsWith('/fonts/') ? '/fonts/' : url.startsWith('/addons/') ? '/addons/' : '/';
   const file = path.join(roots[prefix], url.slice(prefix.length) || 'index.html');
   fs.readFile(file, (err, data) => {
     if (err) { res.writeHead(404); return res.end(); }
