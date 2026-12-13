@@ -147,7 +147,7 @@ function updatePeds(sim, e, fx) {
     if (e > 0 && fx === 'friction' && !p.lie) { const f = Math.min(1, e * 2); rx = -f * Math.PI / 2 * (p.seed < 0.5 ? 1 : -1); y = f * 0.3; swing = 0.8 * Math.sin(e * 12 + p.ph) * (1 - f); }
     if (e > 0 && e < 5 && fx === 'rubber' && !p.lie) swing *= 0.4; // soles gone: careful steps
     E.set(rx, ry, 0); Q.setFromEuler(E); V.set(p.x, y, z);
-    const near = hand.visible ? (Math.abs(p.x - camera.position.x) < 4.5 && z > camera.position.z - 10 && z < camera.position.z + 4) : Math.hypot(p.x - camera.position.x, z - camera.position.z) < 5.5;
+    const near = hand.visible ? (Math.abs(p.x - camera.position.x) < 4.5 && z > camera.position.z - 10 && z < camera.position.z + 4) : Math.hypot(p.x - camera.position.x, z - camera.position.z) < (camera.position.y < 5 ? 10 : 7);
     const base = new THREE.Matrix4().compose(V, Q, S);
     M.copy(base).multiply(P.makeTranslation(0, 2.6, 0)); w.pTorso.setMatrixAt(i, M);
     M.copy(base).multiply(P.makeTranslation(0, 3.42, 0)); w.pHead.setMatrixAt(i, M);
@@ -192,7 +192,7 @@ function applyLook(e, fx, sim) {
   }
   if (world.sea) {
     const frozen = fx === 'freeze' && e >= 0, gone = fx === 'nowater' && during;
-    world.sea.visible = !gone; world.foam.visible = !gone;
+    world.sea.visible = !gone; world.foam.visible = !gone; world.seabed.visible = gone;
     const pos = world.sea.geometry.attributes.position.array, b = world.seaBase, tt = frozen ? plan.eventStart : sim;
     for (let i = 0; i < pos.length; i += 3) pos[i + 2] = Math.sin(b[i] * 0.08 + tt * 1.6) * 0.5 + Math.cos(b[i + 1] * 0.05 + tt) * 0.4;
     world.sea.geometry.attributes.position.needsUpdate = true;
@@ -221,10 +221,11 @@ function cameraFor(shot, lt, t) {
   switch (shot.cam) {
     case 'pov': camera.position.set(10.5 + Math.sin(lt * 0.9) * 0.05, 5.3 + Math.sin(lt * 1.7) * 0.04 + shake, 10 - u * 2); camera.lookAt(beach ? -10 : 0, 3.2, -40); break;
     case 'aerial': camera.position.set(-3 + u * 4, 62 - u * 10, 38 - u * 6); camera.lookAt(0, 0, -25); break;
-    case 'street': camera.position.set(-9.6, 1.6 + shake, 6 - u * 4); camera.lookAt(-1, 1.0, -28); break;
+    case 'street': camera.position.set(-12.6, 2.0 + shake, 6 - u * 4); camera.lookAt(-2, 1.0, -30); break;
     case 'car': camera.position.set(6.6, 1.5 + shake, -4 - u * 3); camera.lookAt(1, 0.9, -15); break;
     case 'crowd': camera.position.set(7.4, 4.4 + shake, 4 - u * 3); camera.lookAt(11, 1.6, -22); break;
     case 'beachwide': camera.position.set(-6 + u * 3, 9, 26); camera.lookAt(-30, 2, -50); break;
+    case 'seaview': camera.position.set(-27 - u * 3, 10 + shake, 14 - u * 3); camera.lookAt(-80, -10, -25); break;
     case 'top': camera.position.set(0, 90 - u * 15, -30); camera.lookAt(0, 0, -31); break;
     default: camera.position.set(10, 6, 14 - u * 3); camera.lookAt(0, 3, -40);
   }

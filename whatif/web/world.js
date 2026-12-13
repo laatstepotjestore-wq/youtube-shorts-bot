@@ -78,9 +78,10 @@ export class World {
       const walk = new THREE.Mesh(new THREE.BoxGeometry(6, 0.3, 480), lam(0xffffff, { map: walkTex() }));
       walk.position.set(s * 11, 0.15, -150); walk.receiveShadow = true; this.root.add(walk);
     }
-    const g = new THREE.Mesh(new THREE.PlaneGeometry(600, 600), lam(this.opts.scene === 'beach' ? 0xffffff : '#5d5a55',
+    const beach = this.opts.scene === 'beach';
+    const g = new THREE.Mesh(new THREE.PlaneGeometry(beach ? 331 : 600, 600), lam(this.opts.scene === 'beach' ? 0xffffff : '#5d5a55',
       this.opts.scene === 'beach' ? { map: sandTex() } : {}));
-    g.rotation.x = -Math.PI / 2; g.position.set(0, -0.02, -150); g.receiveShadow = true; this.root.add(g);
+    g.rotation.x = -Math.PI / 2; g.position.set(beach ? 134.5 : 0, -0.02, -150); g.receiveShadow = true; this.root.add(g);
   }
 
   buildCity() {
@@ -122,6 +123,22 @@ export class World {
     this.sea = new THREE.Mesh(new THREE.PlaneGeometry(400, 600, 60, 60), lam('#2a8bd6', { emissive: new THREE.Color('#0b3a66'), emissiveIntensity: 0.3 }));
     this.sea.rotation.x = -Math.PI / 2; this.sea.position.set(-230, 0.3, -150); this.root.add(this.sea);
     this.seaBase = this.sea.geometry.attributes.position.array.slice();
+    // the sea floor, only seen when the water is gone: a deep basin with rocks, kelp and stranded fish
+    const bed = new THREE.Group(); bed.visible = false; this.root.add(bed); this.seabed = bed;
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(400, 600, 40, 40), lam('#4a3f2e'));
+    floor.rotation.x = -Math.PI / 2; floor.position.set(-232, -0.4, -150);
+    const fp = floor.geometry.attributes.position;
+    for (let i = 0; i < fp.count; i++) { const x = 200 - fp.getX(i); fp.setZ(i, -Math.min(45, 6 + x * 0.6) + Math.sin(i * 1.7) * 0.6); }
+    floor.geometry.computeVertexNormals(); bed.add(floor);
+    const rockM = lam('#5d5a52'), kelpM = lam('#2f6b3a'), fishM = lam('#ff8c2b'), wet = lam('#c9a874');
+    const slope = new THREE.Mesh(new THREE.PlaneGeometry(14, 600), wet); slope.rotation.set(0, Math.PI / 2, 0); slope.scale.set(1, 1, 1); slope.position.set(-31, -3, -150); slope.geometry = new THREE.PlaneGeometry(600, 6); bed.add(slope);
+    for (let i = 0; i < 160; i++) {
+      const x = -36 - r() * 90, z = 30 - r() * 320, d = -Math.min(45, 6 + (-32 - x) * 0.6);
+      const k = r();
+      const m = new THREE.Mesh(new THREE.BoxGeometry(k < 0.5 ? 1.5 + r() * 3 : 0.4, k < 0.5 ? 1 + r() * 2 : 2 + r() * 4, k < 0.5 ? 1.5 + r() * 3 : 0.4), k < 0.5 ? rockM : k < 0.8 ? kelpM : fishM);
+      if (k >= 0.8) { m.scale.set(2, 0.25, 1); }
+      m.position.set(x, d + (k >= 0.8 ? 0.2 : 0.5), z); bed.add(m);
+    }
     // foam line
     const foam = new THREE.Mesh(new THREE.PlaneGeometry(3, 600), lam('#f4fbff')); foam.rotation.x = -Math.PI / 2; foam.position.set(-31, 0.32, -150); this.root.add(foam); this.foam = foam;
     // pier
