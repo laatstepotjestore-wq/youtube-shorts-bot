@@ -1,0 +1,73 @@
+{
+ "id": "007-no-sun",
+ "question": "What if the Sun disappeared for 5 seconds?",
+ "effect": "none",
+ "scene": "beach",
+ "time": "day",
+ "seed": 17,
+ "location": "SUNNY BEACH · 1:30 PM",
+ "stat": "UV INDEX: 8",
+ "countdown_label": "SUN VANISHES IN",
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the *Sun* disappeared for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "No sunlight. No gravity holding Earth in orbit. Sounds like the *end of the world*."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The Sun is about to vanish."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "*Gone.* And here on Earth... *nothing happens*."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Sunlight takes about *8 minutes and 20 seconds* to reach us.",
+   "fact": {
+    "text": "Sunlight needs about 8 minutes 20 seconds to reach Earth.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "And gravity travels at the *speed of light* too, so our orbit doesn't notice either.",
+   "fact": {
+    "text": "GW170817: gravity and light from one collision arrived 1.7 s apart after 130 million years.",
+    "source": "LIGO / Virgo"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "The Sun is already back before anyone could know it was gone."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "But *8 minutes 20 seconds* later, the missing five seconds finally arrive."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The sky *blinks dark* for five seconds... and then it's a normal sunny day again."
+  }
+ ],
+ "title": "What If the Sun Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#whatif",
+  "#space",
+  "#science"
+ ],
+ "next": ""
+}

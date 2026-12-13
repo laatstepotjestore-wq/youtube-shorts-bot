@@ -1,0 +1,24 @@
+{
+ "id": "004-no-glass",
+ "question": "What if all glass disappeared for 5 seconds?",
+ "effect": "glass", "scene": "city", "time": "sunset", "seed": 21,
+ "location": "FINANCIAL DISTRICT · 6:05 PM", "stat": "WINDOWS IN VIEW: 4,000+",
+ "countdown_label": "GLASS DISAPPEARS IN",
+ "lines": [
+  {"phase": "intro", "cam": "pov", "text": "What if every piece of *glass* on Earth vanished for *five seconds*?"},
+  {"phase": "intro", "cam": "aerial", "text": "Windows, windshields, screens. Last year alone, the world shipped *1.24 billion* new smartphones.",
+   "fact": {"text": "Smartphones shipped worldwide in 2024: 1.24 billion.", "source": "IDC"}},
+  {"phase": "countdown", "cam": "pov", "text": "And almost every one of them has a glass screen."},
+  {"phase": "event", "cam": "street", "text": "*Pop.* Every window in the city is suddenly an *open hole*."},
+  {"phase": "event", "cam": "car", "text": "Windshields vanish. Drivers feel the wind hit them at full speed."},
+  {"phase": "event", "cam": "pov", "text": "Your phone screen is *gone*. Just the frame is left."},
+  {"phase": "event", "cam": "aerial", "text": "But the biggest loss is *invisible*. The internet runs on glass.",
+   "fact": {"text": "Undersea fibre-optic cables carry over 99% of intercontinental data.", "source": "TeleGeography"}},
+  {"phase": "after", "cam": "street", "text": "Those cables are made of *glass fibres* as thin as a hair. Over *1.5 million kilometres* of them.",
+   "counter": {"label": "KM OF UNDERSEA CABLE", "from": 0, "to": 1500000, "source": "TeleGeography"}},
+  {"phase": "after", "cam": "pov", "text": "So for five seconds, the *whole world* goes offline."}
+ ],
+ "title": "What If All Glass Disappeared for 5 Seconds?",
+ "hashtags": ["#whatif", "#science", "#technology"],
+ "next": "What if the ocean disappeared for 5 seconds?"
+}

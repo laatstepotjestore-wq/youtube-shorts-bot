@@ -1,0 +1,25 @@
+{
+ "id": "005-no-ocean",
+ "question": "What if the ocean disappeared for 5 seconds?",
+ "effect": "nowater", "scene": "beach", "time": "sunset", "seed": 9,
+ "location": "PACIFIC COAST · 7:20 PM", "stat": "SEA STATE: CALM",
+ "countdown_label": "OCEAN VANISHES IN",
+ "lines": [
+  {"phase": "intro", "cam": "pov", "text": "What if every drop of the *ocean* vanished for *five seconds*?"},
+  {"phase": "intro", "cam": "seaview", "text": "That's about *1.33 billion* cubic kilometres of water. Gone.",
+   "fact": {"text": "Volume of the world ocean: about 1.332 billion km³.", "source": "NOAA / WHOI"}},
+  {"phase": "countdown", "cam": "pov", "text": "Average depth: almost *3.7 kilometres*.",
+   "fact": {"text": "Average ocean depth: 3,682 metres.", "source": "NOAA"}},
+  {"phase": "event", "cam": "seaview", "text": "*Whoosh.* The beach now ends at the edge of a *giant cliff*."},
+  {"phase": "event", "cam": "seaview", "text": "Fish, rocks and kelp lie on the bare sea floor."},
+  {"phase": "event", "cam": "beachwide", "text": "But everything that was floating starts to *fall*."},
+  {"phase": "event", "cam": "seaview", "text": "In free fall, five seconds is enough to drop about *122 metres*.",
+   "fact": {"text": "Free fall: ½ × 9.8 m/s² × (5 s)² ≈ 122 m.", "source": "Basic physics"}},
+  {"phase": "after", "cam": "seaview", "text": "Then the ocean snaps back. And every ship at sea is now *122 metres underwater*."},
+  {"phase": "after", "cam": "pov", "text": "That's around *116,000* merchant ships, sunk in five seconds.",
+   "counter": {"label": "MERCHANT SHIPS AT RISK", "from": 0, "to": 116000, "source": "UNCTAD"}}
+ ],
+ "title": "What If the Ocean Disappeared for 5 Seconds?",
+ "hashtags": ["#whatif", "#ocean", "#science"],
+ "next": "What if all friction disappeared for 5 seconds?"
+}

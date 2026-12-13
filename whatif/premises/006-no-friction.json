@@ -1,0 +1,23 @@
+{
+ "id": "006-no-friction",
+ "question": "What if friction disappeared for 5 seconds?",
+ "effect": "friction", "scene": "city", "time": "day", "seed": 13,
+ "location": "MIDTOWN · 8:45 AM", "stat": "TRAFFIC: MORNING RUSH",
+ "countdown_label": "FRICTION OFF IN",
+ "lines": [
+  {"phase": "intro", "cam": "pov", "text": "What if *friction* disappeared for *five seconds*?"},
+  {"phase": "intro", "cam": "aerial", "text": "Friction is everywhere. About *20 percent* of the world's energy goes into overcoming it.",
+   "fact": {"text": "About 20% of global energy use goes to overcoming friction.", "source": "Holmberg & Erdemir, 2017"}},
+  {"phase": "countdown", "cam": "pov", "text": "Every tire, every shoe, every brake is about to lose its grip."},
+  {"phase": "event", "cam": "street", "text": "Cars can't brake. They can't steer. They just *glide*."},
+  {"phase": "event", "cam": "aerial", "text": "A car doing 50 kilometres an hour slides about *69 metres* in five seconds.",
+   "fact": {"text": "50 km/h = 13.9 m/s. 13.9 m/s × 5 s ≈ 69 m.", "source": "Basic physics"}},
+  {"phase": "event", "cam": "crowd", "text": "Every footstep *slips*. Everyone on the sidewalk hits the ground."},
+  {"phase": "event", "cam": "top", "text": "Even knots come loose, because a knot is held together by *friction*."},
+  {"phase": "after", "cam": "aerial", "text": "Then friction returns, and everything stops right where it slid."},
+  {"phase": "after", "cam": "pov", "text": "Five seconds without friction... and the whole city turns into a *bumper-car* arena."}
+ ],
+ "title": "What If Friction Disappeared for 5 Seconds?",
+ "hashtags": ["#whatif", "#physics", "#science"],
+ "next": "What if the Sun disappeared for 5 seconds?"
+}
