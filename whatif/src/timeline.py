@@ -115,8 +115,10 @@ def build(premise, cfg, kokoro, out_wav):
             overlays.append({"type": "counter", "start": s["start"], "end": s["start"] + dur, **line["counter"]})
         if line.get("pill"):
             overlays.append({"type": "pill", "start": s["start"], "end": s["end"], "text": line["pill"]})
-    overlays.append({"type": "end", "start": duration - end_card + 0.2, "end": duration + 1, "text": "Tomorrow:",
-                     "next": premise.get("next", "")})
+    nxt = premise.get("next") or ""
+    overlays.append({"type": "end", "start": duration - end_card + 0.2, "end": duration + 1,
+                     "text": "Tomorrow:" if nxt else "Your turn:",
+                     "next": nxt or "Comment the next what-if you want simulated"})
 
     plan = {"width": 1080, "height": 1920, "fps": cfg.get("fps", 24), "duration": duration,
             "scene": premise.get("scene", "city"), "time": premise.get("time", "day"), "seed": premise.get("seed", 7),
