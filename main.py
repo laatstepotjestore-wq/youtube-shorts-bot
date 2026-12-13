@@ -1,115 +1,110 @@
-"""Daily pipeline: pick repos -> script -> voice -> video -> upload -> remember."""
+"""Daily blocky story Short: next story -> voice -> 3D render -> captions -> upload -> remember."""
 import argparse
 import datetime as dt
+import glob
 import json
 import os
+import subprocess
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "src"))
-
-from script import build_script, clean_description  # noqa: E402
-
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(ROOT, "src"))
 STATE = os.path.join(ROOT, "state", "posted.json")
 
 
-def load_state():
-    if os.path.exists(STATE):
-        with open(STATE) as f:
+def load_json(p, default):
+    if os.path.exists(p):
+        with open(p) as f:
             return json.load(f)
-    return {"repos": [], "runs": []}
+    return default
 
 
-def save_state(state):
-    os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    with open(STATE, "w") as f:
-        json.dump(state, f, indent=1)
+def next_story(state, only=None):
+    files = sorted(glob.glob(os.path.join(ROOT, "stories", "*.json")))
+    for f in files:
+        s = load_json(f, None)
+        if only and s["id"] != only:
+            continue
+        if only or s["id"] not in state["stories"]:
+            return s
+    return None
 
 
-def make_metadata(theme, repos, cfg):
-    """3-5 relevant hashtags: #shorts + 1 broad + 2-3 niche tags for the theme (more looks spammy)."""
-    n = len(repos)
-    niche = theme.get("hashtags", [])
-    hashtags = (cfg.get("base_hashtags", ["#shorts"]) + niche)[:5]
-    headline = theme.get("headline") or theme["title"].title()
-    title = f"{n} {headline} {niche[0] if niche else ''} #shorts".replace("  ", " ")
-    lines = [f"{n} {theme['title']} (countdown, #1 = most popular). All free and open source:", ""]
-    for i, r in enumerate(reversed(repos), 1):
-        lines.append(f"{i}. {r['name']} - {r.get('card_text') or clean_description(r['description'], 25, r['name'])}")
-        lines.append(f"   {r['url']}")
-    lines += ["", "Which one would you try first? New list every day.", "", " ".join(hashtags)]
-    tags = ["free tools", "open source", "free apps", "ai tools", "useful websites", "tech tips"] + \
-        [h.lstrip("#") for h in niche] + theme.get("tags", [])
-    return title, "\n".join(lines), tags[:15]
+def metadata(story, cfg):
+    tags = story.get("hashtags", []) + cfg.get("base_hashtags", [])
+    seen, hashtags = set(), []
+    for h in tags:
+        if h.lower() not in seen:
+            seen.add(h.lower()); hashtags.append(h)
+    hashtags = hashtags[:5]
+    title = f"{story['title']} #shorts"
+    first = story["beats"][0][0]
+    desc = f"{first}\n\nA new story from a world with one strange rule, every day.\nWhich rule should the next world have? Tell me in the comments.\n\n" + " ".join(hashtags)
+    keywords = ["story", "animation", "short story", "storytime", "3d animation", "blocky", "kids story",
+                "what if", "strange rule", "fantasy story"]
+    return title[:100], desc, keywords
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true", help="render only, no upload, no state change")
-    ap.add_argument("--fixture", help="JSON file with repos instead of the GitHub API (for testing)")
-    ap.add_argument("--theme", type=int, help="force theme index")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--story", help="render this story id (testing)")
+    ap.add_argument("--seconds", type=float, help="only render the first N seconds (testing)")
     ap.add_argument("--out", default=os.path.join(ROOT, "out"))
     args = ap.parse_args()
-
     with open(os.path.join(ROOT, "config.json")) as f:
         cfg = json.load(f)
-    state = load_state()
+    state = load_json(STATE, {"stories": [], "runs": []})
+    state.setdefault("stories", []); state.setdefault("runs", [])
     os.makedirs(args.out, exist_ok=True)
 
-    idx = args.theme if args.theme is not None else len(state["runs"]) % len(cfg["themes"])
-    theme = cfg["themes"][idx]
-    print(f"Theme: {theme['title']}")
+    story = next_story(state, args.story)
+    if not story:
+        sys.exit("No unposted stories left: add new files to stories/.")
+    print("Story:", story["id"], "-", story["title"])
+    cfg["seed"] = dt.date.today().toordinal()
 
-    if args.fixture:
-        with open(args.fixture) as f:
-            repos = json.load(f)[: cfg["repos_per_video"]]
-    else:
-        from fetch import pick_repos
-        repos = None
-        for k in range(len(cfg["themes"])):  # fall through to next theme if one runs dry
-            theme = cfg["themes"][(idx + k) % len(cfg["themes"])]
-            try:
-                repos = pick_repos(theme, cfg, {r.lower() for r in state["repos"]}, args.out)
-                break
-            except RuntimeError as e:
-                print(e)
-        if not repos:
-            sys.exit("No fresh repos found for any theme.")
-    repos = sorted(repos, key=lambda r: r["stars"])  # countdown: most stars shown last as number one
-    print("Repos:", ", ".join(r["full_name"] for r in repos))
-    seed = dt.date.today().toordinal()
-    cfg["seed"] = seed
-
-    segments = build_script(theme, repos, cfg, seed=seed)
-    for s in segments:
-        print(f"  [{s['kind']}] {s['text']}")
-
-    from tts import synthesize
-    from render import render
+    from kokoro_onnx import Kokoro
+    from story import build, write_ass
+    kokoro = Kokoro(os.path.join(ROOT, "models/kokoro-v1.0.onnx"), os.path.join(ROOT, "models/voices-v1.0.bin"))
     wav = os.path.join(args.out, "voice.wav")
-    duration = synthesize(segments, cfg, os.path.join(ROOT, "models"), wav)
-    print(f"Voice: {duration:.1f}s")
-    if duration > 58:
-        print("Warning: longer than 58s; consider repos_per_video=4 or a higher speed.")
+    plan, words = build(story, cfg, kokoro, wav)
+    print(f"Voice: {plan['duration']:.1f}s, {len(plan['shots'])} shots")
+    if plan["duration"] > 178:
+        print("Warning: longer than 3 minutes, YouTube will not treat it as a Short.")
+    with open(os.path.join(args.out, "plan.json"), "w") as f:
+        json.dump(plan, f)
+    ass = os.path.join(args.out, "captions.ass")
+    write_ass(words, ass)
 
-    descriptions = [r.get('card_text') or clean_description(r['description'], 26, r['name']) for r in repos]
-    video = os.path.join(args.out, f"short-{dt.date.today().isoformat()}.mp4")
-    render(segments, repos, descriptions, theme["title"], wav, duration, video, seed=seed)
-    print("Video:", video)
+    raw = os.path.join(args.out, "raw.mp4")
+    cmd = ["node", os.path.join(ROOT, "render.mjs"), os.path.join(args.out, "plan.json"), raw]
+    if args.seconds:
+        cmd.append(str(args.seconds))
+    subprocess.run(cmd, check=True)
 
-    title, desc, tags = make_metadata(theme, repos, cfg)
+    final = os.path.join(args.out, f"{story['id']}.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-i", wav,
+                    "-vf", f"subtitles={ass}:fontsdir={os.path.join(ROOT, 'fonts')}",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", final],
+                   check=True)
+    print("Video:", final)
+    title, desc, keywords = metadata(story, cfg)
     with open(os.path.join(args.out, "metadata.txt"), "w") as f:
-        f.write(title + "\n\n" + desc + "\n\nTags: " + ", ".join(tags))
+        f.write(title + "\n\n" + desc)
 
     if args.dry_run:
         print("Dry run: not uploading.")
         return
     from upload import upload
-    vid = upload(video, title, desc, tags, cfg)
+    vid = upload(final, title, desc, keywords, cfg)
     print(f"Uploaded: https://youtube.com/shorts/{vid}")
-    state["repos"] += [r["full_name"] for r in repos]
-    state["runs"].append({"date": dt.date.today().isoformat(), "theme": theme["title"], "video_id": vid})
-    save_state(state)
+    state["stories"].append(story["id"])
+    state["runs"].append({"date": dt.date.today().isoformat(), "story": story["id"], "video_id": vid})
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    with open(STATE, "w") as f:
+        json.dump(state, f, indent=1)
 
 
 if __name__ == "__main__":
