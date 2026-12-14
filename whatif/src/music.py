@@ -113,3 +113,68 @@ def mix(voice, music, music_db=-20.0, duck_db=-6.0):
     gain = 10 ** (music_db / 20) * (1 - talking * (1 - 10 ** (duck_db / 20)))
     out = voice + music * gain
     return out / max(1.0, np.max(np.abs(out)) / 0.95)
+
+
+# ---------------------------------------------------------------------------
+# Cinematic tension score for What-if videos (also fully synthesized here):
+# a dark pad + pulse before the event, a ticking countdown, a riser into the
+# event, a slow airy pad during the slow-motion seconds and a lighter groove after.
+def _lp(x, a):
+    out = np.empty_like(x); y = 0.0
+    for i, v in enumerate(x):
+        y += a * (v - y); out[i] = y
+    return out
+
+
+def make_tension(duration, seed, countdown_start, event_start, event_end):
+    rng = np.random.default_rng(seed)
+    n = int((duration + 1) * SR); buf = np.zeros(n, np.float32); t = np.arange(n) / SR
+    root = 55 * 2 ** (int(rng.integers(0, 6)) / 12)               # A1..D2
+    minor = [0, 3, 7, 10, 14] if rng.random() < 0.5 else [0, 3, 7, 8, 12]
+    # 1) drone pad over the whole piece (detuned saws, softened)
+    for iv in minor[:4]:
+        f = root * 2 * 2 ** (iv / 12)
+        for d in (-0.15, 0.15):
+            ph = 2 * np.pi * (f + d) * t
+            buf += (0.5 * np.sin(ph) + 0.2 * np.sin(2 * ph) + 0.08 * np.sin(3 * ph)).astype(np.float32) * 0.05
+    swell = 0.6 + 0.4 * np.sin(2 * np.pi * t / 9.0)
+    buf *= swell.astype(np.float32)
+    # 2) pulse (sub + soft kick) before the event, heartbeat-like
+    bpm = int(rng.integers(92, 108)); beat = 60 / bpm
+    kick = _kick(rng)
+    tt = 0.0
+    while tt < event_start - 0.3:
+        _add(buf, kick * (0.35 if tt < countdown_start else 0.55), tt)
+        _add(buf, _note(root, beat * 0.9, "bass") * 0.25, tt)
+        tt += beat * (2 if tt < countdown_start else 1)
+    # 3) clock ticks in the countdown, accelerating
+    tick_t = countdown_start; k = 0
+    while tick_t < event_start - 0.1:
+        tl = np.arange(int(0.03 * SR)) / SR
+        tick = (np.sin(2 * np.pi * 2600 * tl) * np.exp(-tl * 160)).astype(np.float32)
+        _add(buf, tick * 0.35, tick_t)
+        left = event_start - tick_t; tick_t += max(0.12, min(0.5, left / 6)); k += 1
+    # 4) riser (filtered noise + rising tone) into the event
+    rl = max(1.5, min(4.0, event_start - countdown_start))
+    i0, i1 = int((event_start - rl) * SR), int(event_start * SR)
+    if i1 > i0 > 0:
+        m = i1 - i0; tr = np.arange(m) / SR; u = tr / rl
+        noise = rng.standard_normal(m).astype(np.float32); noise = noise - _lp(noise, 0.05)
+        tone = np.sin(2 * np.pi * np.cumsum(root * 4 * (1 + 3 * u ** 2)) / SR)
+        buf[i0:i1] += ((noise * 0.12 + tone * 0.08) * u ** 2).astype(np.float32)
+    # 5) during the slow-motion event: drop the pulse, keep an airy high pad, muffled
+    a, b = int(event_start * SR), int(min(event_end, duration) * SR)
+    if b > a:
+        seg = buf[a:b].copy(); seg = _lp(seg, 0.08) * 1.2
+        tb = np.arange(b - a) / SR
+        for iv in (minor[2] + 12, minor[4] + 12):
+            seg += (np.sin(2 * np.pi * root * 4 * 2 ** (iv / 12) * tb) * 0.025 * np.minimum(1, tb / 1.5)).astype(np.float32)
+        buf[a:b] = seg
+    # 6) after: a lighter groove (kick + hat) so the ending keeps moving
+    hat = _hat(rng); tt = event_end
+    while tt < duration - 1.5:
+        _add(buf, kick * 0.4, tt); _add(buf, hat * 0.2, tt + beat / 2); tt += beat
+    buf = buf[: int(duration * SR)]
+    fade = int(1.2 * SR)
+    buf[: int(0.4 * SR)] *= np.linspace(0, 1, int(0.4 * SR)); buf[-fade:] *= np.linspace(1, 0, fade)
+    return buf / (np.max(np.abs(buf)) or 1)

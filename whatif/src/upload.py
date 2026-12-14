@@ -8,7 +8,7 @@ from googleapiclient.http import MediaFileUpload
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
 
-def upload(video_path, title, description, tags, cfg):
+def upload(video_path, title, description, tags, cfg, publish_at=None):
     creds = Credentials(
         None,
         refresh_token=os.environ["YT_REFRESH_TOKEN"],
@@ -33,6 +33,9 @@ def upload(video_path, title, description, tags, cfg):
             "containsSyntheticMedia": bool(cfg.get("contains_synthetic_media", False)),
         },
     }
+    if publish_at:  # scheduled premiere: private until YouTube publishes it at the slot time
+        body["status"]["privacyStatus"] = "private"
+        body["status"]["publishAt"] = publish_at
     media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     resp = None

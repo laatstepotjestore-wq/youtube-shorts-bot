@@ -77,8 +77,9 @@ def build(premise, cfg, kokoro, out_wav):
 
     audio = voice_audio
     if cfg.get("music", True):
-        from music import make_beat, mix
-        audio = mix(audio, make_beat(duration, seed=cfg.get("seed", 0)), music_db=cfg.get("music_db", -22))
+        from music import make_tension, mix
+        score = make_tension(duration, cfg.get("seed", 0), countdown_start, event_start, event_end)
+        audio = mix(audio, score, music_db=cfg.get("music_db", -16), duck_db=-4)
     b = _boom(seed=cfg.get("seed", 0)); i0 = int(event_start * SR)
     audio[i0:i0 + len(b)] += 0.55 * b[: len(audio) - i0]
     audio = audio / max(1.0, np.max(np.abs(audio)) / 0.95)
@@ -117,7 +118,7 @@ def build(premise, cfg, kokoro, out_wav):
             overlays.append({"type": "pill", "start": s["start"], "end": s["end"], "text": line["pill"]})
     nxt = premise.get("next") or ""
     overlays.append({"type": "end", "start": duration - end_card + 0.2, "end": duration + 1,
-                     "text": "Tomorrow:" if nxt else "Your turn:",
+                     "text": "Next:" if nxt else "Your turn:",
                      "next": nxt or "Comment the next what-if you want simulated"})
 
     plan = {"width": 1080, "height": 1920, "fps": cfg.get("fps", 24), "duration": duration,
