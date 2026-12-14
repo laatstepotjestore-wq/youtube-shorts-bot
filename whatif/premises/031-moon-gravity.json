@@ -1,0 +1,67 @@
+{
+ "id": "031-moon-gravity",
+ "question": "What if Earth had the Moon's gravity for 5 seconds?",
+ "effect": "jump",
+ "scene": "city",
+ "time": "day",
+ "seed": 31,
+ "location": "PLAZA · 11:20 AM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "MOON GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly had the *Moon's gravity* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Gravity on the Moon is about *1.62 metres per second squared*, about *one sixth* of Earth's.",
+   "fact": {
+    "text": "Lunar surface gravity: ~1.62 m/s² (≈ 0.17 g).",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every step on this street is about to turn into a giant leap."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Boing.* Every footstep launches people into the air."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "A normal jump would carry you *six times* higher than usual."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Cars bounce on their springs, and loose papers float like feathers."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Astronauts on the Moon learned to *hop* instead of walk. Here, everyone would have to learn in five seconds."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then Earth's gravity snaps back, and everyone mid-hop lands hard."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Would you take the jump?"
+  }
+ ],
+ "title": "What If Earth Had the Moon's Gravity for 5 Seconds?",
+ "hashtags": [
+  "#moon"
+ ]
+}

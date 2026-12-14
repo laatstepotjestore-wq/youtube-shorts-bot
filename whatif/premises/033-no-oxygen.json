@@ -1,0 +1,63 @@
+{
+ "id": "033-no-oxygen",
+ "question": "What if all oxygen disappeared for 5 seconds?",
+ "effect": "none",
+ "scene": "beach",
+ "time": "day",
+ "seed": 45,
+ "location": "BEACH · 12:30 PM",
+ "stat": "OXYGEN: 21%",
+ "countdown_label": "OXYGEN GONE IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *oxygen* atom in the air vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "Oxygen makes up about *21 percent* of the air. Most of the rest is nitrogen."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "One in every five air molecules is about to disappear."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "*Gone.* And surprisingly, the sky stays *blue*."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Nitrogen scatters sunlight too, so the sky looks almost exactly the same."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Every flame on Earth goes out instantly. Grills, candles, car engines, all of them."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "But you have enough oxygen in your blood to stay conscious through these five seconds."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the oxygen returns, and engines sputter back to life."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The only clue it ever happened: every barbecue on the beach needs relighting."
+  }
+ ],
+ "title": "What If All Oxygen Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#chemistry"
+ ]
+}

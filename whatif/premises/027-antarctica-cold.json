@@ -1,0 +1,67 @@
+{
+ "id": "027-antarctica-cold",
+ "question": "What if the whole Earth got as cold as Antarctica's record for 5 seconds?",
+ "effect": "freeze",
+ "scene": "city",
+ "time": "night",
+ "seed": 3,
+ "location": "MIDTOWN · 10:15 PM",
+ "stat": "TEMPERATURE: 6 °C",
+ "countdown_label": "DEEP FREEZE IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every city on Earth hit the *coldest temperature ever recorded*, for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "That record is *minus 89.2 degrees*, measured at Vostok Station in Antarctica.",
+   "fact": {
+    "text": "Lowest temperature ever recorded: −89.2 °C, Vostok, 21 July 1983.",
+    "source": "WMO"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The whole city is about to drop almost a hundred degrees."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Crack.* Frost races across every window and windshield."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Your breath freezes into ice crystals the moment it leaves your mouth."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Fuel turns thick like syrup, and car batteries lose most of their power."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "But five seconds is too short to freeze a person solid. Your coat would actually save you."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the warmth comes back, and the frost melts into a thin layer of water everywhere."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "At Vostok, people live through this every winter. Would you?"
+  }
+ ],
+ "title": "What If Earth Got as Cold as Antarctica for 5 Seconds?",
+ "hashtags": [
+  "#cold"
+ ]
+}

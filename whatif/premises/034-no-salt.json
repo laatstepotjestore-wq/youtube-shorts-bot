@@ -1,0 +1,67 @@
+{
+ "id": "034-no-salt",
+ "question": "What if all the salt left the ocean for 5 seconds?",
+ "effect": "none",
+ "scene": "beach",
+ "time": "sunset",
+ "seed": 52,
+ "location": "SUNSET BEACH · 5:20 PM",
+ "stat": "SALINITY: 3.5%",
+ "countdown_label": "SALT VANISHES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if all the *salt* left the ocean for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Seawater is about *3.5 percent* salt. Sounds like a little."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every grain of salt in the sea is about to be pulled out."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Shhh.* The ocean is suddenly fresh water."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "If you spread all that salt over Earth's land, it would form a layer about *166 metres* thick.",
+   "fact": {
+    "text": "Ocean salt spread over all land: a layer ~166 m thick.",
+    "source": "USGS / NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "That's about as tall as a *40-storey* building, covering every continent."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Fresh water is less dense, so every ship sits a little lower in the water."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the salt dissolves back in, and the ocean tastes normal again."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds is too short to notice... unless you happened to take a sip."
+  }
+ ],
+ "title": "What If All the Salt Left the Ocean for 5 Seconds?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

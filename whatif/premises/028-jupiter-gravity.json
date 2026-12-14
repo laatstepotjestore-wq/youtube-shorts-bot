@@ -1,0 +1,71 @@
+{
+ "id": "028-jupiter-gravity",
+ "question": "What if Earth had Jupiter's gravity for 5 seconds?",
+ "effect": "heavy",
+ "scene": "beach",
+ "time": "day",
+ "seed": 10,
+ "location": "SUNNY BEACH · 1:10 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "JUPITER GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly had *Jupiter's gravity* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "Gravity at Jupiter's cloud tops is about *24.8 metres per second squared*. That's *2.5 times* Earth's.",
+   "fact": {
+    "text": "Jupiter's gravity: 24.79 m/s², about 2.5× Earth's.",
+    "source": "ESA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everyone on this beach is about to weigh two and a half times more."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Thud.* Legs give way. Almost everyone drops to the sand."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "A 70 kilo person suddenly feels like *175 kilos*."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Most people black out at around *4 to 5 g*, so you'd stay awake... but barely move.",
+   "fact": {
+    "text": "Most people black out at 4–5 g head-to-toe.",
+    "source": "PBS NOVA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Waves flatten, and the ferris wheel groans under its own weight."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then Earth's gravity returns, and everyone feels like they could fly."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "And on Jupiter itself, you couldn't even stand: there's no solid surface at all."
+  }
+ ],
+ "title": "What If Earth Had Jupiter's Gravity for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

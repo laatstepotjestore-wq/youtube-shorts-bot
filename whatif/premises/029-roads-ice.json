@@ -1,0 +1,75 @@
+{
+ "id": "029-roads-ice",
+ "question": "What if every road turned to ice for 5 seconds?",
+ "effect": "friction",
+ "scene": "city",
+ "time": "night",
+ "seed": 17,
+ "location": "AVENUE · 7:40 PM",
+ "stat": "ROAD: DRY",
+ "countdown_label": "ICE FORMS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every road on Earth turned into *ice* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "On dry asphalt, a tire grips with a friction coefficient of about *0.7*.",
+   "fact": {
+    "text": "Car tire on dry asphalt: friction coefficient ≈ 0.72.",
+    "source": "Engineering ToolBox"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "In a moment, that grip drops to almost nothing."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Swish.* Every car on the avenue starts to *slide*."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "On ice, a locked tire grips at only about *0.1*.",
+   "fact": {
+    "text": "Locked tires on ice: friction coefficient ≈ 0.10.",
+    "source": "SAE Technical Paper 960959"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Braking distances become about *ten times* longer than on dry concrete.",
+   "fact": {
+    "text": "Braking distances on glare ice were about 10× those on dry concrete.",
+    "source": "Highway Research Board"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Pedestrians stepping off the curb go down like bowling pins."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the ice vanishes, and every car stops wherever it slid to."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of ice... and the whole city needs a tow truck."
+  }
+ ],
+ "title": "What If Every Road Turned to Ice for 5 Seconds?",
+ "hashtags": [
+  "#winter"
+ ]
+}

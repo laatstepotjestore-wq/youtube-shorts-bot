@@ -1,0 +1,71 @@
+{
+ "id": "032-ocean-rises-city",
+ "question": "What if sea level rose 70 metres in 5 seconds?",
+ "effect": "flood",
+ "scene": "city",
+ "time": "day",
+ "seed": 38,
+ "location": "DOWNTOWN · 3:05 PM",
+ "stat": "SEA LEVEL: +0 m",
+ "countdown_label": "WATER RISES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the ocean rose *70 metres* in *five seconds*, right in the middle of a city?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "That's how much sea level would rise if every glacier and ice cap melted.",
+   "fact": {
+    "text": "If all glaciers and ice caps melted, sea level would rise ~70 m.",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The water is about to come up the avenue."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "*Roar.* Water floods the street from every direction."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The Statue of Liberty is about *93 metres* tall from the ground to the torch.",
+   "fact": {
+    "text": "Statue of Liberty: 93 m from ground to tip of torch.",
+    "source": "National Park Service"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "top",
+   "text": "So at 70 metres, only her head and torch would stay above the water."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Only the tallest towers poke out, like islands in a new sea."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "In this simulation, the water drains away. In real life, it would take thousands of years of melting."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "How high up is the place you're sitting right now?"
+  }
+ ],
+ "title": "What If Sea Level Rose 70m in 5 Seconds?",
+ "hashtags": [
+  "#climate"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "035-phones-die",
+ "question": "What if every phone died for 5 seconds?",
+ "effect": "nonet",
+ "scene": "city",
+ "time": "night",
+ "seed": 59,
+ "location": "TIMES SQ · 9:05 PM",
+ "stat": "PHONES IN USE: BILLIONS",
+ "countdown_label": "PHONES DIE IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *phone* on Earth died for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Last year alone, the world bought *1.24 billion* new smartphones.",
+   "fact": {
+    "text": "Smartphones shipped worldwide in 2024: 1.24 billion.",
+    "source": "IDC"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every screen in every hand is about to go black."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "*Click.* Your phone goes dark."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Everyone on the street looks up at the same moment."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Maps freeze. Calls drop. Payments fail at the checkout."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "And for five seconds, people actually look at each other."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the phones reboot, and billions of people check them at the same time."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Could you go five seconds without yours?"
+  }
+ ],
+ "title": "What If Every Phone Died for 5 Seconds?",
+ "hashtags": [
+  "#tech"
+ ]
+}

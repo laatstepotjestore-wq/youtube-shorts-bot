@@ -1,0 +1,63 @@
+{
+ "id": "036-windows-vanish",
+ "question": "What if every window vanished for 5 seconds?",
+ "effect": "glass",
+ "scene": "city",
+ "time": "night",
+ "seed": 66,
+ "location": "FINANCIAL DISTRICT · 8:30 PM",
+ "stat": "WINDOWS IN VIEW: 4,000+",
+ "countdown_label": "WINDOWS VANISH IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *window* on Earth vanished for *five seconds*, at night?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Every office tower is wrapped in glass. Every car has five or six windows."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every pane in the city is about to disappear."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Pop.* Every building suddenly has *open holes* instead of windows."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Drivers feel the cold night air hit them at full speed."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "Your phone's glass screen is gone too. Just the frame is left."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Up in the towers, papers start flying out into the night."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the glass reappears, but not where the papers were."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds without windows... and the city has a new paper blizzard."
+  }
+ ],
+ "title": "What If Every Window Vanished for 5 Seconds?",
+ "hashtags": [
+  "#city"
+ ]
+}

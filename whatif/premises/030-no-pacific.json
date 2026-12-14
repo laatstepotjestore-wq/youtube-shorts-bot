@@ -1,0 +1,67 @@
+{
+ "id": "030-no-pacific",
+ "question": "What if the Pacific Ocean disappeared for 5 seconds?",
+ "effect": "nowater",
+ "scene": "beach",
+ "time": "night",
+ "seed": 24,
+ "location": "PACIFIC COAST · 9:50 PM",
+ "stat": "TIDE: HIGH",
+ "countdown_label": "PACIFIC VANISHES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the *Pacific Ocean* vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "It's the largest and deepest ocean on Earth. On average, about *4,000 metres* deep."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The water in front of this beach is about to disappear."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Whoosh.* The beach now ends at the edge of an *abyss*."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Somewhere out there is the *Challenger Deep*, almost *11 kilometres* down.",
+   "fact": {
+    "text": "Challenger Deep, Mariana Trench: ~10,935 m deep.",
+    "source": "NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Mount Everest could sit in it, and its peak would still be underwater."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Every whale, every shark, every ship starts to fall toward the sea floor."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the Pacific crashes back in, and the ships are now far below the surface."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds... and the biggest shipwreck event in history."
+  }
+ ],
+ "title": "What If the Pacific Ocean Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#ocean"
+ ]
+}
