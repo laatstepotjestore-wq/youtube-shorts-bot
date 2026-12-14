@@ -3,9 +3,23 @@
   "speed": 1.05,
   "fps": 24,
   "music": true,
-  "music_db": -24,
+  "music_db": -16,
   "made_for_kids": false,
   "category_id": "27",
   "privacy": "public",
-  "base_hashtags": ["#whatif", "#science", "#shorts"]
+  "base_hashtags": [
+    "#whatif",
+    "#pov",
+    "#simulation",
+    "#science",
+    "#physics"
+  ],
+  "publish_slots_et": [
+    "07:30",
+    "11:30",
+    "14:30",
+    "17:30",
+    "20:00",
+    "22:00"
+  ]
 }

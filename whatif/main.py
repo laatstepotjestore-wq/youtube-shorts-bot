@@ -30,12 +30,14 @@ def next_premise(state, only=None):
 
 
 def metadata(p, cfg):
-    seen, tags = set(), []
-    for h in p.get("hashtags", []) + cfg.get("base_hashtags", []):
-        if h.lower() not in seen:
-            seen.add(h.lower()); tags.append(h)
-    tags = tags[:4]
-    title = f"{p['title']} #shorts"
+    """Title with 2 hashtags, a comment prompt, the sources, and 5 hashtags (#whatif first: the first tag
+    is the strongest category signal; 3-5 specific tags beat long generic lists)."""
+    base = cfg.get("base_hashtags", ["#whatif", "#pov", "#simulation", "#science", "#physics"])
+    topic = [h for h in p.get("hashtags", []) if h.lower() not in {b.lower() for b in base}]
+    tags = (base[:4] + topic[:1] + base[4:])[:5]
+    title = f"{p['title']} #whatif #simulation"
+    if len(title) > 100:
+        title = f"{p['title']} #whatif"
     srcs = []
     for line in p["lines"]:
         for k in ("fact", "counter"):
@@ -43,14 +45,37 @@ def metadata(p, cfg):
                 s = line[k]["source"]
                 if s not in srcs:
                     srcs.append(s)
-    desc = (f"{p['question']} A 3D simulation, second by second.\n\n"
+    nxt = p.get("next") or "a new what-if"
+    desc = (f"{p['question']} Simulated second by second.\n"
+            f"Would you survive it? Which one next? 👇\n\n"
             f"Sources: {', '.join(srcs)}.\n"
-            f"Simplified simulation for fun: the facts are real, the scenario is not.\n\n"
-            f"Tomorrow: {p.get('next', 'a new what-if')}\n"
-            f"Which what-if should I simulate next? Tell me in the comments.\n\n" + " ".join(tags))
+            f"Simplified 3D simulation: the facts are real, the scenario is not.\n"
+            f"Next: {nxt}\n\n" + " ".join(tags))
     keywords = ["what if", "simulation", "3d simulation", "science", "physics", "what would happen",
-                "hypothetical", "5 seconds", "explained", "facts"]
+                "hypothetical", "5 seconds", "pov", "explained", "facts"]
     return title[:100], desc, keywords
+
+
+def publish_time(cfg, now=None):
+    """Next posting slot (US Eastern, where most English Shorts viewers are). Uploads are scheduled for the
+    slot; if this run is running late and the next slot is far away, the video goes out right away."""
+    from zoneinfo import ZoneInfo
+    slots = cfg.get("publish_slots_et", [])
+    if not slots:
+        return None
+    tz = ZoneInfo("America/New_York")
+    now = now or dt.datetime.now(dt.timezone.utc)
+    local = now.astimezone(tz)
+    cands = []
+    for d in (0, 1):
+        day = (local + dt.timedelta(days=d)).date()
+        for s in slots:
+            hh, mm = map(int, s.split(":"))
+            cands.append(dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz))
+    nxt = min(c for c in cands if c >= local + dt.timedelta(minutes=5))
+    if nxt - local > dt.timedelta(minutes=100):
+        return None
+    return nxt.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def main():
@@ -70,6 +95,10 @@ def main():
     if not p:
         sys.exit("No unposted premises left: add new files to premises/.")
     print("Premise:", p["id"], "-", p["question"])
+    # the end card teases whatever comes next in the queue
+    state_after = {"premises": state["premises"] + [p["id"]]}
+    nxt = next_premise(state_after)
+    p["next"] = nxt["question"] if nxt else ""
     cfg["seed"] = dt.date.today().toordinal()
 
     from kokoro_onnx import Kokoro
@@ -105,10 +134,11 @@ def main():
         print("Dry run: not uploading.")
         return
     from upload import upload
-    vid = upload(final, title, desc, keywords, cfg)
-    print(f"Uploaded: https://youtube.com/shorts/{vid}")
+    when = publish_time(cfg)
+    vid = upload(final, title, desc, keywords, cfg, publish_at=when)
+    print(f"Uploaded: https://youtube.com/shorts/{vid}", f"(goes public at {when})" if when else "(public now)")
     state["premises"].append(p["id"])
-    state["runs"].append({"date": dt.date.today().isoformat(), "premise": p["id"], "video_id": vid})
+    state["runs"].append({"date": dt.date.today().isoformat(), "premise": p["id"], "video_id": vid, "publish_at": when})
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     with open(STATE, "w") as f:
         json.dump(state, f, indent=1)
