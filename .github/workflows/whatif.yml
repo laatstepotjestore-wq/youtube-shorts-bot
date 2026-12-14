@@ -2,7 +2,7 @@ name: What-If Shorts (6 per dag)
 
 on:
   schedule:
-    # 6 per dag. Elke run begint ~70 min voor het publicatiemoment (Amerikaanse oostkust-tijd)
+    # 6 per dag (schema opnieuw geregistreerd 14-12). Elke run begint ~70 min voor het publicatiemoment (Amerikaanse oostkust-tijd)
     # en zet de video ingepland klaar: 07:30, 11:30, 14:30, 17:30, 20:00 en 22:00 ET.
     - cron: "17 11 * * *"
     - cron: "17 15 * * *"
