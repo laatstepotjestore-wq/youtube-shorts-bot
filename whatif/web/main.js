@@ -232,7 +232,7 @@ let tintOn = false;
 function applyLook(e, fx, sim) {
   const during = e >= 0 && e < (plan.eventLen || 5);
   let sky = plan.time;
-  if (fx === 'freeze' && e >= 0) sky = 'frozen';
+  if (fx === 'freeze' && e >= 0) sky = plan.time === 'night' ? 'night' : 'frozen';
   if (fx === 'darkness' && during) sky = 'dark';
   if (fx === 'noair' && during) sky = 'space';
   if (fx === 'noclouds' && during) sky = plan.time + 'clear';
