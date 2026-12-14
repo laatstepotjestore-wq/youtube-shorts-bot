@@ -58,6 +58,7 @@ function facadeTex(style, base, lit, r, mode = 'normal') {
       g.fillStyle = style === 2 ? '#e9e4da' : 'rgba(30,30,35,0.75)'; g.fillRect(wx - 5, wy - 5, ww + 10, wh + 10);
       let glass;
       if (mode === 'glassless') glass = '#0d0e10';
+      else if (mode === 'off') glass = r() < 0.08 ? '#3a2f1c' : '#07090d';
       else if (mode === 'frozen') glass = '#c7e4f5';
       else if (lit) glass = r() < 0.55 ? '#ffd98a' : '#1f2a44';
       else { const gr = g.createLinearGradient(wx, wy, wx + ww, wy + wh); gr.addColorStop(0, '#a9cbe6'); gr.addColorStop(0.5, '#5c86ad'); gr.addColorStop(1, '#34506f'); glass = gr; }
@@ -263,7 +264,7 @@ export class World {
         if (z > -190 && r() < 0.75) {
           const bw = Math.min(w - 3, 9), bh = bw * 1.5, by = 9 + bh / 2 + r() * 8;
           const bb = new THREE.Mesh(new THREE.PlaneGeometry(bw, bh), new THREE.MeshBasicMaterial({ map: billboardTex(bill++), toneMapped: false }));
-          bb.position.set(s * 13.7, by, zc); bb.rotation.y = -s * Math.PI / 2; this.root.add(bb);
+          bb.position.set(s * 13.7, by, zc); bb.rotation.y = -s * Math.PI / 2; this.root.add(bb); (this.billboards ||= []).push(bb);
           this.vc(at(new THREE.BoxGeometry(0.3, bh + 0.4, bw + 0.4), s * 13.92, by, zc), '#1c1d20');
         }
         z -= w + 0.3;
@@ -287,8 +288,8 @@ export class World {
     const headG = at(new THREE.BoxGeometry(0.42, 0.16, 0.9), 0, 8.15, -2.0);
     const lamps = [];
     for (let z = 24; z > -300; z -= 30) for (const s of [-1, 1]) { if (!city && s < 0) continue; lamps.push([s * 8.6, z, s]); }
-    const pm = new THREE.InstancedMesh(poleG, matte('#2b2e33'), lamps.length);
-    const hm = new THREE.InstancedMesh(headG, new THREE.MeshLambertMaterial({ color: '#fff4d6', emissive: '#ffd27a', emissiveIntensity: this.night ? 3 : 0.2 }), lamps.length);
+    const pm = new THREE.InstancedMesh(poleG, matte('#2b2e33'), lamps.length); this.lampPoles = pm;
+    const hm = this.lampHeads = new THREE.InstancedMesh(headG, new THREE.MeshLambertMaterial({ color: '#fff4d6', emissive: '#ffd27a', emissiveIntensity: this.night ? 3 : 0.2 }), lamps.length);
     lamps.forEach(([x, z, s], i) => { const m = new THREE.Matrix4().compose(new THREE.Vector3(x, 0, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, s > 0 ? Math.PI / 2 : -Math.PI / 2, 0)), new THREE.Vector3(1, 1, 1)); pm.setMatrixAt(i, m); hm.setMatrixAt(i, m); });
     this.add(pm); this.add(hm, false);
     if (!city) return;
@@ -409,7 +410,7 @@ export class World {
     for (let i = 0; i < n; i++) { const k = kinds[Math.floor(r() * kinds.length)]; counts[k] = (counts[k] || 0) + 1; plan.push(k); }
     this.paint = std(0xffffff, { roughness: 0.25, metalness: 0.35, envMapIntensity: 2.6 });
     this.glassMat = std('#16202b', { roughness: 0.06, metalness: 0.2, envMapIntensity: 3.5 });
-    const trimMat = matte(0xffffff, { vertexColors: true, roughness: 0.6 }), lightMat = new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false });
+    const trimMat = matte(0xffffff, { vertexColors: true, roughness: 0.6 }), lightMat = this.carLightMat = new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false });
     const tg = new THREE.CylinderGeometry(1, 1, 1, 14); tg.rotateZ(Math.PI / 2);
     const rg = merge([paint(new THREE.CylinderGeometry(0.62, 0.62, 1.0, 10), '#3a3d42'), paint(new THREE.CylinderGeometry(0.2, 0.2, 1.1, 6), '#e5e7eb'),
       ...[0, 1, 2].map((k) => paint(at(new THREE.BoxGeometry(1.16, 1.06, 0.1), 0, 0, 0, 0, k / 3 * Math.PI, 0), '#d1d5db'))]);
@@ -437,15 +438,15 @@ export class World {
   }
 
   // place car i: base matrix (ground contact, heading), wheel rotation angle, tyres present?, hide?
-  setCar(i, base, wheelAngle, tiresOn, hide) {
+  setCar(i, base, wheelAngle, tiresOn, hide, metal = true) {
     const c = this.cars[i], T = this.carTypes[c.kind], md = this.models[c.kind], j = c.j;
     const M = new THREE.Matrix4(), Z = new THREE.Matrix4().makeScale(0, 0, 0);
     const drop = tiresOn ? 0 : md.tr - md.tr * 0.62; // rims are 62% of the tyre radius
     M.copy(base).multiply(new THREE.Matrix4().makeTranslation(0, -drop, 0));
-    for (const k of ['body', 'roof', 'glass', 'trim', 'lights']) T[k].setMatrixAt(j, hide ? Z : M);
+    for (const k of ['body', 'roof', 'glass', 'trim', 'lights']) T[k].setMatrixAt(j, hide || (!metal && k !== 'glass') ? Z : M);
     md.wheels.forEach(([x, y, z], k) => {
       const W = M.clone().multiply(new THREE.Matrix4().makeTranslation(x, y, z)).multiply(new THREE.Matrix4().makeRotationX(wheelAngle));
-      T.rims.setMatrixAt(j * 4 + k, hide ? Z : W.clone().multiply(new THREE.Matrix4().makeScale(0.25, md.tr, md.tr)));
+      T.rims.setMatrixAt(j * 4 + k, hide || !metal ? Z : W.clone().multiply(new THREE.Matrix4().makeScale(0.25, md.tr, md.tr)));
       T.tires.setMatrixAt(j * 4 + k, hide || !tiresOn ? Z : W.multiply(new THREE.Matrix4().makeScale(0.24, md.tr, md.tr)));
     });
   }
@@ -509,10 +510,19 @@ export class World {
     this.trees.forEach(([x, z], i) => { const near = cam.y < 6 && Math.hypot(x - cam.x, z - cam.z) < 13 && z < cam.z + 2; for (const m of this.treeMeshes) m.setMatrixAt(i, near ? Z : this.treeMats[i]); });
     for (const m of this.treeMeshes) m.instanceMatrix.needsUpdate = true;
   }
-  setWindowsMode(mode) { // 'normal' | 'glassless' | 'frozen'
+  setPower(on) { // city blackout: lamps, billboards, lit windows, car lights
+    if (this._power === on) return; this._power = on;
+    if (this.lampHeads) this.lampHeads.material.emissiveIntensity = on ? (this.night ? 3 : 0.2) : 0;
+    this.carLightMat.color.set(on ? '#ffffff' : '#2a2a2a');
+  }
+  setScreens(on) { // billboards / screens
+    if (this._screens === on) return; this._screens = on;
+    for (const b of this.billboards || []) b.material.color.set(on ? '#ffffff' : '#0a0a0c');
+  }
+  setWindowsMode(mode) { // 'normal' | 'glassless' | 'frozen' | 'off'
     if (this._winMode === mode) return; this._winMode = mode;
     for (const w of this.windowMats) {
-      const tex = facadeTex(w.style, w.base, this.night && mode !== 'frozen', rnd(w.style * 13 + w.base.length), mode);
+      const tex = facadeTex(w.style, w.base, this.night && mode !== 'frozen' && mode !== 'off', rnd(w.style * 13 + w.base.length), mode);
       w.mat.map.dispose(); w.mat.map = tex; w.mat.needsUpdate = true;
     }
   }

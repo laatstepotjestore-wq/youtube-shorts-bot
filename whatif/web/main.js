@@ -6,6 +6,7 @@ import { FXAAShader } from 'three/addons/shaders/FXAAShader.js';
 let post;
 import { drawOverlay, loadFonts } from './overlay.js';
 
+let gray = false, flood = null;
 let plan, renderer, scene, camera, world, sun, hemi, gl, out, octx, hand, phoneScreen, stars, snow, pmrem, vignette;
 const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), V = new THREE.Vector3(), S = new THREE.Vector3(1, 1, 1);
 const P = new THREE.Matrix4();
@@ -13,8 +14,9 @@ const P = new THREE.Matrix4();
 const SKIES = {
   day: { top: '#2f7fd6', mid: '#8cc4f0', bottom: '#e4f1fb', sun: 3.4, hemi: 2.6, fog: '#cfe3f3', sunCol: '#fff1d6', clouds: 0.9, sunY: 0.62 },
   sunset: { top: '#3a4a8c', mid: '#f08a5d', bottom: '#ffd29a', sun: 2.8, hemi: 1.9, fog: '#f3bf94', sunCol: '#ffb56b', clouds: 0.8, sunY: 0.08 },
-  night: { top: '#03071a', mid: '#0d1838', bottom: '#1e2a52', sun: 0.25, hemi: 0.6, fog: '#141c33', sunCol: '#9db4ff', clouds: 0.15, sunY: 0.5 },
+  night: { top: '#050b24', mid: '#14224a', bottom: '#2a3a6a', sun: 0.9, hemi: 1.6, fog: '#141c33', sunCol: '#9db4ff', clouds: 0.15, sunY: 0.5 },
   dark: { top: '#000000', mid: '#020308', bottom: '#05070d', sun: 0.0, hemi: 0.05, fog: '#020306', sunCol: '#000000', clouds: 0, sunY: 0.5 },
+  space: { top: '#000000', mid: '#02030a', bottom: '#0a0d18', sun: 3.4, hemi: 0.35, fog: '#05070d', sunCol: '#ffffff', clouds: 0, sunY: 0.62 },
   frozen: { top: '#7fb3d9', mid: '#c4e2f5', bottom: '#f2faff', sun: 2.8, hemi: 2.8, fog: '#e3f2fc', sunCol: '#f4fbff', clouds: 0.5, sunY: 0.5 },
 };
 // equirectangular sky: gradient, sun glow and soft clouds; also used (blurred) as the reflection environment
@@ -40,14 +42,14 @@ function skyTex(s) {
 }
 let skyKey = null; const skyCache = {};
 function setSky(k) {
-  if (skyKey === k) return; skyKey = k; const s = SKIES[k];
+  if (skyKey === k) return; skyKey = k; const s = SKIES[k] || { ...SKIES[k.replace('clear', '')], clouds: 0 };
   if (!skyCache[k]) { const t = skyTex(s); skyCache[k] = { bg: t, env: pmrem.fromEquirectangular(t).texture }; }
   scene.background = skyCache[k].bg; scene.environment = skyCache[k].env; scene.environmentIntensity = 0.45;
   scene.fog = new THREE.Fog(s.fog, 120, 420);
   sun.intensity = s.sun; sun.color.set(s.sunCol === '#000000' ? '#ffffff' : s.sunCol); hemi.intensity = s.hemi;
   hemi.color.set(s.mid); hemi.groundColor.set(plan.scene === 'beach' ? '#c9b38a' : '#6a655e');
   sun.userData.elev = Math.max(0.12, s.sunY);
-  if (stars) stars.visible = k === 'dark' || k === 'night';
+  if (stars) stars.visible = k === 'dark' || k === 'night' || k === 'space';
 }
 
 window.setup = async (p) => {
@@ -82,6 +84,7 @@ window.setup = async (p) => {
     vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.42)'); g.fillStyle = vg; g.fillRect(0, 0, p.width, p.height); }
   scene.add(sun); scene.add(sun.target);
   window.__tris = () => { const o = {}; scene.traverse((m) => { if (m.isMesh) { const g = m.geometry, t = (g.index ? g.index.count : g.attributes.position.count) / 3 * (m.isInstancedMesh ? m.count : 1); const k = m.isInstancedMesh ? 'inst:' + (m.material.color ? m.material.color.getHexString() : '') + ':' + Math.round(t / (m.count||1)) + 'x' + m.count : 'mesh'; o[k] = (o[k] || 0) + t; } }); return o; };
+  if (p.effect === 'flood') { flood = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: '#1f6fa8', roughness: 0.12, transparent: true, opacity: 0.88, envMapIntensity: 3, side: THREE.DoubleSide })); flood.rotation.x = -Math.PI / 2; flood.position.set(0, -1, -150); flood.visible = false; scene.add(flood); }
   world = new World(scene, { scene: p.scene, time: p.time, seed: p.seed || 7 }); window.__world = world;
   // stars
   const sg = new THREE.BufferGeometry(); const sp = []; const r = rnd(3);
@@ -128,6 +131,17 @@ function simTime(t) {
 }
 
 // ---------- per-frame world update ----------
+// world clock for moving things: frozen, rewound or fast-forwarded during the event
+function warp(sim, e, fx) {
+  const s0 = plan.eventStart, L = plan.eventLen || 5;
+  if (e <= 0) return sim;
+  if (fx === 'freeze' || fx === 'stop') return e < L || fx === 'freeze' ? s0 : s0 + (e - L);
+  if (fx === 'timeback') return e < L ? s0 - e * 2 : s0 - L * 2 + (e - L);
+  if (fx === 'timefast') return e < L ? s0 + e * 40 : s0 + L * 40 + (e - L);
+  return sim;
+}
+// height for reversed gravity: pulled up at g during the event, then a normal arc back down
+function rise(e) { const L = plan.eventLen || 1, g = 9.8; if (e <= 0) return 0; if (e < L) return 0.5 * g * e * e; const k = e - L, h = 0.5 * g * L * L, v = g * L; return Math.max(0, h + v * k - 0.5 * g * k * k); }
 // height gained with gravity off for 5 s (a = 0.068 u/s^2 from Earth's spin, plus any upward speed v0), then a normal fall back
 function drift(e, v0) {
   const a = 0.034, G = 9.8, T = Math.min(e, 5);
@@ -145,8 +159,7 @@ function updateCars(sim, e, fx, cam) {
   const frozenAt = plan.eventStart, base = new THREE.Matrix4(), pos = [];
   for (let i = 0; i < n; i++) {
     const c = w.cars[i], md = w.models[c.kind];
-    let tEff = sim;
-    if (fx === 'freeze' && e > 0) tEff = frozenAt; // nothing moves anymore
+    const tEff = warp(sim, e, fx); // frozen / rewound / fast-forwarded
     let z = wrap(c.z0 + c.dir * c.v * tEff), x = c.lane, y = 0, rotY = c.dir > 0 ? 0 : Math.PI, rotX = 0, rotZ = 0, dist = c.v * tEff;
     let tiresOn = true;
     if (e > 0 && fx === 'rubber') {
@@ -167,17 +180,24 @@ function updateCars(sim, e, fx, cam) {
       const zs = wrap(c.z0 + c.dir * c.v * frozenAt), ee = Math.min(e, 12);
       z = zs + c.dir * c.v * ee; rotY += c.spin * ee * 0.6; x += Math.sin(c.seed * 9) * ee * 0.7; dist = c.v * frozenAt; // wheels lock: they slide, not roll
     }
-    pos[i] = [x, y, z, rotX, rotY, rotZ, dist, tiresOn];
+    const L = plan.eventLen || 5, during = e >= 0 && e < L;
+    let hideFx = false, metal = true;
+    if (fx === 'nocars' && during) hideFx = true;
+    if (fx === 'nometal' && during) { metal = false; z = wrap(c.z0 + c.dir * c.v * frozenAt); y -= Math.min(0.5 * 9.8 * e * e, 0.55); }
+    if (fx === 'reverse') y += rise(e) * (0.9 + c.seed * 0.2);
+    if (fx === 'heavy' && e > 0) { const f = during ? Math.min(1, e * 3) : Math.max(0, 1 - (e - L) * 2); y -= 0.12 * f; rotX += 0.02 * f; }
+    if (fx === 'nohumans' && e > 0) x += Math.sin(c.seed * 9) * Math.min(e, L) * 0.25; // no one steering
+    pos[i] = [x, y, z, rotX, rotY, rotZ, dist, tiresOn, hideFx, metal];
   }
   if (cam === 'car' && chaseIdx >= 0) { // chase camera: behind and above the followed car
     const [x, , z] = pos[chaseIdx], c = w.cars[chaseIdx], sh = plan.shake && e > 0 && e < 1.2 ? Math.sin(e * 60) * 0.03 : 0;
     camera.position.set(x + 0.9, 2.3 + sh, z - c.dir * 7.5); camera.lookAt(x - 0.2, 0.6, z + c.dir * 4);
   }
   for (let i = 0; i < n; i++) {
-    const [x, y, z, rotX, rotY, rotZ, dist, tiresOn] = pos[i], md = w.models[w.cars[i].kind];
-    const hide = i !== chaseIdx && Math.hypot(x - camera.position.x, z - camera.position.z) < 7 && camera.position.y < 6; // never park a car in the lens
+    const [x, y, z, rotX, rotY, rotZ, dist, tiresOn, hideFx, metal] = pos[i], md = w.models[w.cars[i].kind];
+    const hide = hideFx || i !== chaseIdx && Math.hypot(x - camera.position.x, z - camera.position.z) < 7 && camera.position.y < 6; // never park a car in the lens
     E.set(rotX, rotY, rotZ); Q.setFromEuler(E); V.set(x, y, z); base.compose(V, Q, S);
-    w.setCar(i, base, dist / md.tr, tiresOn, hide);
+    w.setCar(i, base, dist / md.tr, tiresOn, hide, metal);
   }
   w.sparks.count = sparkN; w.sparks.instanceMatrix.needsUpdate = true;
   w.carsDone(fx !== 'glass' || e < 0 || e > 5);
@@ -187,16 +207,22 @@ function updatePeds(sim, e, fx) {
   const w = world, n = w.peds.length, base = new THREE.Matrix4();
   for (let i = 0; i < n; i++) {
     const p = w.peds[i];
-    let tEff = sim; if (fx === 'freeze' && e > 0) tEff = plan.eventStart;
+    const tEff = warp(sim, e, fx);
     let z = p.lie ? p.z0 : wrap(p.z0 + p.dir * p.v * tEff), y = 0, rx = 0, ry = p.dir > 0 ? 0 : Math.PI, armUp = 0;
     let swing = p.lie ? 0 : Math.sin(tEff * 4.2 * p.v + p.ph) * 0.42;
     if (p.lie) { rx = -Math.PI / 2; y = 0.12; }
     if (e > 0 && fx === 'nogravity') { const jump = !p.lie && p.seed > 0.86 ? 1.6 : 0; y += drift(e, jump); if (jump) { rx += Math.min(e, 5) * (p.seed - 0.9) * 0.8; swing = Math.sin(e * 3 + p.ph) * 0.8; armUp = 2.4; } }
     if (e > 0 && fx === 'friction' && !p.lie) { const f = Math.min(1, e * 2); rx = -f * Math.PI / 2 * (p.seed < 0.5 ? 1 : -1); y = f * 0.15; swing = 0.8 * Math.sin(e * 12 + p.ph) * (1 - f); armUp = f * 1.5; }
     if (e > 0 && e < 5 && fx === 'rubber' && !p.lie) swing *= 0.4; // soles gone: careful steps
+    const L = plan.eventLen || 5, during = e >= 0 && e < L;
+    let gone = false;
+    if (fx === 'nohumans' && during) gone = true;
+    if (fx === 'jump' && e > 0 && !p.lie) { const v0 = 2.4 + p.seed * 0.6, h = v0 * e - 4.9 * e * e; if (h > 0) { y += h; swing = 0.35; armUp = 2.2; } }
+    if (fx === 'reverse') { const h = rise(e) * (0.9 + p.seed * 0.2); y += h; if (h > 0.05) { swing = Math.sin(e * 5 + p.ph) * 0.6; armUp = 2.6; rx += Math.min(h, 6) * (p.seed - 0.5) * 0.15; } }
+    if (fx === 'heavy' && e > 0 && !p.lie) { const f = during ? Math.min(1, e * 1.5) : Math.max(0, 1 - (e - L) * 1.2); rx = -f * Math.PI / 2 * (p.seed < 0.5 ? 1 : -1) * 0.9; y = f * 0.1; swing *= 1 - f; }
     const near = hand.visible ? (Math.abs(p.x - camera.position.x) < 3 && z > camera.position.z - 7 && z < camera.position.z + 3) : Math.hypot(p.x - camera.position.x, z - camera.position.z) < (camera.position.y < 4 ? 5 : 3);
     E.set(rx, ry, 0); Q.setFromEuler(E); V.set(p.x, y, z); base.compose(V, Q, S);
-    w.setPed(i, base, swing, near, armUp);
+    w.setPed(i, base, swing, near || gone, armUp);
   }
   w.pedsDone();
 }
@@ -208,8 +234,15 @@ function applyLook(e, fx, sim) {
   let sky = plan.time;
   if (fx === 'freeze' && e >= 0) sky = 'frozen';
   if (fx === 'darkness' && during) sky = 'dark';
+  if (fx === 'noair' && during) sky = 'space';
+  if (fx === 'noclouds' && during) sky = plan.time + 'clear';
   setSky(sky);
-  world.setWindowsMode(fx === 'glass' && during ? 'glassless' : (fx === 'freeze' && e >= 0 ? 'frozen' : 'normal'));
+  if (fx === 'noair' && during) scene.fog = null;
+  world.setPower(!(fx === 'blackout' && during));
+  world.setScreens(!((fx === 'blackout' || fx === 'nonet') && during));
+  gray = fx === 'grey' && during;
+  if (flood) { const L = plan.eventLen || 5, h = e <= 0 ? -1 : e < L ? 70 * (e / L) ** 1.5 : Math.max(-1, 70 - (e - L) * 40); flood.visible = h > 0.2; flood.position.y = h; }
+  world.setWindowsMode(fx === 'glass' && during ? 'glassless' : (fx === 'freeze' && e >= 0 ? 'frozen' : (fx === 'blackout' && during ? 'off' : 'normal')));
   // freeze: everything turns icy
   const wantTint = fx === 'freeze' && e >= 0;
   if (wantTint !== tintOn) {
@@ -238,12 +271,12 @@ function applyLook(e, fx, sim) {
     for (let i = 0; i < pos.length; i += 3) pos[i + 2] = Math.sin(b[i] * 0.09 + tt * 1.4) * 0.28 + Math.cos(b[i + 1] * 0.06 + tt * 0.9) * 0.22 + Math.sin((b[i] + b[i + 1]) * 0.3 + tt * 2.2) * 0.06;
     world.sea.geometry.computeVertexNormals();
     world.sea.geometry.attributes.position.needsUpdate = true;
-    if (world.wheel && !(fx === 'freeze' && e >= 0)) { world.wheel.rotation.z = sim * 0.06; for (const g of world.gondolas) g.rotation.y = -world.wheel.rotation.z; }
+    if (world.wheel && !(fx === 'freeze' && e >= 0)) { world.wheel.rotation.z = warp(sim, e, fx) * 0.06; for (const g of world.gondolas) g.rotation.y = -world.wheel.rotation.z; }
   }
 }
 
 function drawPhone(t, e, fx) {
-  const glassGone = fx === 'glass' && e >= 0 && e < 5, ps = phoneScreen;
+  const glassGone = (fx === 'glass' || fx === 'blackout' || fx === 'nonet') && e >= 0 && e < (plan.eventLen || 5), ps = phoneScreen;
   ps.mesh.visible = ps.ui.visible = !glassGone;
   if (glassGone) return;
   // live camera view: the phone films the street ahead
@@ -294,7 +327,9 @@ window.renderAt = (t) => {
     renderer.setRenderTarget(post.rt); renderer.render(scene, camera); window.__info = { ...renderer.info.render }; renderer.setRenderTarget(null);
     renderer.render(post.qs, post.qc);
   } else renderer.render(scene, camera);
-  octx.drawImage(gl, 0, 0); octx.drawImage(vignette, 0, 0);
+  octx.filter = gray ? 'grayscale(1)' : 'none'; octx.drawImage(gl, 0, 0); octx.filter = 'none';
+  if (flood && flood.visible && camera.position.y < flood.position.y) { octx.fillStyle = 'rgba(12,60,105,0.62)'; octx.fillRect(0, 0, plan.width, plan.height); } // underwater
+  octx.drawImage(vignette, 0, 0);
   drawOverlay(octx, plan, t, { e, sim });
   return out.toDataURL('image/jpeg', 0.9);
 };
