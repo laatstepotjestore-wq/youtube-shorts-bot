@@ -2,7 +2,8 @@
  "premises": [
   "001-rubber",
   "002-absolute-zero",
-  "003-no-gravity"
+  "003-no-gravity",
+  "004-no-glass"
  ],
  "runs": [
   {
@@ -21,6 +22,16 @@
    "premise": "003-no-gravity",
    "video_id": "bVn6zjurgEg",
    "publish_at": null
+  },
+  {
+   "date": "2026-12-15",
+   "premise": "004-no-glass",
+   "video_id": "I4fuNw5XxZk",
+   "publish_at": null,
+   "slot": "2026-12-15T03:00:00Z"
   }
+ ],
+ "slots": [
+  "2026-12-15T03:00:00Z"
  ]
 }
