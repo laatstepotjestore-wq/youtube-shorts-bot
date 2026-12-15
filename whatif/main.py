@@ -78,17 +78,47 @@ def publish_time(cfg, now=None):
     return nxt.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def due_slot(cfg, state, now=None):
+    """The posting slot this run should fill, or None. A slot can be filled from 80 min before it until
+    2 h after it (runs take 40-60 min), and each slot is filled only once."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("America/New_York")
+    now = now or dt.datetime.now(dt.timezone.utc)
+    local = now.astimezone(tz)
+    done = set(state.get("slots", []))
+    for d in (-1, 0, 1):
+        day = (local + dt.timedelta(days=d)).date()
+        for s in sorted(cfg.get("publish_slots_et", [])):
+            hh, mm = map(int, s.split(":"))
+            slot = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
+            key = slot.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            if key in done:
+                continue
+            if slot - dt.timedelta(minutes=80) <= local <= slot + dt.timedelta(hours=2):
+                return key
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--premise", help="render this premise id (testing)")
     ap.add_argument("--seconds", type=float, help="only render the first N seconds (testing)")
     ap.add_argument("--out", default=os.path.join(ROOT, "out"))
+    ap.add_argument("--gate", action="store_true", help="only check whether a posting slot is due")
+    ap.add_argument("--slot", help="the posting slot (UTC ISO) this run fills")
     args = ap.parse_args()
     with open(os.path.join(ROOT, "config.json")) as f:
         cfg = json.load(f)
     state = load_json(STATE, {"premises": [], "runs": []})
-    state.setdefault("premises", []); state.setdefault("runs", [])
+    state.setdefault("premises", []); state.setdefault("runs", []); state.setdefault("slots", [])
+    if args.gate:
+        slot = due_slot(cfg, state)
+        print("Due slot:", slot or "none")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(f"slot={slot or ''}\n")
+        return
     os.makedirs(args.out, exist_ok=True)
 
     p = next_premise(state, args.premise)
@@ -134,11 +164,17 @@ def main():
         print("Dry run: not uploading.")
         return
     from upload import upload
-    when = publish_time(cfg)
+    if args.slot:
+        slot_t = dt.datetime.strptime(args.slot, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        when = args.slot if slot_t - dt.datetime.now(dt.timezone.utc) >= dt.timedelta(minutes=10) else None
+    else:
+        when = publish_time(cfg)
     vid = upload(final, title, desc, keywords, cfg, publish_at=when)
     print(f"Uploaded: https://youtube.com/shorts/{vid}", f"(goes public at {when})" if when else "(public now)")
     state["premises"].append(p["id"])
-    state["runs"].append({"date": dt.date.today().isoformat(), "premise": p["id"], "video_id": vid, "publish_at": when})
+    state["runs"].append({"date": dt.date.today().isoformat(), "premise": p["id"], "video_id": vid, "publish_at": when, "slot": args.slot})
+    if args.slot:
+        state["slots"].append(args.slot)
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     with open(STATE, "w") as f:
         json.dump(state, f, indent=1)
