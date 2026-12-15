@@ -16,9 +16,14 @@ on:
         description: "Optioneel: een specifiek premise-id (bv. 002-absolute-zero)"
         type: string
         default: ""
+      auto:
+        description: "Intern: vervolgrun die alleen een video maakt als er een moment openstaat"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: daily-whatif
@@ -41,7 +46,7 @@ jobs:
         id: gate
         run: |
           python3 main.py --gate
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "manual=1" >> $GITHUB_OUTPUT; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "true" ]; then echo "manual=1" >> $GITHUB_OUTPUT; fi
 
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.slot != '' || steps.gate.outputs.manual == '1'
@@ -119,3 +124,12 @@ jobs:
             git commit -qm "Posted what-if $(date -u +%F-%H%M)" && git push -q origin HEAD:main && break
             sleep 5
           done
+
+      - name: Another slot already open? Start a follow-up run
+        if: success() && steps.gate.outputs.slot != '' && inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q origin main && git reset -q --hard origin/main
+          GITHUB_OUTPUT=/tmp/next.txt python3 main.py --gate
+          if grep -q 'slot=.' /tmp/next.txt; then gh workflow run whatif.yml --ref main -f auto=true; fi
