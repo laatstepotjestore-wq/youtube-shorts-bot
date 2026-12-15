@@ -79,7 +79,7 @@ def publish_time(cfg, now=None):
 
 
 def due_slot(cfg, state, now=None):
-    """The posting slot this run should fill, or None. A slot can be filled from 80 min before it until
+    """The posting slot this run should fill, or None. A slot can be filled from 3 h before it (the video is then scheduled) until
     2 h after it (runs take 40-60 min), and each slot is filled only once."""
     from zoneinfo import ZoneInfo
     tz = ZoneInfo("America/New_York")
@@ -94,7 +94,7 @@ def due_slot(cfg, state, now=None):
             key = slot.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             if key in done:
                 continue
-            if slot - dt.timedelta(minutes=80) <= local <= slot + dt.timedelta(hours=2):
+            if slot - dt.timedelta(minutes=180) <= local <= slot + dt.timedelta(hours=2):
                 return key
     return None
 
