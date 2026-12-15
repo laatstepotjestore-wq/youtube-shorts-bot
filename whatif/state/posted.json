@@ -1,7 +1,8 @@
 {
  "premises": [
   "001-rubber",
-  "002-absolute-zero"
+  "002-absolute-zero",
+  "003-no-gravity"
  ],
  "runs": [
   {
@@ -13,6 +14,12 @@
    "date": "2026-12-14",
    "premise": "002-absolute-zero",
    "video_id": "9PjffAol6yY",
+   "publish_at": null
+  },
+  {
+   "date": "2026-12-15",
+   "premise": "003-no-gravity",
+   "video_id": "bVn6zjurgEg",
    "publish_at": null
   }
  ]
