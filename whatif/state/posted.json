@@ -4,7 +4,8 @@
   "002-absolute-zero",
   "003-no-gravity",
   "004-no-glass",
-  "005-no-ocean"
+  "005-no-ocean",
+  "006-no-friction"
  ],
  "runs": [
   {
@@ -37,10 +38,18 @@
    "video_id": "k7uoeVOODEw",
    "publish_at": "2026-12-15T12:30:00Z",
    "slot": "2026-12-15T12:30:00Z"
+  },
+  {
+   "date": "2026-12-15",
+   "premise": "006-no-friction",
+   "video_id": "lHfA9xV8DBk",
+   "publish_at": "2026-12-15T16:30:00Z",
+   "slot": "2026-12-15T16:30:00Z"
   }
  ],
  "slots": [
   "2026-12-15T03:00:00Z",
-  "2026-12-15T12:30:00Z"
+  "2026-12-15T12:30:00Z",
+  "2026-12-15T16:30:00Z"
  ]
 }
