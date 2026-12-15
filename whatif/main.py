@@ -85,7 +85,7 @@ def due_slot(cfg, state, now=None):
     tz = ZoneInfo("America/New_York")
     now = now or dt.datetime.now(dt.timezone.utc)
     local = now.astimezone(tz)
-    done = set(state.get("slots", []))
+    done = set(state.get("slots", [])) | set(load_json(os.path.join(ROOT, "state", "skip_slots.json"), []))
     for d in (-1, 0, 1):
         day = (local + dt.timedelta(days=d)).date()
         for s in sorted(cfg.get("publish_slots_et", [])):
