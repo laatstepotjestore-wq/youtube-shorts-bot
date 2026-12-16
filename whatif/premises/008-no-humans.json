@@ -1,0 +1,71 @@
+{
+ "id": "008-no-humans",
+ "question": "What if every human vanished for 5 seconds?",
+ "effect": "nohumans",
+ "scene": "city",
+ "time": "day",
+ "seed": 3,
+ "location": "MIDTOWN · 1:20 PM",
+ "stat": "PEOPLE IN VIEW: 110",
+ "countdown_label": "HUMANS VANISH IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *human* on Earth vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "That's about *8.2 billion* people, gone at the same instant.",
+   "fact": {
+    "text": "World population, mid-2024: nearly 8.2 billion.",
+    "source": "UN DESA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Including every driver behind every wheel."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Poof.* The sidewalks are suddenly *empty*."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "But the cars keep rolling. Nobody is steering, and nobody is braking."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Around *1.5 billion* vehicles are on Earth, and right now some of them are driving themselves into the curb.",
+   "fact": {
+    "text": "About 1.47 billion vehicles are in use worldwide.",
+    "source": "Hedges & Co."
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Shoes, bags and coffee cups hang in the air for a split second... then *drop*."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Five seconds later, everyone is back. Mid-step, mid-sentence, mid-sip."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Most people would never notice. The *drivers* definitely would."
+  }
+ ],
+ "title": "What If Every Human Vanished for 5 Seconds?",
+ "hashtags": [
+  "#humans"
+ ]
+}

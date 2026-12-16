@@ -1,0 +1,67 @@
+{
+ "id": "016-time-fast",
+ "question": "What if time sped up 40 times for 5 seconds?",
+ "effect": "timefast",
+ "scene": "city",
+ "time": "day",
+ "seed": 59,
+ "location": "CROSSTOWN · 12:00 PM",
+ "stat": "SPEED: 1×",
+ "countdown_label": "FAST FORWARD IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the whole world went *40 times faster* for *five seconds*, except you?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Five of your seconds would be *200 seconds* for everyone else."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everything around you is about to hit fast-forward."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "*Zoom.* Traffic becomes a blur."
+  },
+  {
+   "phase": "event",
+   "cam": "top",
+   "text": "Cars cross entire blocks in the blink of an eye."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Meanwhile Earth races around the Sun at about *30 kilometres per second*. In those 200 seconds, it moves *6,000 kilometres*.",
+   "fact": {
+    "text": "Earth's orbital speed: ~29.8 km/s. × 200 s ≈ 6,000 km.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "To everyone else, you'd look like a *statue*."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then normal speed returns, and you've lost over three minutes."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Would you want time to go faster... or slower?"
+  }
+ ],
+ "title": "What If Time Sped Up 40x for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}

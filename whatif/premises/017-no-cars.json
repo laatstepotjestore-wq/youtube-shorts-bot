@@ -1,0 +1,71 @@
+{
+ "id": "017-no-cars",
+ "question": "What if every car vanished for 5 seconds?",
+ "effect": "nocars",
+ "scene": "city",
+ "time": "day",
+ "seed": 66,
+ "location": "AVENUE · 8:20 AM",
+ "stat": "CARS IN VIEW: 76",
+ "countdown_label": "CARS VANISH IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *car* on Earth vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "There are about *1.5 billion* vehicles in the world.",
+   "fact": {
+    "text": "About 1.47 billion vehicles are in use worldwide.",
+    "source": "Hedges & Co."
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every car, truck and taxi is about to disappear."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Gone.* The avenue is suddenly *empty*."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "And every driver drops half a metre onto the road, still holding an invisible steering wheel."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "But here's the twist: most cars aren't even moving. The average car is parked about *96 percent* of the time.",
+   "fact": {
+    "text": "The average car is driven only about 4% of the time.",
+    "source": "RAC Foundation"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "So for most of the world, the biggest change is a lot of empty driveways."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the cars pop back, and traffic picks up exactly where it was."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds without cars, and the city would sound completely different."
+  }
+ ],
+ "title": "What If Every Car Vanished for 5 Seconds?",
+ "hashtags": [
+  "#cars"
+ ]
+}

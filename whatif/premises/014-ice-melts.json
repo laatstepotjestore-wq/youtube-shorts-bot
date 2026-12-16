@@ -1,0 +1,75 @@
+{
+ "id": "014-ice-melts",
+ "question": "What if all the ice on Earth melted in 5 seconds?",
+ "effect": "flood",
+ "scene": "beach",
+ "time": "day",
+ "seed": 45,
+ "location": "OCEAN BEACH · 11:45 AM",
+ "stat": "SEA LEVEL: +0 m",
+ "countdown_label": "ICE MELTS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if all the *ice* on Earth melted in *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "Glaciers and ice sheets hold about *69 percent* of the world's fresh water.",
+   "fact": {
+    "text": "Glaciers store about 69% of the world's fresh water.",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Antarctica, Greenland, every glacier on every mountain."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "*Rumble.* The ocean starts to *rise*."
+  },
+  {
+   "phase": "event",
+   "cam": "top",
+   "text": "If all of that ice melted, sea level would rise about *70 metres*.",
+   "fact": {
+    "text": "If all glaciers and ice caps melted, sea level would rise ~70 m.",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "That's higher than a *20-storey* building. Every coastal city on the planet is underwater."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The boardwalk, the pier, the lifeguard tower... all gone beneath the waves."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "In this simulation, the water drains back. In reality, it would stay for *thousands of years*."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "During the last ice age, the sea was about *122 metres* lower than today.",
+   "fact": {
+    "text": "Last ice age: sea level ~122 m lower than today.",
+    "source": "USGS"
+   }
+  }
+ ],
+ "title": "What If All the Ice on Earth Melted in 5 Seconds?",
+ "hashtags": [
+  "#climate"
+ ]
+}

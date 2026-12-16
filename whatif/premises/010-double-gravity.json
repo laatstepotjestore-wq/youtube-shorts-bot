@@ -1,0 +1,71 @@
+{
+ "id": "010-double-gravity",
+ "question": "What if gravity doubled for 5 seconds?",
+ "effect": "heavy",
+ "scene": "city",
+ "time": "day",
+ "seed": 17,
+ "location": "CITY CENTER · 4:40 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "GRAVITY DOUBLES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *gravity* suddenly got *twice* as strong for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Space Shuttle astronauts felt up to *3 g* on the way to orbit, strapped into seats.",
+   "fact": {
+    "text": "Shuttle crews experienced up to 3 g during ascent.",
+    "source": "NASA Technical Reports"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everyone on this street is about to weigh *double*."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Thud.* Legs buckle. Most people drop to their knees."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "A 70 kilo person suddenly feels like *140 kilos*. Your heart has to pump twice as hard to reach your brain."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Most people pass out at *4 to 5 g*, so 2 g is brutal, but survivable.",
+   "fact": {
+    "text": "Most people black out at 4–5 g head-to-toe.",
+    "source": "PBS NOVA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Car suspensions sag, and every bridge carries twice its weight."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then gravity snaps back to normal, and everyone stands up feeling *weightless*."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of double gravity... the best leg day of your life."
+  }
+ ],
+ "title": "What If Gravity Doubled for 5 Seconds?",
+ "hashtags": [
+  "#gravity"
+ ]
+}

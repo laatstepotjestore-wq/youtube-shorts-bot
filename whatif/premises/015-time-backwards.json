@@ -1,0 +1,67 @@
+{
+ "id": "015-time-backwards",
+ "question": "What if time ran backwards for 5 seconds?",
+ "effect": "timeback",
+ "scene": "city",
+ "time": "day",
+ "seed": 52,
+ "location": "AVENUE · 3:30 PM",
+ "stat": "CLOCK: NORMAL",
+ "countdown_label": "TIME REVERSES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *time* ran *backwards* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Time already runs at different speeds. GPS satellite clocks gain *38 microseconds* every day.",
+   "fact": {
+    "text": "GPS clocks need a 38 µs/day relativity correction.",
+    "source": "Smithsonian"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every car, every step, every second is about to rewind."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "*Rewind.* Cars drive *backwards* down the avenue."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "People walk backwards to where they just came from."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Coffee un-spills. Words un-say themselves. Your last five seconds un-happen."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "And your brain rewinds too. So you'd never *remember* it happened."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then time moves forward again, and everyone repeats the same five seconds."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Wait... how do you know this hasn't *already* happened today?"
+  }
+ ],
+ "title": "What If Time Ran Backwards for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "011-no-electricity",
+ "question": "What if all electricity stopped for 5 seconds?",
+ "effect": "blackout",
+ "scene": "city",
+ "time": "night",
+ "seed": 24,
+ "location": "MIDTOWN · 9:30 PM",
+ "stat": "LIGHTS ON: ALL",
+ "countdown_label": "POWER CUT IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every bit of *electricity* on Earth stopped for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Not just the power grid. *All* electricity, everywhere."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every light, every screen, every phone is about to go dark."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "*Click.* The whole city goes *black*."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "Your phone dies instantly. So does every billboard and street lamp."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "But here's the scary part. Your *heart* runs on electricity too.",
+   "fact": {
+    "text": "Each heartbeat is triggered by an electrical signal from the heart's natural pacemaker.",
+    "source": "American Heart Association"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "So do your *nerves*. For five seconds, every brain on Earth goes quiet."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the power returns. Hearts restart, screens flicker back on."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds without electricity... and nobody would remember it happened."
+  }
+ ],
+ "title": "What If All Electricity Stopped for 5 Seconds?",
+ "hashtags": [
+  "#electricity"
+ ]
+}

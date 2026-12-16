@@ -1,0 +1,70 @@
+{
+ "id": "009-gravity-reversed",
+ "question": "What if gravity reversed for 1 second?",
+ "effect": "reverse",
+ "scene": "city",
+ "time": "day",
+ "seed": 10,
+ "location": "DOWNTOWN · 10:05 AM",
+ "stat": "GRAVITY: 9.8 m/s²",
+ "countdown_label": "GRAVITY FLIPS IN",
+ "event_len": 1,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *gravity* pulled *up* instead of down, for just *one second*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Gravity pulls everything down at about *9.8 metres per second squared*.",
+   "fact": {
+    "text": "Standard gravity: 9.80665 m/s².",
+    "source": "NIST"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "For one second, that pull is about to point at the sky."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Whoosh.* Everyone and everything *falls upward*."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "In one second, you rise about *4.9 metres*, as high as a second-floor window.",
+   "fact": {
+    "text": "Distance in 1 s of free fall: ½ × 9.8 × 1² ≈ 4.9 m.",
+    "source": "Basic physics"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "And you're still moving up at *35 kilometres an hour* when gravity flips back."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "So you keep rising to about *9.8 metres*... then fall all the way back down.",
+   "fact": {
+    "text": "Peak height: 4.9 m + 4.9 m of coasting ≈ 9.8 m.",
+    "source": "Basic physics"
+   }
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "One second of reversed gravity, and the whole city lands like it fell off a *three-storey* building."
+  }
+ ],
+ "title": "What If Gravity Reversed for 1 Second?",
+ "hashtags": [
+  "#gravity"
+ ]
+}

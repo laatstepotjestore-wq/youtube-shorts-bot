@@ -1,0 +1,67 @@
+{
+ "id": "013-no-colour",
+ "question": "What if all colour disappeared for 5 seconds?",
+ "effect": "grey",
+ "scene": "city",
+ "time": "sunset",
+ "seed": 38,
+ "location": "BROADWAY · 5:10 PM",
+ "stat": "COLOURS IN VIEW: MILLIONS",
+ "countdown_label": "COLOUR FADES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *colour* in the world disappeared for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "street",
+   "text": "Most people can tell apart around *a million* different colours."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every billboard, every taxi, every sunset is about to turn grey."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Gone.* The whole city is suddenly *black and white*."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Traffic lights still work, because red is always on top and green at the bottom."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "For about *1 in 12 men*, a world with less colour is already normal: they're colour blind.",
+   "fact": {
+    "text": "Colour vision deficiency affects about 1 in 12 men and 1 in 200 women.",
+    "source": "NHS"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "Ripe fruit, rotten meat, a warning sign... suddenly they all look the same."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the colour floods back, and the sunset looks *brighter* than ever."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Which colour would you miss the most?"
+  }
+ ],
+ "title": "What If All Colour Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#colors"
+ ]
+}

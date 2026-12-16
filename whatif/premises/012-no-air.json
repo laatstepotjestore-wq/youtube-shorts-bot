@@ -1,0 +1,71 @@
+{
+ "id": "012-no-air",
+ "question": "What if all air disappeared for 5 seconds?",
+ "effect": "noair",
+ "scene": "city",
+ "time": "day",
+ "seed": 31,
+ "location": "DOWNTOWN · 2:15 PM",
+ "stat": "AIR PRESSURE: 101 kPa",
+ "countdown_label": "AIR VANISHES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every molecule of *air* on Earth vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Right now, the air presses on you with about *101 kilopascals*. You never feel it.",
+   "fact": {
+    "text": "Standard sea-level air pressure: 101.325 kPa.",
+    "source": "NIST"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The sky is about to change colour."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Silence.* No air means no sound. And look up: the sky turns *black*."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The sky is only blue because air scatters sunlight. No air, no blue. Just a black sky and a blinding sun."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Your body has a few seconds of oxygen left in the blood. People stay conscious for about *10 to 15 seconds*.",
+   "fact": {
+    "text": "In a vacuum, people stay conscious for roughly 10–15 seconds.",
+    "source": "Scientific American"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Birds drop. Planes lose all lift. Every fire on Earth goes out."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the air rushes back with a deafening *boom* from every direction."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds without air: survivable, but your ears would *never* forget it."
+  }
+ ],
+ "title": "What If All Air Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}
