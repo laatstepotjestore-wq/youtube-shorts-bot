@@ -1,0 +1,67 @@
+{
+ "id": "025-no-internet",
+ "question": "What if the internet went down for 5 seconds?",
+ "effect": "nonet",
+ "scene": "city",
+ "time": "night",
+ "seed": 122,
+ "location": "MIDTOWN · 8:45 PM",
+ "stat": "ONLINE: 6 BILLION",
+ "countdown_label": "INTERNET OFF IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the entire *internet* went down for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "About *6 billion* people are online. Three quarters of humanity.",
+   "fact": {
+    "text": "About 6 billion people use the Internet in 2025.",
+    "source": "ITU"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every app, every stream, every payment is about to freeze."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "*Disconnected.* Your phone screen goes dark."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Every digital billboard on the avenue cuts to black."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Card payments fail at checkout. Video calls freeze mid-word."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "And here's the strange part: in five seconds, almost nobody would believe it was the whole internet."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then everything reconnects, and billions of people hit *refresh* at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "That refresh wave might do more damage than the outage itself."
+  }
+ ],
+ "title": "What If the Internet Went Down for 5 Seconds?",
+ "hashtags": [
+  "#internet"
+ ]
+}

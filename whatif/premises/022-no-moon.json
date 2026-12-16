@@ -1,0 +1,67 @@
+{
+ "id": "022-no-moon",
+ "question": "What if the Moon disappeared for 5 seconds?",
+ "effect": "none",
+ "scene": "beach",
+ "time": "night",
+ "seed": 101,
+ "location": "MOONLIT BEACH · 11:00 PM",
+ "stat": "TIDE: HIGH",
+ "countdown_label": "MOON VANISHES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the *Moon* disappeared for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "It controls the tides. Every high tide on this beach is the Moon pulling on the ocean."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Our only natural satellite is about to blink out."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Gone.* And for the first *1.3 seconds*... nothing changes at all."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The Moon is about *384,400 kilometres* away. Its light takes about 1.3 seconds to reach us.",
+   "fact": {
+    "text": "Average Earth–Moon distance: 384,400 km.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "So we'd see it vanish a moment late. And the tides? Water needs hours to move. Five seconds is nothing."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Then the Moon pops back, before the ocean even notices."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "But for one strange moment, the night sky would look *empty*."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Would you even have noticed?"
+  }
+ ],
+ "title": "What If the Moon Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#moon"
+ ]
+}

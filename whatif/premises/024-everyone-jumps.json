@@ -1,0 +1,71 @@
+{
+ "id": "024-everyone-jumps",
+ "question": "What if everyone on Earth jumped at once?",
+ "effect": "jump",
+ "scene": "city",
+ "time": "day",
+ "seed": 115,
+ "location": "PLAZA · 12:00 PM",
+ "stat": "PEOPLE: 8.2 BILLION",
+ "countdown_label": "EVERYONE JUMPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every person on Earth *jumped* at exactly the same moment?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "That's about *8.2 billion* people.",
+   "fact": {
+    "text": "World population, mid-2024: nearly 8.2 billion.",
+    "source": "UN DESA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Three... two... one..."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Jump!* Everyone leaves the ground together."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "All of humanity together weighs about *half a trillion* kilograms."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Sounds like a lot. But Earth weighs about *6 trillion trillion* kilograms. That's over ten trillion times more.",
+   "fact": {
+    "text": "Mass of Earth: 5.97 × 10²⁴ kg.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "So Earth would move less than the width of an *atom*."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then 8 billion people land at once, and you'd hear a deep, worldwide *thud*."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Earth wouldn't even notice. But your knees would."
+  }
+ ],
+ "title": "What If Everyone on Earth Jumped at Once?",
+ "hashtags": [
+  "#earth"
+ ]
+}

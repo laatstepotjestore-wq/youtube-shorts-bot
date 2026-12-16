@@ -1,0 +1,67 @@
+{
+ "id": "026-no-clouds",
+ "question": "What if every cloud vanished for 5 seconds?",
+ "effect": "noclouds",
+ "scene": "city",
+ "time": "day",
+ "seed": 129,
+ "location": "SKYLINE · 3:00 PM",
+ "stat": "CLOUD COVER: 67%",
+ "countdown_label": "CLOUDS VANISH IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *cloud* on Earth vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "At any moment, about *two thirds* of Earth is covered by clouds.",
+   "fact": {
+    "text": "About 67% of Earth's surface is typically covered by clouds.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The sky is about to be perfectly clear, everywhere."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "*Gone.* A perfectly blue sky over the entire planet."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Every raindrop already falling keeps falling. But no new rain can form."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Clouds reflect sunlight back to space. Without them, the ground heats up, but five seconds isn't enough to feel it."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "Pilots flying through storms would suddenly see for hundreds of kilometres."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the clouds pop back, exactly where they were."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The best five seconds ever for stargazers, if only it were night."
+  }
+ ],
+ "title": "What If Every Cloud Vanished for 5 Seconds?",
+ "hashtags": [
+  "#weather"
+ ]
+}

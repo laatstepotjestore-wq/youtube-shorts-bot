@@ -1,0 +1,67 @@
+{
+ "id": "018-no-metal",
+ "question": "What if all metal disappeared for 5 seconds?",
+ "effect": "nometal",
+ "scene": "city",
+ "time": "day",
+ "seed": 73,
+ "location": "MIDTOWN · 11:10 AM",
+ "stat": "STEEL IN VIEW: TONNES",
+ "countdown_label": "METAL VANISHES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every piece of *metal* on Earth vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "The world made about *1.9 billion tonnes* of steel last year alone.",
+   "fact": {
+    "text": "World crude steel production 2024: ~1,882.6 million tonnes.",
+    "source": "worldsteel"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Engines, bridges, rebar, coins, keys... all about to go."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Clink.* Every car body disappears. Only the tires and glass are left."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Windshields and seats drop to the road. Drivers land on bare tires."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Skyscrapers lose their *steel skeletons*. Five seconds is too short to fall, but they'd groan."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "And your blood holds about *3 to 4 grams of iron*, mostly in haemoglobin, the stuff that carries oxygen."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the metal returns, wrapped around whatever was in its place."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds without metal... and every car on Earth needs a *new* paint job."
+  }
+ ],
+ "title": "What If All Metal Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#metal"
+ ]
+}

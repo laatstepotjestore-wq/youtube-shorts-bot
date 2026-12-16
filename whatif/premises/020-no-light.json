@@ -1,0 +1,67 @@
+{
+ "id": "020-no-light",
+ "question": "What if all light disappeared for 5 seconds?",
+ "effect": "darkness",
+ "scene": "city",
+ "time": "day",
+ "seed": 87,
+ "location": "DOWNTOWN · 1:00 PM",
+ "stat": "BRIGHTNESS: 100%",
+ "countdown_label": "LIGHTS OUT IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every bit of *light* in the universe vanished for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Light travels at almost *300,000 kilometres per second*.",
+   "fact": {
+    "text": "Speed of light: 299,792,458 m/s.",
+    "source": "NIST"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Sunlight, screens, street lamps, everything."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Black.* Total, perfect darkness."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Drivers can't see a thing. Everyone freezes in place."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Your eyes would try to adjust, but full night vision takes *20 to 30 minutes*. Five seconds is nothing."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "And light is also how heat reaches us from the Sun. Luckily, five seconds isn't enough to cool the planet."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the light returns, *blindingly* bright."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The scariest part? You'd hear the crashes before you could see them."
+  }
+ ],
+ "title": "What If All Light Disappeared for 5 Seconds?",
+ "hashtags": [
+  "#light"
+ ]
+}

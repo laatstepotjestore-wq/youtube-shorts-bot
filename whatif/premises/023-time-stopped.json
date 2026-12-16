@@ -1,0 +1,67 @@
+{
+ "id": "023-time-stopped",
+ "question": "What if time stopped for 5 seconds?",
+ "effect": "stop",
+ "scene": "city",
+ "time": "day",
+ "seed": 108,
+ "location": "TIMES SQ · 6:30 PM",
+ "stat": "CLOCK: RUNNING",
+ "countdown_label": "TIME STOPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *time* stopped for *five seconds*, for everything except *you*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Sounds like a superpower. Freeze the world, walk around, do whatever you want."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The whole city is about to freeze."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Freeze.* Every car, every person, every pigeon stops mid-motion."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "But there's a problem. *Light* stops too. No light reaches your eyes, so you'd be *blind*.",
+   "fact": {
+    "text": "Light travels at 299,792 km/s; frozen time means no new light.",
+    "source": "NIST"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "And the *air* stops. Air molecules normally zip around at hundreds of metres per second. Frozen, they're like a solid wall."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "So you couldn't move, couldn't breathe, couldn't see."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then time restarts, and you're exactly where you were."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "So much for the superpower."
+  }
+ ],
+ "title": "What If Time Stopped for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}

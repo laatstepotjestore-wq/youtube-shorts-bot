@@ -1,0 +1,71 @@
+{
+ "id": "021-no-magnetic-field",
+ "question": "What if Earth's magnetic field vanished for 5 seconds?",
+ "effect": "none",
+ "scene": "city",
+ "time": "day",
+ "seed": 94,
+ "location": "CITY CENTER · 10:30 AM",
+ "stat": "FIELD: 50 µT",
+ "countdown_label": "FIELD OFF IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth's *magnetic field* switched off for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "It shields us from the solar wind, and it guides birds, turtles and every compass."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The shield around our planet is about to drop."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Off.* And here on the street... *nothing* happens."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Compasses spin. Migrating birds get confused for a moment."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "But the field near the surface is only about *30 to 60 microtesla*. Weaker than a fridge magnet.",
+   "fact": {
+    "text": "Surface field strength: ~30 µT at the equator, ~60 µT at the poles.",
+    "source": "MIT / PNAS"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Radiation from the Sun takes days to reach us in a storm. Five seconds is nothing."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the field comes back, and the planet never noticed."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Fun fact: the field has flipped before. The last time was about *780,000 years* ago.",
+   "fact": {
+    "text": "The last full magnetic reversal was about 780,000 years ago.",
+    "source": "Smithsonian"
+   }
+  }
+ ],
+ "title": "What If Earth's Magnetic Field Vanished for 5 Seconds?",
+ "hashtags": [
+  "#earth"
+ ]
+}

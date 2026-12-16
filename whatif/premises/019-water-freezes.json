@@ -1,0 +1,71 @@
+{
+ "id": "019-water-freezes",
+ "question": "What if all water froze for 5 seconds?",
+ "effect": "freeze",
+ "scene": "beach",
+ "time": "day",
+ "seed": 80,
+ "location": "BEACH BOARDWALK · 2:00 PM",
+ "stat": "WATER TEMP: 19 °C",
+ "countdown_label": "WATER FREEZES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every drop of *water* on Earth froze solid for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "The ocean covers about *71 percent* of Earth's surface.",
+   "fact": {
+    "text": "About 71% of Earth's surface is water-covered.",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The sea, the clouds, the water inside you."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Crack.* The ocean turns into a single sheet of *ice*."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Water expands by about *9 percent* when it freezes. Pipes burst. Bottles crack.",
+   "fact": {
+    "text": "Water expands by about 9% when it freezes.",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "And you are about *60 percent* water. Every cell freezes at the same instant."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The waves stop mid-crash, frozen like a photograph."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then it all melts back, and the ocean drops back into place with a giant *splash*."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five frozen seconds... and nobody would survive to talk about it."
+  }
+ ],
+ "title": "What If All Water Froze for 5 Seconds?",
+ "hashtags": [
+  "#ocean"
+ ]
+}
