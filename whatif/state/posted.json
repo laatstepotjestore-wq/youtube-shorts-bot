@@ -11,7 +11,8 @@
   "028-jupiter-gravity",
   "029-roads-ice",
   "008-no-humans",
-  "009-gravity-reversed"
+  "009-gravity-reversed",
+  "010-double-gravity"
  ],
  "runs": [
   {
@@ -93,6 +94,13 @@
    "video_id": "8Eg_t7SJv-k",
    "publish_at": "2026-12-16T16:30:00Z",
    "slot": "2026-12-16T16:30:00Z"
+  },
+  {
+   "date": "2026-12-16",
+   "premise": "010-double-gravity",
+   "video_id": "43-xV93NTLo",
+   "publish_at": "2026-12-16T19:30:00Z",
+   "slot": "2026-12-16T19:30:00Z"
   }
  ],
  "slots": [
@@ -104,6 +112,7 @@
   "2026-12-16T01:00:00Z",
   "2026-12-16T03:00:00Z",
   "2026-12-16T12:30:00Z",
-  "2026-12-16T16:30:00Z"
+  "2026-12-16T16:30:00Z",
+  "2026-12-16T19:30:00Z"
  ]
 }
