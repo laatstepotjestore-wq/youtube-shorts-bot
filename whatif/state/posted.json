@@ -8,7 +8,8 @@
   "006-no-friction",
   "007-no-sun",
   "027-antarctica-cold",
-  "028-jupiter-gravity"
+  "028-jupiter-gravity",
+  "029-roads-ice"
  ],
  "runs": [
   {
@@ -69,6 +70,13 @@
    "video_id": "bWTEMKghNvc",
    "publish_at": "2026-12-16T01:00:00Z",
    "slot": "2026-12-16T01:00:00Z"
+  },
+  {
+   "date": "2026-12-16",
+   "premise": "029-roads-ice",
+   "video_id": "gW1VaOf6wIQ",
+   "publish_at": "2026-12-16T03:00:00Z",
+   "slot": "2026-12-16T03:00:00Z"
   }
  ],
  "slots": [
@@ -77,6 +85,7 @@
   "2026-12-15T16:30:00Z",
   "2026-12-15T19:30:00Z",
   "2026-12-15T22:30:00Z",
-  "2026-12-16T01:00:00Z"
+  "2026-12-16T01:00:00Z",
+  "2026-12-16T03:00:00Z"
  ]
 }
