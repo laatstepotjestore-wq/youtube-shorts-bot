@@ -10,7 +10,8 @@
   "027-antarctica-cold",
   "028-jupiter-gravity",
   "029-roads-ice",
-  "008-no-humans"
+  "008-no-humans",
+  "009-gravity-reversed"
  ],
  "runs": [
   {
@@ -85,6 +86,13 @@
    "video_id": "sf1BUYfEHR8",
    "publish_at": "2026-12-16T12:30:00Z",
    "slot": "2026-12-16T12:30:00Z"
+  },
+  {
+   "date": "2026-12-16",
+   "premise": "009-gravity-reversed",
+   "video_id": "8Eg_t7SJv-k",
+   "publish_at": "2026-12-16T16:30:00Z",
+   "slot": "2026-12-16T16:30:00Z"
   }
  ],
  "slots": [
@@ -95,6 +103,7 @@
   "2026-12-15T22:30:00Z",
   "2026-12-16T01:00:00Z",
   "2026-12-16T03:00:00Z",
-  "2026-12-16T12:30:00Z"
+  "2026-12-16T12:30:00Z",
+  "2026-12-16T16:30:00Z"
  ]
 }
