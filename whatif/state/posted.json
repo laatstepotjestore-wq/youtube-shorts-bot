@@ -13,7 +13,8 @@
   "008-no-humans",
   "009-gravity-reversed",
   "010-double-gravity",
-  "011-no-electricity"
+  "011-no-electricity",
+  "012-no-air"
  ],
  "runs": [
   {
@@ -109,6 +110,13 @@
    "video_id": "FUNOJeGM51M",
    "publish_at": "2026-12-16T22:30:00Z",
    "slot": "2026-12-16T22:30:00Z"
+  },
+  {
+   "date": "2026-12-16",
+   "premise": "012-no-air",
+   "video_id": "VYnAK5c-6UA",
+   "publish_at": "2026-12-17T01:00:00Z",
+   "slot": "2026-12-17T01:00:00Z"
   }
  ],
  "slots": [
@@ -122,6 +130,7 @@
   "2026-12-16T12:30:00Z",
   "2026-12-16T16:30:00Z",
   "2026-12-16T19:30:00Z",
-  "2026-12-16T22:30:00Z"
+  "2026-12-16T22:30:00Z",
+  "2026-12-17T01:00:00Z"
  ]
 }
