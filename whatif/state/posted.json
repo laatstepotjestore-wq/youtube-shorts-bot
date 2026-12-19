@@ -30,7 +30,8 @@
   "025-no-internet",
   "026-no-clouds",
   "030-no-pacific",
-  "031-moon-gravity"
+  "031-moon-gravity",
+  "032-ocean-rises-city"
  ],
  "runs": [
   {
@@ -245,6 +246,13 @@
    "video_id": "RBox7sOG2xY",
    "publish_at": "2026-12-19T19:30:00Z",
    "slot": "2026-12-19T19:30:00Z"
+  },
+  {
+   "date": "2026-12-19",
+   "premise": "032-ocean-rises-city",
+   "video_id": "DpobNz-aId0",
+   "publish_at": "2026-12-19T22:30:00Z",
+   "slot": "2026-12-19T22:30:00Z"
   }
  ],
  "slots": [
@@ -275,6 +283,7 @@
   "2026-12-19T03:00:00Z",
   "2026-12-19T12:30:00Z",
   "2026-12-19T16:30:00Z",
-  "2026-12-19T19:30:00Z"
+  "2026-12-19T19:30:00Z",
+  "2026-12-19T22:30:00Z"
  ]
 }
