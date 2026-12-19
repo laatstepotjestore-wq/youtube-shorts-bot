@@ -26,7 +26,8 @@
   "021-no-magnetic-field",
   "022-no-moon",
   "023-time-stopped",
-  "024-everyone-jumps"
+  "024-everyone-jumps",
+  "025-no-internet"
  ],
  "runs": [
   {
@@ -213,6 +214,13 @@
    "video_id": "qoA5_p0DoPw",
    "publish_at": "2026-12-19T01:00:00Z",
    "slot": "2026-12-19T01:00:00Z"
+  },
+  {
+   "date": "2026-12-19",
+   "premise": "025-no-internet",
+   "video_id": "sEgWPG1B9xY",
+   "publish_at": "2026-12-19T03:00:00Z",
+   "slot": "2026-12-19T03:00:00Z"
   }
  ],
  "slots": [
@@ -239,6 +247,7 @@
   "2026-12-18T16:30:00Z",
   "2026-12-18T19:30:00Z",
   "2026-12-18T22:30:00Z",
-  "2026-12-19T01:00:00Z"
+  "2026-12-19T01:00:00Z",
+  "2026-12-19T03:00:00Z"
  ]
 }
