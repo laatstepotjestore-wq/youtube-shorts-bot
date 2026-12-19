@@ -1,0 +1,67 @@
+{
+ "id": "040-everyone-vanishes-beach",
+ "question": "What if every person on Earth vanished for 5 seconds?",
+ "effect": "nohumans",
+ "scene": "beach",
+ "time": "day",
+ "seed": 24,
+ "location": "BOARDWALK · 1:40 PM",
+ "stat": "PEOPLE ON EARTH: 8.2 BILLION",
+ "countdown_label": "EVERYONE VANISHES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *every person on Earth* vanished for *five seconds*... except you?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "There are about *8.2 billion* people alive right now.",
+   "fact": {
+    "text": "World population: about 8.2 billion (2024).",
+    "source": "UN World Population Prospects"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Look around. Everyone on this beach is about to disappear."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Gone.* Towels, umbrellas and sandals, but nobody on them."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The only sounds left are the waves and the seagulls."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Cars without drivers roll to a stop, and planes keep flying on autopilot."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "For five seconds, you are the only human on the planet."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then everyone comes back, mid-sentence, as if nothing happened."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Nobody else noticed a thing. Would you tell them?"
+  }
+ ],
+ "title": "What If Every Person Vanished for 5 Seconds?",
+ "hashtags": [
+  "#mystery"
+ ]
+}

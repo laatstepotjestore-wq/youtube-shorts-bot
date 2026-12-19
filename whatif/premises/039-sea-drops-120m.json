@@ -1,0 +1,67 @@
+{
+ "id": "039-sea-drops-120m",
+ "question": "What if sea level dropped 120 metres for 5 seconds?",
+ "effect": "nowater",
+ "scene": "beach",
+ "time": "sunset",
+ "seed": 17,
+ "location": "SUNSET BEACH · 5:10 PM",
+ "stat": "SEA LEVEL: 0 m",
+ "countdown_label": "SEA DROPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the sea level suddenly *dropped 120 metres* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "That's not made up. *20,000 years ago*, at the peak of the last ice age, the sea really was about 120 metres lower.",
+   "fact": {
+    "text": "Sea level was ~120 m lower at the peak of the last ice age, ~20,000 years ago.",
+    "source": "NASA GISS"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The water in front of you is about to pull back... a long way."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Whoosh.* The sea floor appears, wide and wet, as far as you can see."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Back then, you could walk from Britain to France, and from Asia to Alaska."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Fish flop on the sand, and boats suddenly sit on dry ground."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The new shoreline would be kilometres away, beyond the horizon."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the ocean rushes back in and the beach looks normal again."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Somewhere out there, under the waves, are forests and valleys people once walked through."
+  }
+ ],
+ "title": "What If Sea Level Dropped 120m for 5 Seconds?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

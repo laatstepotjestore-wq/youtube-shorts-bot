@@ -1,0 +1,67 @@
+{
+ "id": "037-earth-stops-spinning",
+ "question": "What if Earth stopped spinning for 5 seconds?",
+ "effect": "friction",
+ "scene": "city",
+ "time": "day",
+ "seed": 3,
+ "location": "MIDTOWN · 12:05 PM",
+ "stat": "SPIN SPEED: 1,260 km/h",
+ "countdown_label": "EARTH STOPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly *stopped spinning* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "At the equator, the ground races east at about *1,670 kilometres per hour*.",
+   "fact": {
+    "text": "Earth's surface at the equator spins at ~1,670 km/h.",
+    "source": "NASA (via Space.com)"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "In a city like New York, you're moving about *1,260 km/h* right now. You just can't feel it."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Lurch.* The ground stops, but everything on it keeps going."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Cars, people and anything not bolted down *slide east* as if the road turned to ice."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The air keeps moving too: a wind faster than any hurricane ever recorded."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "In this simulation we keep it gentle. In reality, five seconds of this would be a disaster."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the spin comes back, and the city slides back into place."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Fun fact: without the spin, you'd weigh about *0.3 percent* more. Worth it?"
+  }
+ ],
+ "title": "What If Earth Stopped Spinning for 5 Seconds?",
+ "hashtags": [
+  "#earth"
+ ]
+}

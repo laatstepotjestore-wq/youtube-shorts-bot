@@ -1,0 +1,67 @@
+{
+ "id": "042-colour-blind-beach",
+ "question": "What if everyone lost colour vision for 5 seconds?",
+ "effect": "grey",
+ "scene": "beach",
+ "time": "sunset",
+ "seed": 38,
+ "location": "SUNSET BEACH · 5:25 PM",
+ "stat": "COLOURS VISIBLE: MILLIONS",
+ "countdown_label": "COLOUR FADES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every human eye lost its *colour vision* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Your eye has about *6 million* colour-sensing cones, and about *120 million* rods that only see light and dark.",
+   "fact": {
+    "text": "The retina has ~120 million rods and ~6–7 million cones.",
+    "source": "Lancaster University"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Take one last look at this sunset."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Fade.* The orange sky turns into shades of grey."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Umbrellas, towels and the ferris wheel all look like an old photograph."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Traffic lights become a guessing game: is it red, or green?"
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "This is close to how some animals, like many sea creatures, see the world all the time."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the colour floods back, brighter than you remember."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of grey... and suddenly sunsets look amazing again."
+  }
+ ],
+ "title": "What If Everyone Lost Colour Vision for 5 Seconds?",
+ "hashtags": [
+  "#biology"
+ ]
+}

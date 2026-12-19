@@ -1,0 +1,67 @@
+{
+ "id": "038-mars-gravity",
+ "question": "What if Earth had Mars gravity for 5 seconds?",
+ "effect": "jump",
+ "scene": "beach",
+ "time": "day",
+ "seed": 10,
+ "location": "BEACH · 2:15 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "MARS GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth had *Mars gravity* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "Gravity on Mars is about *3.7 metres per second squared*. That's only *38 percent* of Earth's.",
+   "fact": {
+    "text": "Mars surface gravity: 3.71 m/s² (≈ 0.38 g).",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everyone on this beach is about to lose almost two thirds of their weight."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Hop.* Every step turns into a bounce."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "A jump that normally lifts you half a metre would now reach well over a *metre*."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Splashing water hangs in the air almost three times longer before it falls."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Volleyball players suddenly look like superheroes."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then Earth's gravity returns, and every jumper lands a little harder than planned."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Future Mars colonists will feel this every single day. Would you go?"
+  }
+ ],
+ "title": "What If Earth Had Mars Gravity for 5 Seconds?",
+ "hashtags": [
+  "#mars"
+ ]
+}

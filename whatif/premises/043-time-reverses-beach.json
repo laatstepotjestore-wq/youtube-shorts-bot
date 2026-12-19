@@ -1,0 +1,67 @@
+{
+ "id": "043-time-reverses-beach",
+ "question": "What if time ran backwards at the beach for 5 seconds?",
+ "effect": "timeback",
+ "scene": "beach",
+ "time": "day",
+ "seed": 45,
+ "location": "PIER · 3:30 PM",
+ "stat": "TIME: FORWARD",
+ "countdown_label": "TIME REVERSES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if time ran *backwards* for *five seconds*, right here at the beach?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Earth races around the Sun at about *107,000 kilometres per hour*.",
+   "fact": {
+    "text": "Earth's average orbital speed: ~107,000 km/h (29.8 km/s).",
+    "source": "Universe Today / Cornell"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everything you see is about to rewind."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Rewind.* Waves pull back off the sand and roll out to sea."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The ferris wheel turns the wrong way, and people walk backwards along the pier."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Spilled drinks jump back into their cups."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "In five seconds, Earth travels about *150 kilometres* along its orbit. Rewinding means going all the way back."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then time snaps forward again, and everyone repeats the same five seconds."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Déjà vu? Maybe this already happened."
+  }
+ ],
+ "title": "What If Time Ran Backwards for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}

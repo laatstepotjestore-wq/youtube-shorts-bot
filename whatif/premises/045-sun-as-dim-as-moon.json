@@ -1,0 +1,67 @@
+{
+ "id": "045-sun-as-dim-as-moon",
+ "question": "What if the Sun was as dim as the full Moon for 5 seconds?",
+ "effect": "darkness",
+ "scene": "city",
+ "time": "day",
+ "seed": 59,
+ "location": "PLAZA · 1:00 PM",
+ "stat": "LIGHT: 100,000 LUX",
+ "countdown_label": "SUN DIMS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the Sun suddenly shone as dimly as the *full Moon* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Direct sunlight is about *120,000 lux*. A full Moon gives roughly *0.25 lux*.",
+   "fact": {
+    "text": "Brightest sunlight ≈ 120,000 lux; full Moon on a clear night ≈ 0.25 lux.",
+    "source": "Wikipedia: Daylight (lux table)"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The sky is about to lose almost all of its light."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Dim.* Midday turns into a deep, blue night."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Your eyes switch to rod vision: everything looks grey and blurry."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Streetlights with light sensors flicker on all across the city."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Drivers who don't have their headlights on suddenly can't see the road."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the Sun blazes back, and everyone squints at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Moonlight is about *half a million times* dimmer than sunlight. We just never notice."
+  }
+ ],
+ "title": "What If the Sun Was as Dim as the Moon for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

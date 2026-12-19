@@ -1,0 +1,67 @@
+{
+ "id": "044-glass-to-sand",
+ "question": "What if all glass turned back into sand for 5 seconds?",
+ "effect": "glass",
+ "scene": "city",
+ "time": "day",
+ "seed": 52,
+ "location": "DOWNTOWN · 10:45 AM",
+ "stat": "WINDOWS IN VIEW: 4,000+",
+ "countdown_label": "GLASS DISSOLVES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every piece of *glass* on Earth turned back into *sand* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Window glass is about *70 to 75 percent* silica, the main ingredient of sand.",
+   "fact": {
+    "text": "Soda-lime glass is ~70–75% silica (SiO2).",
+    "source": "Designing Buildings / industry data"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "To make it, sand is melted in furnaces at up to about *1,675 degrees*."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Shhhh.* Every window collapses into a shower of sand."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Windshields pour into drivers' laps, and headlights go dark."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "Your phone screen turns to dust in your hand."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Little sand dunes pile up at the foot of every skyscraper."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the glass reforms, but the sand on the pavement stays where it fell."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "About *90 percent* of all glass made is this kind. How much of it is around you right now?"
+  }
+ ],
+ "title": "What If All Glass Turned Back Into Sand for 5 Seconds?",
+ "hashtags": [
+  "#chemistry"
+ ]
+}

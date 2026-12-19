@@ -1,0 +1,67 @@
+{
+ "id": "041-fighter-jet-g",
+ "question": "What if everyone felt fighter-jet g-force for 5 seconds?",
+ "effect": "heavy",
+ "scene": "city",
+ "time": "night",
+ "seed": 31,
+ "location": "AVENUE · 9:20 PM",
+ "stat": "G-FORCE: 1 g",
+ "countdown_label": "9 G IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if everyone on Earth felt the g-force of a *fighter jet* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "In a hard turn, an F-16 pilot can pull *9 g*: nine times their own weight.",
+   "fact": {
+    "text": "The F-16 is built to sustain up to 9 g.",
+    "source": "U.S. Air Force"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Pilots train for years and wear special suits for this. You get no warning."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Slam.* Everyone drops to the ground at once."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Your phone suddenly weighs as much as a bag of flour."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Blood drains from your head, and the world turns grey at the edges."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Car suspensions bottom out, and every tree bends under its own branches."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then gravity returns to normal and everyone slowly gets back up."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Pilots handle this for seconds at a time. Could you?"
+  }
+ ],
+ "title": "What If Everyone Felt Fighter-Jet G-Force for 5 Seconds?",
+ "hashtags": [
+  "#aviation"
+ ]
+}
