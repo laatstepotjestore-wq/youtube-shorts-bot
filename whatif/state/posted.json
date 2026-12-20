@@ -34,7 +34,8 @@
   "032-ocean-rises-city",
   "033-no-oxygen",
   "034-no-salt",
-  "035-phones-die"
+  "035-phones-die",
+  "036-windows-vanish"
  ],
  "runs": [
   {
@@ -277,6 +278,13 @@
    "video_id": "a3AyawVMVTo",
    "publish_at": "2026-12-20T12:30:00Z",
    "slot": "2026-12-20T12:30:00Z"
+  },
+  {
+   "date": "2026-12-20",
+   "premise": "036-windows-vanish",
+   "video_id": "Kz3FWzhgvQM",
+   "publish_at": "2026-12-20T16:30:00Z",
+   "slot": "2026-12-20T16:30:00Z"
   }
  ],
  "slots": [
@@ -311,6 +319,7 @@
   "2026-12-19T22:30:00Z",
   "2026-12-20T01:00:00Z",
   "2026-12-20T03:00:00Z",
-  "2026-12-20T12:30:00Z"
+  "2026-12-20T12:30:00Z",
+  "2026-12-20T16:30:00Z"
  ]
 }
