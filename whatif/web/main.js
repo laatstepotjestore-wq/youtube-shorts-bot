@@ -315,11 +315,12 @@ function cameraFor(shot, lt, t) {
 }
 
 window.renderAt = (t) => {
-  const { sim, e } = simTime(t);
-  const fx = plan.effect;
   const shot = plan.shots.find((s) => t >= s.start && t < s.end) || plan.shots[plan.shots.length - 1];
+  const st = shot.simT != null ? shot.simT + (t - shot.start) : t; // cold-open teaser shows the climax
+  const { sim, e } = simTime(st);
+  const fx = plan.effect;
   applyLook(e, fx, sim);
-  cameraFor(shot, t - shot.start, t);
+  cameraFor(shot, t - shot.start, st);
   updateCars(sim, e, fx, shot.cam); updatePeds(sim, e, fx);
   world.updateTrees(camera.position);
   if (hand.visible) drawPhone(t, e, fx);
