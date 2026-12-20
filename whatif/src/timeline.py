@@ -38,7 +38,18 @@ def build(premise, cfg, kokoro, out_wav):
     chunks, words, segs = [np.zeros(int(0.2 * SR), np.float32)], [], []
     t = 0.2
     prev_phase = None
-    for li, line in enumerate(premise["lines"]):
+    lines = premise["lines"]
+    if cfg.get("tight", True):
+        # hook-first pacing: no filler countdown lines, so the event lands within ~8 s instead of ~15 s
+        lines = [l for l in lines if l["phase"] != "countdown"]
+        intro = [l for l in lines if l["phase"] == "intro"]
+        if len(intro) > 1:
+            # only the question before the event; the context fact plays right after the first event beat
+            rest = [l for l in lines if l["phase"] != "intro"]
+            k = next((i for i, l in enumerate(rest) if l["phase"] == "event"), 0) + 1
+            moved = [{**l, "phase": "event"} for l in intro[1:]]
+            lines = [intro[0]] + rest[:k] + moved + rest[k:]
+    for li, line in enumerate(lines):
         ph = line["phase"]
         assert ph in PHASES, ph
         if ph == "event" and prev_phase != "event":
@@ -103,6 +114,13 @@ def build(premise, cfg, kokoro, out_wav):
     if first_ev:
         shots[first_ev]["start"] = shots[first_ev - 1]["end"] = event_start  # hard cut on the boom
     shots[0]["start"] = 0
+    if cfg.get("teaser", True) and ev:
+        # cold open: the first 1.5 s show the climax (simulated time mid-event), then the story starts
+        tz = 1.5
+        tcam = ev[0]["line"].get("cam") or cams["event"][0]
+        shots = [{"start": 0, "end": tz, "cam": tcam, "simT": event_start + 0.55 * (event_end - event_start)}] + \
+                [sh for sh in shots if sh["end"] > tz]
+        shots[1]["start"] = tz
     last_cam = premise.get("end_cam", "top" if premise.get("scene") != "beach" else "beachwide")
     shots.append({"start": shots[-1]["end"], "end": duration + 0.2, "cam": last_cam})
 
