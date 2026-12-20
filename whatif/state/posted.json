@@ -36,7 +36,8 @@
   "034-no-salt",
   "035-phones-die",
   "036-windows-vanish",
-  "037-earth-stops-spinning"
+  "037-earth-stops-spinning",
+  "038-mars-gravity"
  ],
  "runs": [
   {
@@ -293,6 +294,13 @@
    "video_id": "o0E7pZTsLCk",
    "publish_at": "2026-12-20T19:30:00Z",
    "slot": "2026-12-20T19:30:00Z"
+  },
+  {
+   "date": "2026-12-20",
+   "premise": "038-mars-gravity",
+   "video_id": "igmcjeSKFL4",
+   "publish_at": "2026-12-20T22:30:00Z",
+   "slot": "2026-12-20T22:30:00Z"
   }
  ],
  "slots": [
@@ -329,6 +337,7 @@
   "2026-12-20T03:00:00Z",
   "2026-12-20T12:30:00Z",
   "2026-12-20T16:30:00Z",
-  "2026-12-20T19:30:00Z"
+  "2026-12-20T19:30:00Z",
+  "2026-12-20T22:30:00Z"
  ]
 }
