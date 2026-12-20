@@ -35,7 +35,8 @@
   "033-no-oxygen",
   "034-no-salt",
   "035-phones-die",
-  "036-windows-vanish"
+  "036-windows-vanish",
+  "037-earth-stops-spinning"
  ],
  "runs": [
   {
@@ -285,6 +286,13 @@
    "video_id": "Kz3FWzhgvQM",
    "publish_at": "2026-12-20T16:30:00Z",
    "slot": "2026-12-20T16:30:00Z"
+  },
+  {
+   "date": "2026-12-20",
+   "premise": "037-earth-stops-spinning",
+   "video_id": "o0E7pZTsLCk",
+   "publish_at": "2026-12-20T19:30:00Z",
+   "slot": "2026-12-20T19:30:00Z"
   }
  ],
  "slots": [
@@ -320,6 +328,7 @@
   "2026-12-20T01:00:00Z",
   "2026-12-20T03:00:00Z",
   "2026-12-20T12:30:00Z",
-  "2026-12-20T16:30:00Z"
+  "2026-12-20T16:30:00Z",
+  "2026-12-20T19:30:00Z"
  ]
 }
