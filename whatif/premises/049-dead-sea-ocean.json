@@ -1,0 +1,67 @@
+{
+ "id": "049-dead-sea-ocean",
+ "question": "What if the ocean became as salty as the Dead Sea?",
+ "effect": "none",
+ "scene": "beach",
+ "time": "day",
+ "seed": 24,
+ "location": "BEACH · 12:40 PM",
+ "stat": "SALINITY: 3.5%",
+ "countdown_label": "SALT RISES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the whole ocean became as salty as the *Dead Sea* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Normal seawater is about *3.5 percent* salt."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The Dead Sea is roughly *nine times* saltier.",
+   "fact": {
+    "text": "The Dead Sea's average salinity is ~290 ppt, almost 9× the ocean's 35 ppt.",
+    "source": "NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Bloop.* Every swimmer suddenly pops up like a cork."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The water feels thick and oily. People float without even trying."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Ships rise noticeably higher in the water."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "And for fish, this is a disaster: almost nothing can live in water that salty."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the extra salt vanishes, and the swimmers sink back to normal."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "In the real Dead Sea, you can lie on your back and read a newspaper. Would you try it?"
+  }
+ ],
+ "title": "What If the Ocean Became as Salty as the Dead Sea?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

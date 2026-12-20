@@ -1,0 +1,67 @@
+{
+ "id": "050-earth-twice-as-far",
+ "question": "What if Earth was twice as far from the Sun for 5 seconds?",
+ "effect": "freeze",
+ "scene": "city",
+ "time": "day",
+ "seed": 31,
+ "location": "MIDTOWN · 1:20 PM",
+ "stat": "SUNLIGHT: 100%",
+ "countdown_label": "EARTH MOVES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly moved *twice as far* from the Sun for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Light spreads out as it travels. Double the distance, and you get only *one quarter* of the light.",
+   "fact": {
+    "text": "Inverse-square law: twice the distance gives 1/4 of the sunlight.",
+    "source": "Physics (inverse-square law)"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "That's roughly where the asteroid belt begins."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Dim.* The Sun shrinks to half its size in the sky."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The city takes on a cold, pale light, like a winter afternoon."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "In five seconds, the air barely cools. But if it lasted, Earth would freeze solid."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Frost would start creeping over every car and window."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then Earth snaps back into its orbit, and the warmth returns."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "We live in a very narrow zone where water stays liquid. Lucky us."
+  }
+ ],
+ "title": "What If Earth Was Twice as Far From the Sun?",
+ "hashtags": [
+  "#space"
+ ]
+}

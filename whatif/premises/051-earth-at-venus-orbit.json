@@ -1,0 +1,67 @@
+{
+ "id": "051-earth-at-venus-orbit",
+ "question": "What if Earth moved to Venus's orbit for 5 seconds?",
+ "effect": "none",
+ "scene": "beach",
+ "time": "day",
+ "seed": 38,
+ "location": "BEACH · 1:05 PM",
+ "stat": "SUNLIGHT: 100%",
+ "countdown_label": "EARTH MOVES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly jumped to *Venus's orbit* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Venus orbits at about *0.72 times* Earth's distance from the Sun.",
+   "fact": {
+    "text": "Venus orbits at ~0.72 AU from the Sun.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "That means almost *twice as much* sunlight hitting this beach."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "*Glare.* The Sun looks bigger and blazing white."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Sunbathers feel the heat double on their skin in an instant."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "The sea sparkles so brightly it's hard to look at."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "On Venus itself, the surface is hot enough to melt lead. Earth would need a while to get there."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then Earth slides back home, and the Sun shrinks to normal."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Sunscreen recommendation: a lot."
+  }
+ ],
+ "title": "What If Earth Moved to Venus's Orbit for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

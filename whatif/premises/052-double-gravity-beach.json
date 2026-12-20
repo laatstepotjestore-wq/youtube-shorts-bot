@@ -1,0 +1,67 @@
+{
+ "id": "052-double-gravity-beach",
+ "question": "What if gravity tripled at the beach for 5 seconds?",
+ "effect": "heavy",
+ "scene": "beach",
+ "time": "day",
+ "seed": 45,
+ "location": "BOARDWALK · 3:10 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "3 G IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if gravity suddenly became *three times stronger* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "That's about what astronauts felt riding the Space Shuttle into orbit.",
+   "fact": {
+    "text": "Space Shuttle launches were limited to about 3 g.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Astronauts lie on their backs for this. Everyone here is standing."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Thud.* Knees buckle across the whole beach."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Umbrellas sag, and towels feel like they're glued to the sand."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Waves collapse faster, and the spray drops straight down."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Breathing gets hard: your chest suddenly weighs three times more."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then gravity goes back to normal, and everyone feels light as a feather."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Astronauts train for months for this. You got five seconds."
+  }
+ ],
+ "title": "What If Gravity Tripled for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

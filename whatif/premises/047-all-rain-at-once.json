@@ -1,0 +1,71 @@
+{
+ "id": "047-all-rain-at-once",
+ "question": "What if all the water in the sky fell at once?",
+ "effect": "none",
+ "scene": "city",
+ "time": "day",
+ "seed": 10,
+ "location": "DOWNTOWN · 2:50 PM",
+ "stat": "CLOUD COVER: 60%",
+ "countdown_label": "SKY EMPTIES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *all the water in the sky* fell down at once, in *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Right now, the air holds about *12,900 cubic kilometres* of water, mostly as invisible vapour.",
+   "fact": {
+    "text": "About 12,900 km³ of water is in the atmosphere at any one time.",
+    "source": "USGS Water Science School"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "That sounds like the biggest flood in history. Let's see."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Splash.* A wall of water hits the whole planet at once."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "And when it settles... it's only about *2.5 centimetres* deep.",
+   "fact": {
+    "text": "If it all fell at once, Earth would be covered by only ~1 inch (2.5 cm) of water.",
+    "source": "USGS / NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Barely enough to cover your shoes."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Afterwards, the sky is perfectly clear. Not a single cloud left anywhere."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the Sun starts evaporating it all over again."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The sky refills itself roughly every *nine days*. Rain is just recycling."
+  }
+ ],
+ "title": "What If All the Water in the Sky Fell at Once?",
+ "hashtags": [
+  "#weather"
+ ]
+}

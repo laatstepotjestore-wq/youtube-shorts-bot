@@ -1,0 +1,67 @@
+{
+ "id": "048-ocean-falls-up",
+ "question": "What if the ocean fell upwards for 5 seconds?",
+ "effect": "rise",
+ "scene": "beach",
+ "time": "day",
+ "seed": 17,
+ "location": "BEACH · 11:15 AM",
+ "stat": "GRAVITY: DOWN",
+ "countdown_label": "GRAVITY FLIPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if gravity *flipped* for *five seconds*... right next to the ocean?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "The oceans hold about *1.34 billion cubic kilometres* of water.",
+   "fact": {
+    "text": "Oceans hold about 1,338,000,000 km³ of water, 96.5% of Earth's water.",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everything that isn't attached to the ground is about to fall... up."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Whoosh.* People, towels and umbrellas drift into the sky."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "The surface of the sea lifts off like a giant sheet of rain falling the wrong way."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "In five seconds, anything falling freely would rise about *120 metres*. Higher than the ferris wheel."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Fish, boats and buoys all float upward with the water."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then gravity flips back, and everything comes crashing down at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds up means five seconds down. Bring an umbrella."
+  }
+ ],
+ "title": "What If the Ocean Fell Upwards for 5 Seconds?",
+ "hashtags": [
+  "#gravity"
+ ]
+}

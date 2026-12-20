@@ -1,0 +1,67 @@
+{
+ "id": "046-lightning-5s",
+ "question": "What if a lightning bolt lasted 5 seconds?",
+ "effect": "none",
+ "scene": "city",
+ "time": "night",
+ "seed": 3,
+ "location": "AVENUE · 10:40 PM",
+ "stat": "AIR: 18 °C",
+ "countdown_label": "LIGHTNING IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if a single bolt of *lightning* lasted *five whole seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "A real bolt heats the air to about *50,000 °F*, roughly *five times hotter* than the surface of the Sun.",
+   "fact": {
+    "text": "Lightning can heat the air to ~50,000 °F, about 5× hotter than the Sun's surface.",
+    "source": "U.S. National Weather Service"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Normally, the whole flash is over in less than half a second."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*CRACK.* Somewhere above the city, a bolt flashes... and refuses to end."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The thunder doesn't stop: it becomes one long, deafening roar."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Anyone looking at it would see its outline burned into their vision for minutes."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Around the world, about *100 bolts* hit the ground every second. Imagine all of them frozen like this."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the bolt vanishes, and the night feels darker than before."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of lightning would release far more energy than any normal flash. Good thing they're quick."
+  }
+ ],
+ "title": "What If Lightning Lasted 5 Seconds?",
+ "hashtags": [
+  "#weather"
+ ]
+}

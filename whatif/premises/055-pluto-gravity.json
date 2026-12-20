@@ -1,0 +1,67 @@
+{
+ "id": "055-pluto-gravity",
+ "question": "What if Earth had Pluto's gravity for 5 seconds?",
+ "effect": "jump",
+ "scene": "city",
+ "time": "night",
+ "seed": 66,
+ "location": "PLAZA · 8:50 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "PLUTO GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth had *Pluto's gravity* for *five seconds*?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Pluto's gravity is only about *0.62 metres per second squared*. That's about *one sixteenth* of Earth's.",
+   "fact": {
+    "text": "Pluto's surface gravity: ~0.62 m/s² (≈ 0.063 g).",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "A normal step is about to become a launch."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Boing.* People take one step and sail into the air."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "A normal jump would carry you to roughly the height of a *three-storey* building."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Cars float on their springs, and loose trash drifts up into the streetlights."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "And here's the catch: in five seconds, most people won't even come back down."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then Earth's gravity returns, and everyone in the air drops at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Moral of the story: on Pluto, don't jump."
+  }
+ ],
+ "title": "What If Earth Had Pluto's Gravity for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

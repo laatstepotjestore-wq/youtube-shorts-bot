@@ -1,0 +1,67 @@
+{
+ "id": "053-time-fast-night",
+ "question": "What if time ran 40 times faster for 5 seconds?",
+ "effect": "timefast",
+ "scene": "city",
+ "time": "night",
+ "seed": 52,
+ "location": "TIMES SQ · 11:30 PM",
+ "stat": "TIME SPEED: 1×",
+ "countdown_label": "FAST-FORWARD IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the whole world went into *fast-forward* for *five seconds*... except you?"
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "At 40 times speed, five seconds becomes more than *three minutes* for everyone else."
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Watch the traffic."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Zoom.* Cars streak past like comets."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "People rush by in a blur, finishing whole conversations in a heartbeat."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Around the planet, about *100 lightning bolts* hit the ground every second. In your five seconds, that's about *20,000*.",
+   "fact": {
+    "text": "About 100 cloud-to-ground lightning bolts strike Earth every second.",
+    "source": "National Geographic"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Traffic lights flash through red, green, red, green."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then time snaps back to normal speed."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "To everyone else, you just stood perfectly still for three minutes."
+  }
+ ],
+ "title": "What If Time Ran 40× Faster for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}

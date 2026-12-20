@@ -1,0 +1,67 @@
+{
+ "id": "054-time-stops-beach-night",
+ "question": "What if time stopped at the beach for 5 seconds?",
+ "effect": "stop",
+ "scene": "beach",
+ "time": "night",
+ "seed": 59,
+ "location": "PIER · 10:15 PM",
+ "stat": "TIME: RUNNING",
+ "countdown_label": "TIME STOPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if *time stopped* for *five seconds*, on a beach at night?"
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Moonlight takes about *1.3 seconds* to travel from the Moon to your eyes.",
+   "fact": {
+    "text": "Light takes ~1.3 seconds to travel from the Moon to Earth.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everything is about to freeze. Even light."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Silence.* The waves hang in mid-air, frozen mid-curl."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "The ferris wheel stops, and its lights hang motionless."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Somewhere between here and the Moon, light itself is stuck in space."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "With nothing moving, there's no sound at all. Not even your heartbeat."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then time restarts, and the wave crashes as if nothing happened."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Nobody else would ever know. Would you tell them?"
+  }
+ ],
+ "title": "What If Time Stopped for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}
