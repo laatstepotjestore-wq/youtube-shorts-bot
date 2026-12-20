@@ -35,7 +35,7 @@ def metadata(p, cfg):
     base = cfg.get("base_hashtags", ["#whatif", "#pov", "#simulation", "#science", "#physics"])
     topic = [h for h in p.get("hashtags", []) if h.lower() not in {b.lower() for b in base}]
     tags = (base[:4] + topic[:1] + base[4:])[:5]
-    title = f"{p['title']} #whatif #simulation"
+    title = f"{p['title']} #whatif"
     if len(title) > 100:
         title = f"{p['title']} #whatif"
     srcs = []
