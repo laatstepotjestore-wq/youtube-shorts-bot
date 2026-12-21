@@ -39,7 +39,8 @@
   "037-earth-stops-spinning",
   "038-mars-gravity",
   "039-sea-drops-120m",
-  "040-everyone-vanishes-beach"
+  "040-everyone-vanishes-beach",
+  "041-fighter-jet-g"
  ],
  "runs": [
   {
@@ -317,6 +318,13 @@
    "video_id": "m5WwRynacuA",
    "publish_at": "2026-12-21T16:30:00Z",
    "slot": "2026-12-21T16:30:00Z"
+  },
+  {
+   "date": "2026-12-21",
+   "premise": "041-fighter-jet-g",
+   "video_id": "Hg-33vmuRos",
+   "publish_at": "2026-12-21T22:30:00Z",
+   "slot": "2026-12-21T22:30:00Z"
   }
  ],
  "slots": [
@@ -356,6 +364,7 @@
   "2026-12-20T19:30:00Z",
   "2026-12-20T22:30:00Z",
   "2026-12-21T01:00:00Z",
-  "2026-12-21T16:30:00Z"
+  "2026-12-21T16:30:00Z",
+  "2026-12-21T22:30:00Z"
  ]
 }
