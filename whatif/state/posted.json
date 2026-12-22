@@ -43,7 +43,8 @@
   "041-fighter-jet-g",
   "042-colour-blind-beach",
   "043-time-reverses-beach",
-  "044-glass-to-sand"
+  "044-glass-to-sand",
+  "045-sun-as-dim-as-moon"
  ],
  "runs": [
   {
@@ -349,6 +350,13 @@
    "video_id": "PbrD_kjvbQ0",
    "publish_at": "2026-12-22T22:30:00Z",
    "slot": "2026-12-22T22:30:00Z"
+  },
+  {
+   "date": "2026-12-22",
+   "premise": "045-sun-as-dim-as-moon",
+   "video_id": "a-6-my5BNEs",
+   "publish_at": "2026-12-23T01:00:00Z",
+   "slot": "2026-12-23T01:00:00Z"
   }
  ],
  "slots": [
@@ -392,6 +400,7 @@
   "2026-12-21T22:30:00Z",
   "2026-12-22T01:00:00Z",
   "2026-12-22T16:30:00Z",
-  "2026-12-22T22:30:00Z"
+  "2026-12-22T22:30:00Z",
+  "2026-12-23T01:00:00Z"
  ]
 }
