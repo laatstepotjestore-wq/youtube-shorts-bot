@@ -44,7 +44,8 @@
   "042-colour-blind-beach",
   "043-time-reverses-beach",
   "044-glass-to-sand",
-  "045-sun-as-dim-as-moon"
+  "045-sun-as-dim-as-moon",
+  "046-lightning-5s"
  ],
  "runs": [
   {
@@ -357,6 +358,13 @@
    "video_id": "a-6-my5BNEs",
    "publish_at": "2026-12-23T01:00:00Z",
    "slot": "2026-12-23T01:00:00Z"
+  },
+  {
+   "date": "2026-12-23",
+   "premise": "046-lightning-5s",
+   "video_id": "eSR6U4uYx4I",
+   "publish_at": "2026-12-23T16:30:00Z",
+   "slot": "2026-12-23T16:30:00Z"
   }
  ],
  "slots": [
@@ -401,6 +409,7 @@
   "2026-12-22T01:00:00Z",
   "2026-12-22T16:30:00Z",
   "2026-12-22T22:30:00Z",
-  "2026-12-23T01:00:00Z"
+  "2026-12-23T01:00:00Z",
+  "2026-12-23T16:30:00Z"
  ]
 }
