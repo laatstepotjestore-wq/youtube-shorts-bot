@@ -49,7 +49,8 @@
   "047-all-rain-at-once",
   "048-ocean-falls-up",
   "049-dead-sea-ocean",
-  "050-earth-twice-as-far"
+  "050-earth-twice-as-far",
+  "051-earth-at-venus-orbit"
  ],
  "runs": [
   {
@@ -397,6 +398,13 @@
    "video_id": "NYHW2H_Isb8",
    "publish_at": "2026-12-24T22:30:00Z",
    "slot": "2026-12-24T22:30:00Z"
+  },
+  {
+   "date": "2026-12-24",
+   "premise": "051-earth-at-venus-orbit",
+   "video_id": "FFVUemIuS10",
+   "publish_at": "2026-12-25T01:00:00Z",
+   "slot": "2026-12-25T01:00:00Z"
   }
  ],
  "slots": [
@@ -446,6 +454,7 @@
   "2026-12-23T22:30:00Z",
   "2026-12-24T01:00:00Z",
   "2026-12-24T16:30:00Z",
-  "2026-12-24T22:30:00Z"
+  "2026-12-24T22:30:00Z",
+  "2026-12-25T01:00:00Z"
  ]
 }
