@@ -1,0 +1,67 @@
+{
+ "id": "057-zero-g-beach",
+ "question": "What if gravity switched off at the beach for 5 seconds?",
+ "effect": "nogravity",
+ "scene": "beach",
+ "time": "day",
+ "seed": 10,
+ "location": "BEACH · 2:20 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "ZERO-G IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if gravity *switched off* at the beach for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everyone on the sand is about to become an astronaut."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Float.* Towels, umbrellas and people drift off the sand."
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "On the space station, astronauts float like this because they're falling around Earth at about *28,000 km/h*.",
+   "fact": {
+    "text": "The ISS orbits at about 28,000 km/h (17,500 mph).",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "The waves don't crash. Water rises off the sea in wobbling blobs."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Beach balls, sunglasses and ice cream drift slowly upward."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Anyone who jumped is still going up. No way to stop."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then gravity switches back on, and everything drops into the sand and the sea."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Astronauts train for months for this. You got five seconds."
+  }
+ ],
+ "title": "What If Gravity Switched Off at the Beach?",
+ "hashtags": [
+  "#space"
+ ]
+}

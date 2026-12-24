@@ -1,0 +1,67 @@
+{
+ "id": "056-gravity-reversed-night",
+ "question": "What if gravity reversed in the city for 5 seconds?",
+ "effect": "rise",
+ "scene": "city",
+ "time": "night",
+ "seed": 3,
+ "location": "AVENUE · 9:45 PM",
+ "stat": "GRAVITY: DOWN",
+ "countdown_label": "GRAVITY FLIPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if gravity *flipped upside down* for *five seconds*, in the middle of a city at night?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Hold on to something."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Whoosh.* Cars, people and trash cans fall... up."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Anything falling for five seconds drops about *122 metres*. Here, it falls into the sky.",
+   "fact": {
+    "text": "Free fall for 5 s covers ½·g·t² ≈ 122 m.",
+    "source": "Physics (g = 9.81 m/s²)"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "That's higher than a *40-storey* building. Most rooftops would be below you."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Anyone holding a lamppost stays put. Everyone else rises past the streetlights."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Cars tumble upward, headlights spinning through the dark."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then gravity flips back... and everything comes back down at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds up means five seconds down. Would you have grabbed the lamppost?"
+  }
+ ],
+ "title": "What If Gravity Reversed for 5 Seconds?",
+ "hashtags": [
+  "#gravity"
+ ]
+}

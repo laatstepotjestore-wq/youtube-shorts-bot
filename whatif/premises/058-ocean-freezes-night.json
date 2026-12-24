@@ -1,0 +1,67 @@
+{
+ "id": "058-ocean-freezes-night",
+ "question": "What if the ocean froze solid for 5 seconds?",
+ "effect": "freeze",
+ "scene": "beach",
+ "time": "night",
+ "seed": 17,
+ "location": "PIER · 11:05 PM",
+ "stat": "WATER: 12 °C",
+ "countdown_label": "OCEAN FREEZES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the whole ocean *froze solid* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Look at the waves. Remember how they move."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Crack.* Every wave locks in place, mid-curl."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Seawater doesn't freeze at zero. Because of the salt, it freezes at about *minus 2 °C*.",
+   "fact": {
+    "text": "Seawater freezes at about 28.4 °F (−2 °C) because of its salt.",
+    "source": "NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Boats are stuck in place, frozen into the surface."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "And here's the strange part: the ice would be almost *fresh water*. The salt gets pushed out."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "You could walk out across the frozen waves, all the way to the horizon."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the ice melts, and the waves crash down where they left off."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Would you take a walk on the frozen ocean?"
+  }
+ ],
+ "title": "What If the Ocean Froze Solid for 5 Seconds?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

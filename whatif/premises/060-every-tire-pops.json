@@ -1,0 +1,67 @@
+{
+ "id": "060-every-tire-pops",
+ "question": "What if every tire on Earth popped at once?",
+ "effect": "rubber",
+ "scene": "city",
+ "time": "day",
+ "seed": 31,
+ "location": "AVENUE · 4:40 PM",
+ "stat": "TIRE PRESSURE: 32 PSI",
+ "countdown_label": "TIRES POP IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *car tire* on Earth popped at the same moment?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Listen to the traffic."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "*BANG.* Thousands of tires burst at once."
+  },
+  {
+   "phase": "intro",
+   "cam": "street",
+   "text": "A car tire is pumped to about *32 psi*. That's more than *twice* the air pressure around you.",
+   "fact": {
+    "text": "Typical tire pressure ~32 psi vs. 14.7 psi atmospheric pressure at sea level.",
+    "source": "NOAA / tire makers"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Steel rims hit the asphalt and throw out showers of sparks."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Every car on the avenue drops a few centimetres and grinds to a stop."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "The sound alone would be like a giant firework going off across the city."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the traffic stops, completely. Every road on Earth is blocked."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Who do you think runs out of spare tires first?"
+  }
+ ],
+ "title": "What If Every Tire Popped at Once?",
+ "hashtags": [
+  "#cars"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "062-mediterranean-drains",
+ "question": "What if the Mediterranean drained for 5 seconds?",
+ "effect": "nowater",
+ "scene": "beach",
+ "time": "day",
+ "seed": 45,
+ "location": "MEDITERRANEAN COAST · 3:30 PM",
+ "stat": "SEA DEPTH: 1,500 m AVG",
+ "countdown_label": "SEA DRAINS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the whole *Mediterranean Sea* drained away for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "This has actually happened before."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Whoosh.* The sea floor appears, stretching to the horizon."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "About *six million years ago*, the Strait of Gibraltar closed and the Mediterranean dried up almost completely.",
+   "fact": {
+    "text": "The Mediterranean partly to nearly fully dried out between ~5.96 and 5.33 million years ago.",
+    "source": "Messinian salinity crisis (Wikipedia / Nature Reviews)"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "It left salt layers up to *3 kilometres* thick on the sea floor.",
+   "fact": {
+    "text": "Salt and gypsum deposits from that time are up to 3 km thick.",
+    "source": "CNRS"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Ships, fish and divers are suddenly sitting on a giant salt flat."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "You could walk from Europe to Africa."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the sea rushes back in. Six million years ago, the refill came as the biggest flood in Earth's history."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Would you take the walk to Africa?"
+  }
+ ],
+ "title": "What If the Mediterranean Drained for 5 Seconds?",
+ "hashtags": [
+  "#history"
+ ]
+}

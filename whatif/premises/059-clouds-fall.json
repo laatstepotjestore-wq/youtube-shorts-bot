@@ -1,0 +1,67 @@
+{
+ "id": "059-clouds-fall",
+ "question": "What if every cloud fell out of the sky?",
+ "effect": "noclouds",
+ "scene": "city",
+ "time": "day",
+ "seed": 24,
+ "location": "DOWNTOWN · 1:15 PM",
+ "stat": "CLOUD COVER: 60%",
+ "countdown_label": "CLOUDS FALL IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *cloud* in the sky suddenly lost its float and *fell*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Look up. Those fluffy clouds aren't as light as they look."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "*Gone.* The sky is suddenly empty."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "One normal cumulus cloud holds about *500 tonnes* of water. That's as heavy as about *100 elephants*.",
+   "fact": {
+    "text": "A 1 km cumulus cloud weighs about 1.1 million pounds (~500 tonnes).",
+    "source": "USGS"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "But it doesn't land like a rock. Clouds are tiny droplets spread over a whole cubic kilometre."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "So it arrives as thick fog and a sudden heavy drizzle."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "The sunlight gets brighter without the clouds blocking it."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then new clouds start forming again, as warm, wet air rises."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Next time you look up, remember: there are elephants up there."
+  }
+ ],
+ "title": "What If Every Cloud Fell Out of the Sky?",
+ "hashtags": [
+  "#weather"
+ ]
+}

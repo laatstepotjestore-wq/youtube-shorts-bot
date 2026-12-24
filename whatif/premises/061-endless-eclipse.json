@@ -1,0 +1,67 @@
+{
+ "id": "061-endless-eclipse",
+ "question": "What if a total solar eclipse hit the whole Earth for 5 seconds?",
+ "effect": "darkness",
+ "scene": "beach",
+ "time": "day",
+ "seed": 38,
+ "location": "BEACH · 12:50 PM",
+ "stat": "SUN: 100%",
+ "countdown_label": "ECLIPSE IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if a *total solar eclipse* covered the whole planet for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The Moon is about to slide in front of the Sun... everywhere at once."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "*Darkness.* Midday turns into night in an instant."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "A real total eclipse can last at most about *7 and a half minutes*, and only in a narrow strip of land.",
+   "fact": {
+    "text": "Total solar eclipses last from ~10 seconds to about 7.5 minutes.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Birds go quiet and the temperature on the beach starts to drop."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Stars and planets appear above the sea in the middle of the day."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "Everyone on the beach looks up at the same time."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then the Sun bursts back out, and the beach is bright again."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The next total eclipse is always somewhere on Earth. Would you travel to see one?"
+  }
+ ],
+ "title": "What If a Solar Eclipse Covered the Whole Earth?",
+ "hashtags": [
+  "#space"
+ ]
+}
