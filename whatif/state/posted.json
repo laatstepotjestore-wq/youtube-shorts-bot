@@ -48,7 +48,8 @@
   "046-lightning-5s",
   "047-all-rain-at-once",
   "048-ocean-falls-up",
-  "049-dead-sea-ocean"
+  "049-dead-sea-ocean",
+  "050-earth-twice-as-far"
  ],
  "runs": [
   {
@@ -389,6 +390,13 @@
    "video_id": "wmU2HwXNjEo",
    "publish_at": "2026-12-24T16:30:00Z",
    "slot": "2026-12-24T16:30:00Z"
+  },
+  {
+   "date": "2026-12-24",
+   "premise": "050-earth-twice-as-far",
+   "video_id": "NYHW2H_Isb8",
+   "publish_at": "2026-12-24T22:30:00Z",
+   "slot": "2026-12-24T22:30:00Z"
   }
  ],
  "slots": [
@@ -437,6 +445,7 @@
   "2026-12-23T16:30:00Z",
   "2026-12-23T22:30:00Z",
   "2026-12-24T01:00:00Z",
-  "2026-12-24T16:30:00Z"
+  "2026-12-24T16:30:00Z",
+  "2026-12-24T22:30:00Z"
  ]
 }
