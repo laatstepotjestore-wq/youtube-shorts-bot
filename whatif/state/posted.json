@@ -47,7 +47,8 @@
   "045-sun-as-dim-as-moon",
   "046-lightning-5s",
   "047-all-rain-at-once",
-  "048-ocean-falls-up"
+  "048-ocean-falls-up",
+  "049-dead-sea-ocean"
  ],
  "runs": [
   {
@@ -381,6 +382,13 @@
    "video_id": "zsvasr0u9AE",
    "publish_at": "2026-12-24T01:00:00Z",
    "slot": "2026-12-24T01:00:00Z"
+  },
+  {
+   "date": "2026-12-24",
+   "premise": "049-dead-sea-ocean",
+   "video_id": "wmU2HwXNjEo",
+   "publish_at": "2026-12-24T16:30:00Z",
+   "slot": "2026-12-24T16:30:00Z"
   }
  ],
  "slots": [
@@ -428,6 +436,7 @@
   "2026-12-23T01:00:00Z",
   "2026-12-23T16:30:00Z",
   "2026-12-23T22:30:00Z",
-  "2026-12-24T01:00:00Z"
+  "2026-12-24T01:00:00Z",
+  "2026-12-24T16:30:00Z"
  ]
 }
