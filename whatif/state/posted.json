@@ -55,7 +55,8 @@
   "053-time-fast-night",
   "054-time-stops-beach-night",
   "055-pluto-gravity",
-  "056-gravity-reversed-night"
+  "056-gravity-reversed-night",
+  "057-zero-g-beach"
  ],
  "runs": [
   {
@@ -445,6 +446,13 @@
    "video_id": "dMKyPQpoEno",
    "publish_at": "2026-12-26T22:30:00Z",
    "slot": "2026-12-26T22:30:00Z"
+  },
+  {
+   "date": "2026-12-26",
+   "premise": "057-zero-g-beach",
+   "video_id": "WH8H9QWzqNY",
+   "publish_at": "2026-12-27T01:00:00Z",
+   "slot": "2026-12-27T01:00:00Z"
   }
  ],
  "slots": [
@@ -500,6 +508,7 @@
   "2026-12-25T22:30:00Z",
   "2026-12-26T01:00:00Z",
   "2026-12-26T16:30:00Z",
-  "2026-12-26T22:30:00Z"
+  "2026-12-26T22:30:00Z",
+  "2026-12-27T01:00:00Z"
  ]
 }
