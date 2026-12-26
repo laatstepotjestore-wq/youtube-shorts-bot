@@ -53,7 +53,8 @@
   "051-earth-at-venus-orbit",
   "052-double-gravity-beach",
   "053-time-fast-night",
-  "054-time-stops-beach-night"
+  "054-time-stops-beach-night",
+  "055-pluto-gravity"
  ],
  "runs": [
   {
@@ -429,6 +430,13 @@
    "video_id": "63DtrzveumA",
    "publish_at": "2026-12-26T01:00:00Z",
    "slot": "2026-12-26T01:00:00Z"
+  },
+  {
+   "date": "2026-12-26",
+   "premise": "055-pluto-gravity",
+   "video_id": "cr6j5q7ul7Y",
+   "publish_at": "2026-12-26T16:30:00Z",
+   "slot": "2026-12-26T16:30:00Z"
   }
  ],
  "slots": [
@@ -482,6 +490,7 @@
   "2026-12-25T01:00:00Z",
   "2026-12-25T16:30:00Z",
   "2026-12-25T22:30:00Z",
-  "2026-12-26T01:00:00Z"
+  "2026-12-26T01:00:00Z",
+  "2026-12-26T16:30:00Z"
  ]
 }
