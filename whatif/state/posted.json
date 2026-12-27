@@ -58,7 +58,8 @@
   "056-gravity-reversed-night",
   "057-zero-g-beach",
   "058-ocean-freezes-night",
-  "059-clouds-fall"
+  "059-clouds-fall",
+  "060-every-tire-pops"
  ],
  "runs": [
   {
@@ -469,6 +470,13 @@
    "video_id": "BJNFHBvkPRY",
    "publish_at": "2026-12-27T22:30:00Z",
    "slot": "2026-12-27T22:30:00Z"
+  },
+  {
+   "date": "2026-12-27",
+   "premise": "060-every-tire-pops",
+   "video_id": "KA8Y-ObQgdI",
+   "publish_at": "2026-12-28T01:00:00Z",
+   "slot": "2026-12-28T01:00:00Z"
   }
  ],
  "slots": [
@@ -527,6 +535,7 @@
   "2026-12-26T22:30:00Z",
   "2026-12-27T01:00:00Z",
   "2026-12-27T16:30:00Z",
-  "2026-12-27T22:30:00Z"
+  "2026-12-27T22:30:00Z",
+  "2026-12-28T01:00:00Z"
  ]
 }
