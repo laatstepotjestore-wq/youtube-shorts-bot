@@ -57,7 +57,8 @@
   "055-pluto-gravity",
   "056-gravity-reversed-night",
   "057-zero-g-beach",
-  "058-ocean-freezes-night"
+  "058-ocean-freezes-night",
+  "059-clouds-fall"
  ],
  "runs": [
   {
@@ -461,6 +462,13 @@
    "video_id": "bM3ecbMeYSE",
    "publish_at": "2026-12-27T16:30:00Z",
    "slot": "2026-12-27T16:30:00Z"
+  },
+  {
+   "date": "2026-12-27",
+   "premise": "059-clouds-fall",
+   "video_id": "BJNFHBvkPRY",
+   "publish_at": "2026-12-27T22:30:00Z",
+   "slot": "2026-12-27T22:30:00Z"
   }
  ],
  "slots": [
@@ -518,6 +526,7 @@
   "2026-12-26T16:30:00Z",
   "2026-12-26T22:30:00Z",
   "2026-12-27T01:00:00Z",
-  "2026-12-27T16:30:00Z"
+  "2026-12-27T16:30:00Z",
+  "2026-12-27T22:30:00Z"
  ]
 }
