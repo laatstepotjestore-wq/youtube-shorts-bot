@@ -56,7 +56,8 @@
   "054-time-stops-beach-night",
   "055-pluto-gravity",
   "056-gravity-reversed-night",
-  "057-zero-g-beach"
+  "057-zero-g-beach",
+  "058-ocean-freezes-night"
  ],
  "runs": [
   {
@@ -453,6 +454,13 @@
    "video_id": "WH8H9QWzqNY",
    "publish_at": "2026-12-27T01:00:00Z",
    "slot": "2026-12-27T01:00:00Z"
+  },
+  {
+   "date": "2026-12-27",
+   "premise": "058-ocean-freezes-night",
+   "video_id": "bM3ecbMeYSE",
+   "publish_at": "2026-12-27T16:30:00Z",
+   "slot": "2026-12-27T16:30:00Z"
   }
  ],
  "slots": [
@@ -509,6 +517,7 @@
   "2026-12-26T01:00:00Z",
   "2026-12-26T16:30:00Z",
   "2026-12-26T22:30:00Z",
-  "2026-12-27T01:00:00Z"
+  "2026-12-27T01:00:00Z",
+  "2026-12-27T16:30:00Z"
  ]
 }
