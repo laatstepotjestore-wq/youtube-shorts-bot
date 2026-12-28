@@ -1,0 +1,67 @@
+{
+ "id": "068-mars-cold",
+ "question": "What if Earth got as cold as Mars for 5 seconds?",
+ "effect": "freeze",
+ "scene": "city",
+ "time": "day",
+ "seed": 38,
+ "location": "DOWNTOWN · 1:30 PM",
+ "stat": "TEMPERATURE: 8 °C",
+ "countdown_label": "MARS COLD IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly got as cold as *Mars* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "The air is about to lose seventy degrees."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Crack.* Frost spreads across every window and windshield."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "The average temperature on Mars is about *minus 60 °C*.",
+   "fact": {
+    "text": "Mars averages about −80 °F (−60 °C).",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Breath turns to ice crystals instantly. Every exhale becomes a little cloud of snow."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Puddles freeze solid, and wet roads turn into ice rinks."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "In five seconds you'd just feel a shock of cold. Five minutes would be dangerous."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the warmth returns, and the frost melts into drips."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Future Mars explorers will live with this every day. Would you go?"
+  }
+ ],
+ "title": "What If Earth Got as Cold as Mars for 5 Seconds?",
+ "hashtags": [
+  "#mars"
+ ]
+}

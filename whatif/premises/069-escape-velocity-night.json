@@ -1,0 +1,67 @@
+{
+ "id": "069-escape-velocity-night",
+ "question": "What if gravity turned off at night for 5 seconds?",
+ "effect": "nogravity",
+ "scene": "city",
+ "time": "night",
+ "seed": 45,
+ "location": "AVENUE · 11:20 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "GRAVITY OFF IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if gravity switched off in the city at night for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Everything is about to lose its weight."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Float.* Cars lift off the road with their headlights still on."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "To escape Earth for good, a rocket needs about *11.2 kilometres per second*.",
+   "fact": {
+    "text": "Earth's escape velocity is about 11.2 km/s.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "People drift up between the streetlights, slowly turning in the air."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Without gravity, nothing needs that speed. Anything moving just keeps going."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Rain, trash and leaves rise into the glow of the street."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then gravity returns, and the whole avenue comes back down with a thud."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of floating at night. Would you look up, or down?"
+  }
+ ],
+ "title": "What If Gravity Turned Off at Night for 5 Seconds?",
+ "hashtags": [
+  "#gravity"
+ ]
+}

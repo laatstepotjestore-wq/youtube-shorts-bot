@@ -1,0 +1,67 @@
+{
+ "id": "067-tide-goes-out",
+ "question": "What if the biggest tide on Earth went out in 5 seconds?",
+ "effect": "nowater",
+ "scene": "beach",
+ "time": "day",
+ "seed": 31,
+ "location": "BEACH · 11:50 AM",
+ "stat": "TIDE: HIGH",
+ "countdown_label": "TIDE DROPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the biggest *tide* on Earth went out in just *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Normally this takes about six hours."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Whoosh.* The water races away from the beach."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "In Canada's Bay of Fundy, the sea can rise and fall by about *16 metres* every tide.",
+   "fact": {
+    "text": "The Bay of Fundy has the highest tides in the world, up to ~16 m (53 ft).",
+    "source": "NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "That's the height of a *five-storey* building of water, gone in seconds."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Boats tip onto the mud, and fish flap on the newly exposed sea floor."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Swimmers suddenly find themselves standing on wet sand."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the water rushes back in, faster than anyone could run."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "In Fundy, more than 100 billion tonnes of water move in and out every tide. Twice a day."
+  }
+ ],
+ "title": "What If the Biggest Tide Went Out in 5 Seconds?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

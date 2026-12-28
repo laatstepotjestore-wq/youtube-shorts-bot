@@ -1,0 +1,67 @@
+{
+ "id": "063-everyone-weightless",
+ "question": "What if everyone on Earth became weightless for 5 seconds?",
+ "effect": "nogravity",
+ "scene": "city",
+ "time": "day",
+ "seed": 3,
+ "location": "MIDTOWN · 12:20 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "WEIGHTLESS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if everyone on Earth became *weightless* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Hold on to your phone."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Float.* Every person on the sidewalk lifts gently off the ground."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Without gravity pressing down, your spine stretches. Astronauts in orbit can grow up to *3 percent* taller.",
+   "fact": {
+    "text": "Astronauts can grow up to 3% taller in microgravity.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Cars drift off the road, wheels still spinning."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Coffee spills don't fall. They float as wobbling brown spheres."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Anyone who was mid-step keeps drifting upward. There's nothing to push against."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then gravity comes back, and the whole city drops a few centimetres at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of weightlessness. Would you rather float, or hold on?"
+  }
+ ],
+ "title": "What If Everyone Became Weightless for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

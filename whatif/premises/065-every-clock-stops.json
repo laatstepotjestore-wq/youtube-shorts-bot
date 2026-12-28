@@ -1,0 +1,67 @@
+{
+ "id": "065-every-clock-stops",
+ "question": "What if every clock on Earth stopped for 5 seconds?",
+ "effect": "stop",
+ "scene": "city",
+ "time": "day",
+ "seed": 17,
+ "location": "TIMES SQ · 2:10 PM",
+ "stat": "TIME: RUNNING",
+ "countdown_label": "TIME STOPS IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if time *froze* for everyone on Earth for *five seconds*... except you?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Look around one last time."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Freeze.* Every car, every person, every pigeon stops mid-motion."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "The world's best atomic clocks are so precise they would drift by *one second* in about *300 million years*.",
+   "fact": {
+    "text": "NIST-F2 would neither gain nor lose one second in about 300 million years.",
+    "source": "NIST"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "A man mid-sneeze. A dropped coffee hanging in the air. A pigeon frozen mid-flap."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Not even those clocks would notice these five seconds."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "You could walk across the busiest street on Earth without a single car moving."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then time starts again, and nobody knows anything happened."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "What would you do with five frozen seconds?"
+  }
+ ],
+ "title": "What If Every Clock on Earth Stopped for 5 Seconds?",
+ "hashtags": [
+  "#time"
+ ]
+}

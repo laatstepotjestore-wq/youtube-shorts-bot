@@ -1,0 +1,71 @@
+{
+ "id": "066-every-light-off",
+ "question": "What if every light on Earth switched off for 5 seconds?",
+ "effect": "blackout",
+ "scene": "city",
+ "time": "night",
+ "seed": 24,
+ "location": "MIDTOWN · 10:30 PM",
+ "stat": "LIGHTS ON: ALL",
+ "countdown_label": "LIGHTS OFF IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every *light* on Earth switched off at the same moment, for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Look up. You can barely see any stars."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Click.* Every streetlight, window and billboard goes dark."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "More than *80 percent* of the world's people live under light-polluted skies.",
+   "fact": {
+    "text": "More than 80% of the world's population lives under light-polluted skies.",
+    "source": "Falchi et al., Science Advances (2016)"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "And about *one third* of humanity can't see the Milky Way at all because of it.",
+   "fact": {
+    "text": "The Milky Way is hidden from about one-third of humanity.",
+    "source": "NOAA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Your eyes need about *20 minutes* to fully adjust to the dark. In five seconds, the stars only start to appear."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "But for a moment, the city sees the sky the way people saw it for thousands of years."
+  },
+  {
+   "phase": "after",
+   "cam": "aerial",
+   "text": "Then the lights snap back on, and the stars vanish again."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "When did you last see the Milky Way?"
+  }
+ ],
+ "title": "What If Every Light on Earth Switched Off for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

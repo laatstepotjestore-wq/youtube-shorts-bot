@@ -1,0 +1,71 @@
+{
+ "id": "064-moon-golf-beach",
+ "question": "What if the beach had Moon gravity for 5 seconds?",
+ "effect": "jump",
+ "scene": "beach",
+ "time": "day",
+ "seed": 10,
+ "location": "BEACH · 3:40 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "MOON GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if this beach suddenly had the *Moon's gravity* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Every ball on the beach is about to go much further."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Boing.* Volleyball players leap three times higher than normal."
+  },
+  {
+   "phase": "intro",
+   "cam": "beachwide",
+   "text": "In 1971, astronaut Alan Shepard hit *golf balls* on the Moon during Apollo 14.",
+   "fact": {
+    "text": "Alan Shepard hit golf balls on the Moon during Apollo 14 (1971).",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "With only *one sixth* of Earth's gravity, a ball flies about *six times* further.",
+   "fact": {
+    "text": "Lunar gravity is ~1.62 m/s², about 1/6 of Earth's.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Splashes from the waves hang in the air like slow-motion fountains."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Kids jumping off the pier take ages to reach the water."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then Earth's gravity snaps back, and everything in the air comes down fast."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "A beach game on the Moon would need a much bigger beach."
+  }
+ ],
+ "title": "What If the Beach Had Moon Gravity for 5 Seconds?",
+ "hashtags": [
+  "#moon"
+ ]
+}
