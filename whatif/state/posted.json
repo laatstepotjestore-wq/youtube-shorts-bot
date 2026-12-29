@@ -62,7 +62,8 @@
   "060-every-tire-pops",
   "061-endless-eclipse",
   "062-mediterranean-drains",
-  "063-everyone-weightless"
+  "063-everyone-weightless",
+  "064-moon-golf-beach"
  ],
  "runs": [
   {
@@ -501,6 +502,13 @@
    "video_id": "f0mpjEuV7Gs",
    "publish_at": "2026-12-29T01:00:00Z",
    "slot": "2026-12-29T01:00:00Z"
+  },
+  {
+   "date": "2026-12-29",
+   "premise": "064-moon-golf-beach",
+   "video_id": "FoZTD_McV4g",
+   "publish_at": "2026-12-29T16:30:00Z",
+   "slot": "2026-12-29T16:30:00Z"
   }
  ],
  "slots": [
@@ -563,6 +571,7 @@
   "2026-12-28T01:00:00Z",
   "2026-12-28T16:30:00Z",
   "2026-12-28T22:30:00Z",
-  "2026-12-29T01:00:00Z"
+  "2026-12-29T01:00:00Z",
+  "2026-12-29T16:30:00Z"
  ]
 }
