@@ -64,7 +64,8 @@
   "062-mediterranean-drains",
   "063-everyone-weightless",
   "064-moon-golf-beach",
-  "065-every-clock-stops"
+  "065-every-clock-stops",
+  "066-every-light-off"
  ],
  "runs": [
   {
@@ -517,6 +518,13 @@
    "video_id": "v8GRZY-D8bM",
    "publish_at": "2026-12-29T22:30:00Z",
    "slot": "2026-12-29T22:30:00Z"
+  },
+  {
+   "date": "2026-12-29",
+   "premise": "066-every-light-off",
+   "video_id": "RzLTRcVtptQ",
+   "publish_at": "2026-12-30T01:00:00Z",
+   "slot": "2026-12-30T01:00:00Z"
   }
  ],
  "slots": [
@@ -581,6 +589,7 @@
   "2026-12-28T22:30:00Z",
   "2026-12-29T01:00:00Z",
   "2026-12-29T16:30:00Z",
-  "2026-12-29T22:30:00Z"
+  "2026-12-29T22:30:00Z",
+  "2026-12-30T01:00:00Z"
  ]
 }
