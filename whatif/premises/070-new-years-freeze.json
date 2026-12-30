@@ -1,0 +1,67 @@
+{
+ "id": "070-new-years-freeze",
+ "question": "What if time froze at midnight on New Year's Eve?",
+ "effect": "stop",
+ "scene": "city",
+ "time": "night",
+ "seed": 3,
+ "location": "TIMES SQ · 11:59 PM",
+ "stat": "TIME: 10 SECONDS TO MIDNIGHT",
+ "countdown_label": "TIME FREEZES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if time *froze* for *five seconds*, right before midnight on *New Year's Eve*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Ten... nine... eight..."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Freeze.* The countdown stops. Nobody moves."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Organisers say up to *a million* people pack Times Square for the ball drop. Crowd experts think it's far fewer.",
+   "fact": {
+    "text": "Organisers estimate ~1 million attend the Times Square ball drop; crowd experts estimate far fewer.",
+    "source": "Times Square Alliance / AP"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Confetti hangs in the air. Mid-hug, mid-kiss, mid-cheer."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Every phone camera in the square is stuck on the same frame."
+  },
+  {
+   "phase": "event",
+   "cam": "pov",
+   "text": "You're the only one who can walk through it all."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then time restarts, and the crowd shouts the last few seconds together."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Happy New Year. What would you do with five extra seconds of the old one?"
+  }
+ ],
+ "title": "What If Time Froze at Midnight on New Year's Eve?",
+ "hashtags": [
+  "#newyear"
+ ]
+}

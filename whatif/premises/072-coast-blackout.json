@@ -1,0 +1,67 @@
+{
+ "id": "072-coast-blackout",
+ "question": "What if the whole coast lost power for 5 seconds?",
+ "effect": "blackout",
+ "scene": "beach",
+ "time": "night",
+ "seed": 17,
+ "location": "BOARDWALK · 10:10 PM",
+ "stat": "LIGHTS: ON",
+ "countdown_label": "BLACKOUT IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if every light along the coast went dark for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Look at the ferris wheel."
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "*Click.* The ferris wheel, the boardwalk and the streetlights go black."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "City lights are so bright they're easy to see from the space station, about *400 kilometres* up.",
+   "fact": {
+    "text": "The ISS orbits about 400 km (250 miles) above Earth.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "With the lights gone, the sea is suddenly lit only by the Moon."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "People on the boardwalk stop and look up. The stars are back."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "From space, the coastline would vanish from the map of lights."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then the power comes back, and the ferris wheel blinks back to life."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Five seconds of darkness. Would you notice the stars?"
+  }
+ ],
+ "title": "What If the Whole Coast Lost Power for 5 Seconds?",
+ "hashtags": [
+  "#night"
+ ]
+}

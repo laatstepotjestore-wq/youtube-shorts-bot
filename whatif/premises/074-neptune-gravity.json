@@ -1,0 +1,67 @@
+{
+ "id": "074-neptune-gravity",
+ "question": "What if Earth had Neptune's gravity for 5 seconds?",
+ "effect": "heavy",
+ "scene": "city",
+ "time": "night",
+ "seed": 31,
+ "location": "AVENUE · 8:40 PM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "NEPTUNE GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth suddenly had *Neptune's gravity* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Neptune is about 17 times heavier than Earth. Brace yourself."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Thud.* Everyone feels a little heavier..."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "But Neptune's gravity is only about *11 metres per second squared*. Barely *14 percent* more than Earth's.",
+   "fact": {
+    "text": "Neptune's surface gravity is ~11.15 m/s², about 1.14 g.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "Neptune is massive, but it is also so wide that its cloud tops are far from its centre."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "A 70 kilo person would feel like about *80 kilos*. Like carrying a full backpack."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Cars sink a little on their springs, and nobody falls over."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then Earth's gravity returns, and almost nobody noticed."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "The biggest planets don't always have the strongest pull. Surprised?"
+  }
+ ],
+ "title": "What If Earth Had Neptune's Gravity for 5 Seconds?",
+ "hashtags": [
+  "#space"
+ ]
+}

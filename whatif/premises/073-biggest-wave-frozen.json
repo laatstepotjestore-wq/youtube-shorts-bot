@@ -1,0 +1,67 @@
+{
+ "id": "073-biggest-wave-frozen",
+ "question": "What if time froze under the biggest wave ever surfed?",
+ "effect": "stop",
+ "scene": "beach",
+ "time": "day",
+ "seed": 24,
+ "location": "BEACH · 2:30 PM",
+ "stat": "SWELL: BIG",
+ "countdown_label": "TIME FREEZES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if time *froze* for *five seconds* just as a giant wave was about to break?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Watch the water."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Freeze.* The wave stops, curled over the beach like a glass wall."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "The tallest wave ever officially surfed was about *26 metres* high, at Nazaré in Portugal.",
+   "fact": {
+    "text": "Sebastian Steudtner surfed a 26.21 m (86 ft) wave at Nazaré in 2020.",
+    "source": "Guinness World Records"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "That's the height of an *eight-storey* building made of water."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Spray hangs in the air like millions of tiny glass beads."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Surfers stay frozen on the face of the wave, mid-ride."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then time restarts, and the wave crashes down."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Would you paddle out to a wave like that?"
+  }
+ ],
+ "title": "What If Time Froze Under a Giant Wave?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

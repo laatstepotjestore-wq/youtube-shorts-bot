@@ -1,0 +1,67 @@
+{
+ "id": "075-ceres-gravity",
+ "question": "What if Earth had the gravity of a dwarf planet for 5 seconds?",
+ "effect": "jump",
+ "scene": "city",
+ "time": "day",
+ "seed": 38,
+ "location": "PLAZA · 11:00 AM",
+ "stat": "GRAVITY: 1 g",
+ "countdown_label": "CERES GRAVITY IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if Earth had the gravity of the dwarf planet *Ceres* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Don't jump. Seriously."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "*Boing.* One step sends people sailing into the air."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Gravity on Ceres is only about *0.28 metres per second squared*. That's about *3 percent* of Earth's.",
+   "fact": {
+    "text": "Ceres' surface gravity is about 0.28 m/s².",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "A normal jump would carry you higher than a *ten-storey* building."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Cars float up on their springs, and pigeons can't figure out how to land."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "And in five seconds, nobody who jumped would come back down."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then Earth's gravity returns, and everyone in the air drops at once."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "On Ceres, a basketball hoop would need to be a skyscraper."
+  }
+ ],
+ "title": "What If Earth Had the Gravity of a Dwarf Planet?",
+ "hashtags": [
+  "#space"
+ ]
+}

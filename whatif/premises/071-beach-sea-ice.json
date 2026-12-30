@@ -1,0 +1,67 @@
+{
+ "id": "071-beach-sea-ice",
+ "question": "What if the sea froze like Antarctica's for 5 seconds?",
+ "effect": "freeze",
+ "scene": "beach",
+ "time": "day",
+ "seed": 10,
+ "location": "BEACH · 1:40 PM",
+ "stat": "WATER: 18 °C",
+ "countdown_label": "SEA FREEZES IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the sea at this beach froze like *Antarctica's* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Swimmers, get out of the water."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Crack.* A sheet of ice spreads across the waves."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Every winter, the sea around Antarctica freezes over an area of about *17 million square kilometres*.",
+   "fact": {
+    "text": "Antarctic sea ice reached ~17.6 million km² at its 2026 winter maximum.",
+    "source": "NASA / NSIDC"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "That's bigger than *Russia*, and it grows and melts every single year."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Beach umbrellas frost over, and sandcastles turn hard as stone."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Boats are locked in place, frozen into the bay."
+  },
+  {
+   "phase": "after",
+   "cam": "seaview",
+   "text": "Then the warm water returns, and the ice cracks into floating pieces."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Antarctica does this every year without anyone watching. Would you go see it?"
+  }
+ ],
+ "title": "What If the Sea Froze Like Antarctica's?",
+ "hashtags": [
+  "#ocean"
+ ]
+}

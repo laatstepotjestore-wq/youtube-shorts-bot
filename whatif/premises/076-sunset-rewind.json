@@ -1,0 +1,67 @@
+{
+ "id": "076-sunset-rewind",
+ "question": "What if the sunset ran backwards for 5 seconds?",
+ "effect": "timeback",
+ "scene": "beach",
+ "time": "sunset",
+ "seed": 45,
+ "location": "SUNSET BEACH · 5:15 PM",
+ "stat": "TIME: FORWARD",
+ "countdown_label": "REWIND IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if this *sunset* ran *backwards* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Watch the waves and the people."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "*Rewind.* Waves slide backwards off the sand."
+  },
+  {
+   "phase": "intro",
+   "cam": "seaview",
+   "text": "Here's the strange part: sunlight takes about *8 minutes and 20 seconds* to reach Earth.",
+   "fact": {
+    "text": "Light from the Sun takes about 8 minutes 20 seconds to reach Earth.",
+    "source": "NASA"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "beachwide",
+   "text": "So the sunset you're watching already happened, over eight minutes ago."
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "People walk backwards along the beach, and the ferris wheel turns the wrong way."
+  },
+  {
+   "phase": "event",
+   "cam": "seaview",
+   "text": "Seagulls fly tail-first across the orange sky."
+  },
+  {
+   "phase": "after",
+   "cam": "beachwide",
+   "text": "Then time snaps forward again, and the evening carries on."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Every sunset you've ever seen was a little bit in the past."
+  }
+ ],
+ "title": "What If the Sunset Ran Backwards?",
+ "hashtags": [
+  "#space"
+ ]
+}

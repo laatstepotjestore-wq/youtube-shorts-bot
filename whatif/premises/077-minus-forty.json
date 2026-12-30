@@ -1,0 +1,67 @@
+{
+ "id": "077-minus-forty",
+ "question": "What if it suddenly hit minus 40 degrees for 5 seconds?",
+ "effect": "freeze",
+ "scene": "city",
+ "time": "night",
+ "seed": 52,
+ "location": "MIDTOWN · 9:25 PM",
+ "stat": "TEMPERATURE: 5 °C",
+ "countdown_label": "DEEP FREEZE IN",
+ "event_len": 5,
+ "lines": [
+  {
+   "phase": "intro",
+   "cam": "pov",
+   "text": "What if the city suddenly hit *minus 40 degrees* for *five seconds*?"
+  },
+  {
+   "phase": "countdown",
+   "cam": "pov",
+   "text": "Celsius or Fahrenheit? At minus 40, it doesn't matter."
+  },
+  {
+   "phase": "event",
+   "cam": "street",
+   "text": "*Crack.* Frost races across every car and window."
+  },
+  {
+   "phase": "intro",
+   "cam": "aerial",
+   "text": "Minus 40 is the one temperature where *Celsius and Fahrenheit* are exactly the same.",
+   "fact": {
+    "text": "−40 °C equals −40 °F (°F = °C × 9/5 + 32).",
+    "source": "Physics (temperature conversion)"
+   }
+  },
+  {
+   "phase": "event",
+   "cam": "crowd",
+   "text": "Breath freezes into tiny ice crystals right in front of your face."
+  },
+  {
+   "phase": "event",
+   "cam": "aerial",
+   "text": "Wet roads turn into ice sheets, glittering under the streetlights."
+  },
+  {
+   "phase": "event",
+   "cam": "car",
+   "text": "Car batteries lose much of their power in cold like this."
+  },
+  {
+   "phase": "after",
+   "cam": "street",
+   "text": "Then the warmth returns, and the frost melts into drips."
+  },
+  {
+   "phase": "after",
+   "cam": "pov",
+   "text": "Celsius or Fahrenheit? Tell me which one you use."
+  }
+ ],
+ "title": "What If It Hit Minus 40 for 5 Seconds?",
+ "hashtags": [
+  "#winter"
+ ]
+}
