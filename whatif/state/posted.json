@@ -65,7 +65,8 @@
   "063-everyone-weightless",
   "064-moon-golf-beach",
   "065-every-clock-stops",
-  "066-every-light-off"
+  "066-every-light-off",
+  "067-tide-goes-out"
  ],
  "runs": [
   {
@@ -525,6 +526,13 @@
    "video_id": "RzLTRcVtptQ",
    "publish_at": "2026-12-30T01:00:00Z",
    "slot": "2026-12-30T01:00:00Z"
+  },
+  {
+   "date": "2026-12-30",
+   "premise": "067-tide-goes-out",
+   "video_id": "od3JaO_oNi8",
+   "publish_at": "2026-12-30T16:30:00Z",
+   "slot": "2026-12-30T16:30:00Z"
   }
  ],
  "slots": [
@@ -590,6 +598,7 @@
   "2026-12-29T01:00:00Z",
   "2026-12-29T16:30:00Z",
   "2026-12-29T22:30:00Z",
-  "2026-12-30T01:00:00Z"
+  "2026-12-30T01:00:00Z",
+  "2026-12-30T16:30:00Z"
  ]
 }
