@@ -69,7 +69,8 @@
   "067-tide-goes-out",
   "068-mars-cold",
   "069-escape-velocity-night",
-  "070-new-years-freeze"
+  "070-new-years-freeze",
+  "071-beach-sea-ice"
  ],
  "runs": [
   {
@@ -557,6 +558,13 @@
    "video_id": "E-pmtaLyd4A",
    "publish_at": "2026-12-31T16:30:00Z",
    "slot": "2026-12-31T16:30:00Z"
+  },
+  {
+   "date": "2026-12-31",
+   "premise": "071-beach-sea-ice",
+   "video_id": "mc8aTuu2Fzw",
+   "publish_at": "2026-12-31T22:30:00Z",
+   "slot": "2026-12-31T22:30:00Z"
   }
  ],
  "slots": [
@@ -626,6 +634,7 @@
   "2026-12-30T16:30:00Z",
   "2026-12-30T22:30:00Z",
   "2026-12-31T01:00:00Z",
-  "2026-12-31T16:30:00Z"
+  "2026-12-31T16:30:00Z",
+  "2026-12-31T22:30:00Z"
  ]
 }
