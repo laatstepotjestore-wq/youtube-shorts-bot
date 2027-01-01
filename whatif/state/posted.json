@@ -71,7 +71,8 @@
   "069-escape-velocity-night",
   "070-new-years-freeze",
   "071-beach-sea-ice",
-  "072-coast-blackout"
+  "072-coast-blackout",
+  "073-biggest-wave-frozen"
  ],
  "runs": [
   {
@@ -573,6 +574,13 @@
    "video_id": "YjrfJG3FZSk",
    "publish_at": "2027-01-01T01:00:00Z",
    "slot": "2027-01-01T01:00:00Z"
+  },
+  {
+   "date": "2027-01-01",
+   "premise": "073-biggest-wave-frozen",
+   "video_id": "s0ruUpfhFhg",
+   "publish_at": "2027-01-01T16:30:00Z",
+   "slot": "2027-01-01T16:30:00Z"
   }
  ],
  "slots": [
@@ -644,6 +652,7 @@
   "2026-12-31T01:00:00Z",
   "2026-12-31T16:30:00Z",
   "2026-12-31T22:30:00Z",
-  "2027-01-01T01:00:00Z"
+  "2027-01-01T01:00:00Z",
+  "2027-01-01T16:30:00Z"
  ]
 }
