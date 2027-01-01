@@ -72,7 +72,8 @@
   "070-new-years-freeze",
   "071-beach-sea-ice",
   "072-coast-blackout",
-  "073-biggest-wave-frozen"
+  "073-biggest-wave-frozen",
+  "074-neptune-gravity"
  ],
  "runs": [
   {
@@ -581,6 +582,13 @@
    "video_id": "s0ruUpfhFhg",
    "publish_at": "2027-01-01T16:30:00Z",
    "slot": "2027-01-01T16:30:00Z"
+  },
+  {
+   "date": "2027-01-01",
+   "premise": "074-neptune-gravity",
+   "video_id": "o1WF77e2kmg",
+   "publish_at": "2027-01-01T22:30:00Z",
+   "slot": "2027-01-01T22:30:00Z"
   }
  ],
  "slots": [
@@ -653,6 +661,7 @@
   "2026-12-31T16:30:00Z",
   "2026-12-31T22:30:00Z",
   "2027-01-01T01:00:00Z",
-  "2027-01-01T16:30:00Z"
+  "2027-01-01T16:30:00Z",
+  "2027-01-01T22:30:00Z"
  ]
 }
