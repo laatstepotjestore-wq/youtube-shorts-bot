@@ -74,7 +74,8 @@
   "072-coast-blackout",
   "073-biggest-wave-frozen",
   "074-neptune-gravity",
-  "075-ceres-gravity"
+  "075-ceres-gravity",
+  "076-sunset-rewind"
  ],
  "runs": [
   {
@@ -597,6 +598,13 @@
    "video_id": "cRTjzPrcRtY",
    "publish_at": "2027-01-02T01:00:00Z",
    "slot": "2027-01-02T01:00:00Z"
+  },
+  {
+   "date": "2027-01-02",
+   "premise": "076-sunset-rewind",
+   "video_id": "6zkKrGawQzE",
+   "publish_at": "2027-01-02T16:30:00Z",
+   "slot": "2027-01-02T16:30:00Z"
   }
  ],
  "slots": [
@@ -671,6 +679,7 @@
   "2027-01-01T01:00:00Z",
   "2027-01-01T16:30:00Z",
   "2027-01-01T22:30:00Z",
-  "2027-01-02T01:00:00Z"
+  "2027-01-02T01:00:00Z",
+  "2027-01-02T16:30:00Z"
  ]
 }
